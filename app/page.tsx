@@ -262,16 +262,27 @@ export default function Home() {
                 { q: "What is this site?", a: "A home for my civic work, projects, and writing. It connects what I’m learning about society with the things I’m trying to build and improve." },
                 { q: "Who is this for?", a: "This is for people who want to look beneath the surface of how society works: to understand why its systems operate as they do, question what is not working, and take part in improving them. You do not need a title or expertise, just genuine curiosity and a willingness to engage." },
                 { q: "What does “civic entrepreneur” mean?", a: "Someone who approaches public problems like a builder: identifying what is not working, bringing people and ideas together, testing practical solutions, and putting an initiative into motion to address the problem." },
-                { q: "What is Countervailance?", a: "An accountability framework built around one principle: power should never lack a counterweight. It explores how institutions and people with power can be checked." },
+                { q: "What is Countervailance?", href: "/ideas/countervailance" },
                 { q: "Are these ideas final positions?", a: "Not always. Some are developed arguments; others are questions, early thoughts, or works in progress. Disagreement and thoughtful criticism are welcome." },
               ].map((item, index) => (
-                <details key={item.q} className="group border-b border-black/20 py-5">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-sans text-base font-bold">
+                item.href ? (
+                  <a
+                    key={item.q}
+                    href={item.href}
+                    className="group flex items-center justify-between gap-5 border-b border-black/20 py-5 font-sans text-base font-bold transition-colors hover:text-[#CF1C25] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#CF1C25]"
+                  >
                     <span>{item.q}</span>
-                    <span aria-hidden="true" className="font-display text-2xl text-[#CF1C25] transition-transform group-open:rotate-45">+</span>
-                  </summary>
-                  <p className="mt-4 max-w-2xl pr-8 font-sans text-sm leading-[1.8] text-black/65">{item.a}</p>
-                </details>
+                    <span aria-hidden="true" className="font-display text-2xl text-[#CF1C25] transition-transform group-hover:translate-x-1">↗</span>
+                  </a>
+                ) : (
+                  <details key={item.q} className="group border-b border-black/20 py-5">
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-sans text-base font-bold">
+                      <span>{item.q}</span>
+                      <span aria-hidden="true" className="font-display text-2xl text-[#CF1C25] transition-transform group-open:rotate-45">+</span>
+                    </summary>
+                    <p className="mt-4 max-w-2xl pr-8 font-sans text-sm leading-[1.8] text-black/65">{item.a}</p>
+                  </details>
+                )
               ))}
             </div>
           </div>
