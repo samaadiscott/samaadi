@@ -367,6 +367,11 @@ export default function CountervailancePage() {
               Power's purpose is to <strong>build better systems</strong>. Democracy is strongest when <strong>power is distributed</strong>, institutions can be challenged, people are informed, and accountability still applies when it is inconvenient.
             </p>
             <p className="mt-6 font-display text-3xl">Power should never lack a counterweight.</p>
+            <nav aria-label="Explore more of Samaadi.net" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 font-sans text-sm font-bold">
+              <a href="/ideas" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">More ideas and writing ↗</a>
+              <a href="/civic" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">Civic work ↗</a>
+              <a href="/projects" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">Projects I'm building ↗</a>
+            </nav>
             <a href="/" className="mt-8 inline-flex items-center gap-3 bg-[#171717] px-6 py-4 font-sans font-bold text-white transition-transform hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#164E63]">
               Back to Samaadi.net <span aria-hidden="true">↗</span>
             </a>
