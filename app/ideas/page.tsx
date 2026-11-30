@@ -65,7 +65,7 @@ export default function IdeasPage() {
               <div><p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">02 / Related thoughts</p><h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.88]">THE SELF<br />AS ITS OWN CHECK.</h2></div>
               <div className="max-w-lg md:justify-self-end">
                 <p className="font-sans leading-relaxed text-white/75">If something within us judges our desires, what happens when we <strong>stop listening</strong>? And how do our choices change who we become?</p>
-                <details className="group mt-4"><summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#F2C94C] underline decoration-white/40 underline-offset-4">Why these belong together <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span></summary><p className="mt-3 font-sans text-sm leading-relaxed text-white/65">These are separate thoughts, not chapters of one grand theory. They circle a shared question: how do we keep our own judgment honest?</p></details>
+                <details className="group mt-4"><summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#F2C94C] underline decoration-white/40 underline-offset-4">Why these belong together <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span></summary><p className="mt-3 font-sans text-sm leading-relaxed text-white/65">These are separate thoughts, not chapters of one grand theory. They circle a shared question: how do we <strong>keep our own judgment honest</strong>?</p></details>
               </div>
             </div>
 
@@ -138,7 +138,7 @@ export default function IdeasPage() {
                 These writings explore the forces that shape and restrain the
                 individual. Countervailance takes a related question into
                 public life: what keeps powerful people and institutions
-                accountable when their own judgment is not enough?
+                <strong>accountable</strong> when their own judgment is not enough?
               </p>
               <Link
                 href="/ideas/countervailance"
