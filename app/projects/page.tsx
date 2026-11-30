@@ -260,7 +260,7 @@ export default function ProjectsPage() {
                       </h3>
 
                       <p className="mt-3 text-sm leading-6 text-[#6B6B66]">
-                        Discover <strong className="font-semibold text-[#171717]">communities, events, and people</strong> like you,
+                        Discover communities, events, and people like you,
                         around you.
                       </p>
                     </div>
@@ -288,7 +288,7 @@ export default function ProjectsPage() {
                                   Community space
                                 </p>
                                 <p className="mt-1 text-xs leading-5 text-[#6B6B66]">
-                                  A place to connect around <strong className="font-semibold text-[#171717]">shared interests</strong>.
+                                  A place to connect around shared interests.
                                 </p>
                               </div>
                             </div>
