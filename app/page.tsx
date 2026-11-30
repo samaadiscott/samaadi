@@ -3,17 +3,17 @@ import SiteNav from "@/components/SiteNav";
 const work = [
   {
     title: "Projects",
-    text: "Things I’m building to turn ideas into something real.",
+    text: <>Things I’m building to <strong>turn ideas into something real</strong>.</>,
     href: "/projects",
   },
   {
     title: "Civic",
-    text: "The work I do to understand, participate in, and improve the systems around me.",
+    text: <>The work I do to <strong>understand, participate in, and improve</strong> the systems around me.</>,
     href: "/civic",
   },
   {
     title: "Ideas",
-    text: "Questions, writing, commentary, and whatever I’m thinking through next.",
+    text: <>Questions, writing, and commentary that show what I’m <strong>thinking through next</strong>.</>,
     href: "/ideas",
   },
 ];
@@ -83,7 +83,7 @@ export default function Home() {
                 <p className="mb-3 font-sans text-xs font-extrabold uppercase tracking-[0.18em] text-[#164E63]">What you can expect</p>
                 <h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.86] text-[#171717]">THE SAMAADI PROMISE.</h2>
               </div>
-              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a clearer view of how society works, why it works that way, and where you can help make a difference.</p>
+              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a <strong>clearer view</strong> of how society works, why it works that way, and where you can <strong>help make a difference</strong>.</p>
             </div>
             <div className="grid gap-5 border-t border-black/15 pt-7 md:grid-cols-2 md:gap-10">
               <div className="flex items-start gap-5">
@@ -183,17 +183,17 @@ export default function Home() {
               <div className="mt-8 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
                 <article className="border-l-2 border-[#E05A60] pl-4">
                   <p className="font-display text-5xl tabular-nums">300+</p>
-                  <p className="mt-2 font-sans text-sm leading-6 text-white/70">copies sold through Wonder Kids Books</p>
+                  <p className="mt-2 font-sans text-sm leading-6 text-white/70"><strong>copies sold</strong> through Wonder Kids Books</p>
                   <a href="https://www.wonderhq.space/home" target="_blank" rel="noreferrer" className="mt-3 inline-block font-sans text-xs font-semibold text-white/55 underline underline-offset-4 hover:text-white">Book project ↗</a>
                 </article>
                 <article className="border-l-2 border-[#E05A60] pl-4">
                   <p className="font-display text-5xl tabular-nums">49</p>
-                  <p className="mt-2 font-sans text-sm leading-6 text-white/70">student-council communications posts at Bates in 2024–25</p>
+                  <p className="mt-2 font-sans text-sm leading-6 text-white/70"><strong>student-council communications posts</strong> at Bates in 2024–25</p>
                   <a href="https://www.instagram.com/forabetterbates/" target="_blank" rel="noreferrer" className="mt-3 inline-block font-sans text-xs font-semibold text-white/55 underline underline-offset-4 hover:text-white">@forabetterbates ↗</a>
                 </article>
                 <article className="border-l-2 border-[#E05A60] pl-4">
                   <p className="font-display text-5xl tabular-nums">100k+</p>
-                  <p className="mt-2 font-sans text-sm leading-6 text-white/70">cross-platform views in three months, based on creator analytics</p>
+                  <p className="mt-2 font-sans text-sm leading-6 text-white/70"><strong>cross-platform views</strong> in three months, based on creator analytics</p>
                   <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 font-sans text-xs font-semibold text-white/55">
                     <a href="https://www.youtube.com/@samaadicivic" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-white">YouTube</a>
                     <a href="https://www.tiktok.com/@samaadicivic" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-white">TikTok</a>
@@ -202,7 +202,7 @@ export default function Home() {
                 </article>
               </div>
               <p className="mt-7 max-w-3xl font-sans text-xs leading-6 text-white/45">
-                These figures describe different things: book sales are an outcome, posts are output, and views are reported reach. They are not interchangeable.
+                These figures describe different things: book sales are an <strong>outcome</strong>, posts are <strong>output</strong>, and views are <strong>reported reach</strong>. They are not interchangeable.
               </p>
             </div>
           </div>
@@ -220,14 +220,14 @@ export default function Home() {
                   plan
                 </h2>
                 <p className="mt-[1.8vw] max-w-[25rem] font-sans text-base leading-[1.65] text-black/65">
-                  Three ways to move from understanding the world to doing something about it.
+                  Three ways to move from <strong>understanding the world</strong> to <strong>doing something about it</strong>.
                 </p>
               </div>
               <div className="w-full md:w-[61.8%]">
                 {[
-                  { title: "Explore", text: "Understand the systems shaping everyday life, from schools and technology to markets and government.", href: "/civic" },
-                  { title: "Question", text: "Examine the ideas behind those systems, test assumptions, and ask who holds power and who benefits.", href: "/ideas" },
-                  { title: "Build", text: "Turn what you learn into initiatives, projects, and practical ways to make things better.", href: "/projects" },
+                  { title: "Explore", text: <>Understand the <strong>systems shaping everyday life</strong>, from schools and technology to markets and government.</>, href: "/civic" },
+                  { title: "Question", text: <>Examine the ideas behind those systems, <strong>test assumptions</strong>, and ask who holds power and who benefits.</>, href: "/ideas" },
+                  { title: "Build", text: <>Turn what you learn into <strong>initiatives and projects</strong>, and practical ways to make things better.</>, href: "/projects" },
                 ].map((item, index) => (
                   <a
                     key={item.title}
@@ -259,11 +259,11 @@ export default function Home() {
             </div>
             <div className="border-t border-black/20">
               {[
-                { q: "What is this site?", a: "A home for my civic work, projects, and writing. It connects what I’m learning about society with the things I’m trying to build and improve." },
-                { q: "Who is this for?", a: "This is for people who want to look beneath the surface of how society works: to understand why its systems operate as they do, question what is not working, and take part in improving them. You do not need a title or expertise, just genuine curiosity and a willingness to engage." },
-                { q: "What does “civic entrepreneur” mean?", a: "Someone who approaches public problems like a builder: identifying what is not working, bringing people and ideas together, testing practical solutions, and putting an initiative into motion to address the problem." },
+                { q: "What is this site?", a: <>A home for my <strong>civic work, projects, and writing</strong>. It connects what I’m learning about society with the things I’m trying to build and improve.</> },
+                { q: "Who is this for?", a: <>This is for people who want to look beneath the surface of how society works: to <strong>understand why its systems operate</strong> as they do, <strong>question what is not working</strong>, and take part in improving them. You do not need a title or expertise, just genuine curiosity and a willingness to engage.</> },
+                { q: "What does “civic entrepreneur” mean?", a: <>Someone who approaches public problems <strong>like a builder</strong>: identifying what is not working, bringing people and ideas together, <strong>testing practical solutions</strong>, and putting an initiative into motion to address the problem.</> },
                 { q: "What is Countervailance?", a: <><a href="/ideas/countervailance" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Countervailance</a> is an accountability framework built around one principle: power should never lack a counterweight. It explores how institutions and people with power can be checked.</> },
-                { q: "Are these ideas final positions?", a: "Not always. Some are developed arguments; others are questions, early thoughts, or works in progress. Disagreement and thoughtful criticism are welcome." },
+                { q: "Are these ideas final positions?", a: <>Not always. Some are <strong>developed arguments</strong>; others are questions, early thoughts, or <strong>works in progress</strong>. Disagreement and thoughtful criticism are welcome.</> },
               ].map((item, index) => (
                 <details key={item.q} className="group border-b border-black/20 py-5">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-sans text-base font-bold">
