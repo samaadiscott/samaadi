@@ -28,7 +28,7 @@ const rallyPrinciples = [
   {
     number: "03",
     title: "People first",
-    text: <>Build around <strong className="font-semibold text-[#171717]">connection and privacy</strong>, with local participation at the center.</>,
+    text: <>Build around connection, privacy, and <strong className="font-semibold text-[#171717]">local participation</strong>.</>,
   },
 ];
 
