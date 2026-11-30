@@ -113,23 +113,30 @@ const smobRoles = [
 ];
 
 function EmphasizedText({ text, emphasis }: { text: string; emphasis: string[] }) {
-  const sentences = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [text];
+  const matches = emphasis
+    .map((phrase) => ({
+      phrase,
+      position: text.toLowerCase().indexOf(phrase.toLowerCase()),
+    }))
+    .filter((match) => match.position >= 0)
+    .sort((a, b) => a.position - b.position);
+
+  let cursor = 0;
+  const parts = matches.flatMap((match, index) => {
+    if (match.position < cursor) return [];
+    const before = text.slice(cursor, match.position);
+    const emphasized = text.slice(match.position, match.position + match.phrase.length);
+    cursor = match.position + match.phrase.length;
+    return [
+      ...(before ? [{ key: `before-${index}`, content: before }] : []),
+      { key: `emphasis-${index}`, content: <strong>{emphasized}</strong> },
+    ];
+  });
 
   return (
     <>
-      {sentences.map((sentence, index) => {
-        const phrase = emphasis[index];
-        if (!phrase) return <span key={index}>{sentence}</span>;
-        const position = sentence.toLowerCase().indexOf(phrase.toLowerCase());
-        if (position < 0) return <span key={index}>{sentence}</span>;
-        return (
-          <span key={index}>
-            {sentence.slice(0, position)}
-            <strong>{sentence.slice(position, position + phrase.length)}</strong>
-            {sentence.slice(position + phrase.length)}
-          </span>
-        );
-      })}
+      {parts.map((part) => <span key={part.key}>{part.content}</span>)}
+      {text.slice(cursor)}
     </>
   );
 }
@@ -367,26 +374,26 @@ export default function CivicPage() {
             <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:items-end md:gap-16">
               <h2 className="font-display text-[clamp(3.5rem,7vw,6.5rem)] leading-[0.86]">Reach, work,<br />results.</h2>
               <p className="max-w-2xl font-sans text-base leading-7 text-black/60">
-                Titles tell you where I served. These numbers add context: what I produced and what reached an audience.
+                Titles tell you where I served. These numbers add context: <strong>what I produced</strong> and <strong>what reached an audience</strong>.
               </p>
             </div>
             <div className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
               <article className="border-t border-black/15 pt-5">
                 <p className="font-display text-5xl tabular-nums text-[#164E63]">49</p>
                 <h3 className="mt-3 font-sans text-base font-bold">Student-council communications posts</h3>
-                <p className="mt-2 font-sans text-sm leading-6 text-black/60">Produced during the 2024–25 school year while serving as Student Council President and Acting Social Media Manager.</p>
+                <p className="mt-2 font-sans text-sm leading-6 text-black/60">Produced during the <strong>2024–25 school year</strong> while serving as <strong>Student Council President</strong> and Acting Social Media Manager.</p>
                 <a href="https://www.instagram.com/forabetterbates/" target="_blank" rel="noreferrer" className="mt-4 inline-flex font-sans text-xs font-bold text-[#164E63] underline underline-offset-4 hover:text-[#A9161E]">See @forabetterbates ↗</a>
               </article>
               <article className="border-t border-black/15 pt-5">
                 <p className="font-display text-5xl tabular-nums text-[#164E63]">300+</p>
                 <h3 className="mt-3 font-sans text-base font-bold">Wonder Kids Books copies sold</h3>
-                <p className="mt-2 font-sans text-sm leading-6 text-black/60">Four books published through a youth literacy initiative I founded and led from 2022–25.</p>
+                <p className="mt-2 font-sans text-sm leading-6 text-black/60"><strong>Four books</strong> published through a youth literacy initiative I <strong>founded and led</strong> from 2022–25.</p>
                 <a href="https://www.wonderhq.space/home" target="_blank" rel="noreferrer" className="mt-4 inline-flex font-sans text-xs font-bold text-[#164E63] underline underline-offset-4 hover:text-[#A9161E]">Explore Wonder Kids Books ↗</a>
               </article>
               <article className="border-t border-black/15 pt-5">
                 <p className="font-display text-5xl tabular-nums text-[#164E63]">100k+</p>
                 <h3 className="mt-3 font-sans text-base font-bold">Cross-platform video views</h3>
-                <p className="mt-2 font-sans text-sm leading-6 text-black/60">Creator-reported views across three platforms over three months. Public profiles show the work; the aggregate figure comes from platform analytics.</p>
+                <p className="mt-2 font-sans text-sm leading-6 text-black/60"><strong>Creator-reported views</strong> across three platforms over three months. Public profiles show the work; the aggregate figure comes from <strong>platform analytics</strong>.</p>
                 <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1 font-sans text-xs font-bold text-[#164E63]">
                   <a href="https://www.youtube.com/@samaadicivic" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-[#A9161E]">YouTube</a>
                   <a href="https://www.tiktok.com/@samaadicivic" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-[#A9161E]">TikTok</a>
@@ -395,7 +402,7 @@ export default function CivicPage() {
               </article>
             </div>
             <p className="mt-10 border-t border-black/10 pt-5 font-sans text-xs leading-6 text-black/45">
-              Context matters: posts measure output, views measure reported reach, and book sales are a direct result. I do not treat those as interchangeable.
+              Context matters: posts measure <strong>output</strong>, views measure <strong>reported reach</strong>, and book sales are a <strong>direct result</strong>. I do not treat those as interchangeable.
             </p>
           </div>
         </section>
