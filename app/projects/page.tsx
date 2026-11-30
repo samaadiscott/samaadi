@@ -106,7 +106,6 @@ export default function ProjectsPage() {
                     className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#FF6B35] transition-transform duration-300 group-hover:scale-x-100"
                   />
                 )}
-                )}
 
                 <div className="flex items-start justify-between gap-4">
                   <div>
