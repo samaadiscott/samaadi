@@ -32,7 +32,7 @@ const areas = [
     number: "01",
     formalTitle: "Democracy and Government Accountability",
     title: "So, Who Put Them in Charge?",
-    intro: "Public office is a responsibility, not a personal possession.",
+    intro: <>Public office is <strong>a responsibility</strong>, not a personal possession.</>,
     description: <>
       Strengthen <strong>congressional oversight</strong>, protect military independence, improve judicial ethics, protect whistleblowers, and make legislation and government contracting more transparent. The agenda also proposes a larger House of Representatives, multimember districts, proportional ranked-choice voting, and constitutional reform addressing <strong>money in elections</strong> and presidential immunity.
     </>,
@@ -41,7 +41,7 @@ const areas = [
     number: "02",
     formalTitle: "Economic Fairness and Corporate Power",
     title: "A Little Less Untouchable, Please",
-    intro: "A successful business should compete by serving people, not by making itself impossible to challenge.",
+    intro: <>A successful business should compete by <strong>serving people</strong>, not by making itself impossible to challenge.</>,
     description: <>
       Strengthen <strong>antitrust enforcement</strong>, raise worker protections and wages, reform taxes on extreme wealth, restrict exploitative private-equity practices, and expand employee ownership. Support public-benefit grocery systems, public banks, affordable housing, independent businesses, and special economic zones for cooperatives and open-source startups. Hold digital advertising platforms accountable when they facilitate <strong>fraud</strong>.
     </>,
@@ -50,7 +50,7 @@ const areas = [
     number: "03",
     formalTitle: "Financial Market Reform",
     title: "Wall Street Isn't an Island",
-    intro: "Financial markets should help people build wealth, not profit from confusion or desperation.",
+    intro: <>Financial markets should help people <strong>build wealth</strong>, not profit from confusion or desperation.</>,
     description: <>
       Restore clear separation between commercial and investment banking, close fintech regulatory loopholes, make major index providers fiduciaries, eliminate consumer deposit-account maintenance fees, and cap credit-card interest at 30%. Prohibit election betting and contracts tied to death, violent crime, terrorism, military operations, and other events where financial incentives could contribute to <strong>serious public harm</strong>.
     </>,
@@ -59,7 +59,7 @@ const areas = [
     number: "04",
     formalTitle: "Technology, Privacy, and Artificial Intelligence",
     title: "Your Data Isn't a Public Playground",
-    intro: "Technology should expand your agency, not turn you into the “great walking dataset.”",
+    intro: <>Technology should <strong>expand your agency</strong>, not turn you into the “great walking dataset.”</>,
     description: <>
       Give people <strong>control over their data</strong>. Require affirmative consent before personal information is shared or used to train AI, and before optional AI features are activated. Prohibit surveillance pricing and undisclosed cross-platform tracking. Establish enforceable rights to access and delete personal data, strengthen platform transparency and net neutrality, make digital services easier to leave, protect vehicle privacy, and improve responses to organized online fraud. Support an internationally coordinated slowdown of superintelligent AI until <strong>safety can be established</strong> and the public agrees to proceed.
     </>,
@@ -68,7 +68,7 @@ const areas = [
     number: "05",
     formalTitle: "Intelligence and Transparency",
     title: "The More Secret the Power, the Stronger the Oversight",
-    intro: "National security can require secrecy. It cannot make oversight optional.",
+    intro: <>National security can require secrecy. It cannot make <strong>oversight optional</strong>.</>,
     description: <>
       Strengthen <strong>congressional and judicial oversight</strong> of intelligence agencies and classified programs. Establish automatic review of domestic intelligence records after 25 years, subject to narrow national-security exceptions. Release the Epstein files to the maximum extent permitted by law while protecting victims, minors, and legally protected information. Require companies to disclose <strong>material safety risks</strong> and adverse findings to regulators and affected communities.
     </>,
@@ -77,7 +77,7 @@ const areas = [
     number: "06",
     formalTitle: "Justice, Rights, and Civil Liberties",
     title: "Okay, But What Happens When Things Go Wrong?",
-    intro: "Rights matter most when protecting them is inconvenient.",
+    intro: <><strong>Rights matter most</strong> when protecting them is inconvenient.</>,
     description: <>
       Shift corrections toward rehabilitation, strengthen due process, protect journalists and whistleblowers, end for-profit detention, and prohibit law enforcement from relying on automated predictions alone to justify action. Replace ICE in its current form with an <strong>accountable successor agency</strong> and enforceable civil-rights safeguards. Establish a carefully bounded right to self-defense, including proportionate non-lethal defensive force in public, strict limits on deadly force, voluntary state-funded de-escalation and self-defense training, and <strong>independent review</strong> of defensive-force incidents before immunity or prosecution decisions.
     </>,
@@ -86,7 +86,7 @@ const areas = [
     number: "07",
     formalTitle: "Health and Environment",
     title: "A Healthier Society Is a Public Project",
-    intro: "You should not have to choose between getting care and staying financially secure.",
+    intro: <>You should not have to choose between <strong>getting care</strong> and staying financially secure.</>,
     description: <>
       Guarantee <strong>comprehensive healthcare</strong> without premiums or cost-sharing for essential covered care. Negotiate prescription drug prices, maintain and inflation-adjust the insulin cap, strengthen drinking-water standards, hold polluters accountable, improve food nutrition labeling, support behavioral health, and protect nursing-home residents from extractive ownership. Make healthcare costs clearer and invest in <strong>prevention and safer communities</strong>.
     </>,
@@ -102,7 +102,7 @@ const areas = [
     number: "09",
     formalTitle: "Education and Social Infrastructure",
     title: "School Should Open Doors, Not Just Fill Seats",
-    intro: "Education should prepare people to think, participate, work, and build a life.",
+    intro: <>Education should prepare people to <strong>think, participate, and work</strong>, and build a life.</>,
     description: <>
       Strengthen <strong>civics and critical thinking</strong>, literacy, mentorship, and career preparation. Raise teacher compensation, expand counseling and apprenticeships, guarantee access to work-based learning before graduation, improve childcare, and guarantee paid parental leave. Invest in public spaces, language learning, digital and media literacy, and <strong>practical educational resources</strong>.
     </>,
@@ -111,7 +111,7 @@ const areas = [
     number: "10",
     formalTitle: "Civic Participation and National Service",
     title: "Civic Life Needs More Than Election Day",
-    intro: "Democracy works better when people can participate between elections, too.",
+    intro: <>Democracy works better when people can <strong>participate between elections</strong>, too.</>,
     description: <>
       Expand <strong>citizen assemblies</strong>, participatory budgeting, public forums, citizen review panels, and voluntary civic service. Strengthen civic education and dialogue, create leadership fellowships, protect lawful political activity, and make Election Day a paid federal holiday while requiring <strong>accessible early voting</strong> in states receiving federal election funding.
     </>,
@@ -120,7 +120,7 @@ const areas = [
     number: "11",
     formalTitle: "Information and Media",
     title: "Who Gets to Shape What We Know?",
-    intro: "Free speech matters. So does access to reliable information and the ability to question it.",
+    intro: <>Free speech matters. So does access to <strong>reliable information</strong> and the ability to question it.</>,
     description: <>
       Increase transparency in <strong>media ownership</strong>, political advertising, and algorithmic content systems while protecting freedom of speech. Support independent and local journalism, media literacy, public access to primary sources and government records, and clearer distinctions between <strong>reporting, analysis, and opinion</strong>.
     </>,
@@ -129,7 +129,7 @@ const areas = [
     number: "12",
     formalTitle: "Government Effectiveness",
     title: "Government Should Actually Work",
-    intro: "A government that cannot deliver competently will struggle to earn, and often does not deserve, trust.",
+    intro: <>A government that cannot <strong>deliver competently</strong> will struggle to earn, and often does not deserve, trust.</>,
     description: <>
       Modernize government technology, publish accessible public data, reduce unnecessary administrative delays, and <strong>evaluate major programs</strong> independently. Improve public-safety response models, disclose when consultants materially influence major decisions, strengthen contractor oversight, protect research funding, and consider <strong>public alternatives</strong> when private markets consistently fail to serve the public interest.
     </>,
@@ -138,7 +138,7 @@ const areas = [
     number: "13",
     formalTitle: "Maryland Innovation",
     title: "Maryland Can Be the Test Kitchen",
-    intro: "Good ideas should be tested, measured, and improved in the real world.",
+    intro: <>Good ideas should be <strong>tested, measured, and improved</strong> in the real world.</>,
     description: <>
       Build a College Park–Rockville quantum enterprise zone, reform corporate political spending, make data centers pay their full additional infrastructure costs, expand land-value taxation options, publish state contract records, support employee ownership, prohibit artificial entities from voting in municipal elections, and end Maryland's participation in mass-surveillance systems such as Flock, subject to <strong>transparent public safeguards</strong>.
     </>,
@@ -147,7 +147,7 @@ const areas = [
     number: "14",
     formalTitle: "Climate and Energy Transition",
     title: "Make the Clean Choice the Easier Choice",
-    intro: "Climate policy should protect the future without ignoring today's costs and needs.",
+    intro: <>Climate policy should <strong>protect the future</strong> without ignoring today's costs and needs.</>,
     description: <>
       Expand renewable and nuclear energy, storage, grid modernization, domestic manufacturing, and energy efficiency through <strong>performance-based incentives</strong>. Invest in climate adaptation and resilient infrastructure. Reduce unnecessary permitting delays while maintaining safety and environmental standards, and require <strong>transparent costs</strong> and independent evaluation of major programs.
     </>,
@@ -156,7 +156,7 @@ const areas = [
     number: "15",
     formalTitle: "National Transportation Innovation Zones",
     title: "Transportation Should Serve You, Not Force You to Serve It",
-    intro: "A city should be more than a place to drive through.",
+    intro: <>A city should be <strong>more than a place to drive through</strong>.</>,
     description: <>
       Car-dominated development can separate neighbors, push local businesses farther apart, and make ordinary errands expensive and exhausting. It can discourage walking, limit independence, and turn streets into stressful places to cross rather than places to gather. A city should support the <strong>community and local economy</strong>, as well as people's mind, body, and soul, not organize daily life around moving cars. Create a federal program that funds communities to test walkable neighborhoods, mixed-use zoning, pedestrian-priority streets, cycling infrastructure, and expanded public transit. Evaluate affordability, accessibility, safety, economic activity, and <strong>transportation costs</strong>. Expand successful models while preserving local authority over participation and implementation.
     </>,
@@ -165,7 +165,7 @@ const areas = [
     number: "16",
     formalTitle: "Foreign Policy",
     title: "Strength Is Not a Blank Check",
-    intro: "Power with purpose. Strength with restraint. Peace with accountability.",
+    intro: <>Power with purpose. <strong>Strength with restraint</strong>. Peace with accountability.</>,
     description: <>
       Strengthen <strong>congressional oversight</strong> of military operations, require clearer public justification for extended interventions, prioritize diplomacy, and apply human-rights standards consistently to allies and adversaries. Recognize the genocide committed against Palestinians in Gaza as concluded by the UN Independent International Commission of Inquiry, reassess U.S. support for Israel accordingly, and prohibit federal contracts and military exports to companies knowingly facilitating <strong>serious human-rights abuses</strong>, subject to independent review and due process.
     </>,
@@ -174,7 +174,7 @@ const areas = [
     number: "17",
     formalTitle: "The American AI Dividend",
     title: "You Helped Build AI. Where's Your Money?",
-    intro: "The public helped build the future. The public deserves a stake in it.",
+    intro: <>The public helped build the future. The public <strong>deserves a stake</strong> in it.</>,
     description: <>
       Establish an independent <strong>AI sovereign wealth fund</strong> that acquires limited, minority, non-voting stakes in major AI companies over time. Prevent the fund from acquiring corporate control, establish transparent revenue mechanisms, require independent audits and long-term governance safeguards, and <strong>distribute investment returns</strong> directly to American citizens.
     </>,
