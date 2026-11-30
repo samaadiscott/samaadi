@@ -98,6 +98,12 @@ export default function ProjectsPage() {
                       aria-hidden="true"
                       className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#F2C94C] transition-transform duration-300 group-hover:scale-x-100"
                     />
+                  {project.title === "Rally" && (
+                                        <span
+                                          aria-hidden="true"
+                                          className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#FF6B35] transition-transform duration-300 group-hover:scale-x-100"
+                                        />
+                  )}
                   </>
                 )}
 
