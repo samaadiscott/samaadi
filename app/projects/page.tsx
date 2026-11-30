@@ -18,17 +18,17 @@ const rallyPrinciples = [
   {
     number: "01",
     title: "Real community",
-    text: "Help people find groups and shared interests around them.",
+    text: <>Help people find groups and <strong className="font-semibold text-[#171717]">shared interests</strong> around them.</>,
   },
   {
     number: "02",
     title: "Participation over attention",
-    text: "Make it easier to get involved instead of optimizing for endless scrolling.",
+    text: <>Make it easier to <strong className="font-semibold text-[#171717]">get involved</strong> instead of optimizing for endless scrolling.</>,
   },
   {
     number: "03",
     title: "People first",
-    text: "Build around connection, privacy, and local participation.",
+    text: <>Build around <strong className="font-semibold text-[#171717]">connection and privacy</strong>, with local participation at the center.</>,
   },
 ];
 
@@ -98,13 +98,14 @@ export default function ProjectsPage() {
                       aria-hidden="true"
                       className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#F2C94C] transition-transform duration-300 group-hover:scale-x-100"
                     />
-                  {project.title === "Rally" && (
-                                        <span
-                                          aria-hidden="true"
-                                          className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#FF6B35] transition-transform duration-300 group-hover:scale-x-100"
-                                        />
-                  )}
                   </>
+                )}
+                {project.title === "Rally" && (
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-[#FF6B35] transition-transform duration-300 group-hover:scale-x-100"
+                  />
+                )}
                 )}
 
                 <div className="flex items-start justify-between gap-4">
@@ -211,8 +212,8 @@ export default function ProjectsPage() {
                   <strong className="font-semibold text-[#171717]">
                     connecting people
                   </strong>{" "}
-                  with communities, activities, and opportunities to
-                  participate in real life.
+                  with communities, activities, and opportunities to{" "}
+                  <strong className="font-semibold text-[#171717]">participate in real life</strong>.
                 </p>
 
                 <p className="mt-5 max-w-xl font-sans text-base leading-[1.8] text-[#6B6B6B]">
@@ -221,7 +222,7 @@ export default function ProjectsPage() {
                   <strong className="font-semibold text-[#171717]">
                     discovering communities
                   </strong>{" "}
-                  and making participation easier.
+                  and <strong className="font-semibold text-[#171717]">making participation easier</strong>.
                 </p>
 
                 <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#E7E5DF] px-4 py-2 font-sans text-sm font-medium text-[#6B6B6B]">
@@ -260,7 +261,7 @@ export default function ProjectsPage() {
                       </h3>
 
                       <p className="mt-3 text-sm leading-6 text-[#6B6B66]">
-                        Discover communities, events, and people like you,
+                        Discover <strong className="font-semibold text-[#171717]">communities, events, and people</strong> like you,
                         around you.
                       </p>
                     </div>
@@ -288,7 +289,7 @@ export default function ProjectsPage() {
                                   Community space
                                 </p>
                                 <p className="mt-1 text-xs leading-5 text-[#6B6B66]">
-                                  A place to connect around shared interests.
+                                  A place to connect around <strong className="font-semibold text-[#171717]">shared interests</strong>.
                                 </p>
                               </div>
                             </div>
