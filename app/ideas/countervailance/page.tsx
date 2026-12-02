@@ -374,6 +374,9 @@ export default function CountervailancePage() {
             </a>
           </div>
         </section>
+        <p className="mx-auto mt-7 max-w-[800px] px-[6vw] pb-8 font-sans text-sm leading-[1.8] text-black/50">
+          This page is an overview, not the <a href="https://docs.google.com/document/d/10vc88JKkNPM6tvgCyUFty89aLTJn36lq/edit?usp=sharing&ouid=109046789529405891188&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164E63] underline underline-offset-4 transition-colors hover:text-[#A9161E]">complete policy text</a>. Proposals remain open to research, legal analysis, public scrutiny, and revision.
+        </p>
       </main>
     </>
   );
