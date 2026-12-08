@@ -46,9 +46,6 @@ export default function RootLayout({
         </noscript>
         <SitewideBanner />
         {children}
-        <footer className="border-t border-black/10 bg-[#F5F1EA] px-5 py-3 text-center font-sans text-[11px] font-medium tracking-[0.04em] text-black/45">
-          Made with substantial assistance from ChatGPT!
-        </footer>
         <DiscoveryTracker />
       </body>
     </html>
