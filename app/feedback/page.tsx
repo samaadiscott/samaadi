@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent } from "react";
+import type { FormEvent } from "react";
 import SiteNav from "@/components/SiteNav";
 
 export default function FeedbackPage() {
@@ -18,7 +18,7 @@ export default function FeedbackPage() {
 
   return (
     <>
-      <SiteNav activePage="home" />
+      <SiteNav activePage="feedback" />
       <main className="min-h-screen bg-[#F5F1EA] px-[6vw] py-[clamp(4rem,9vw,8rem)] text-[#171717]">
         <div className="mx-auto max-w-[900px]">
           <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#A9161E]">Your turn</p>
