@@ -15,12 +15,12 @@ const prideEssay = <>Plato’s argument suggests that when people believe they c
 const soulEssay = `I’ve been noticing that the desires, actions, and thoughts of your Ego (the conscious self) may take longer to become embedded in your Soul (the subconscious self). But when they do, they can settle deeply, shaping the part of you the world cannot directly see, even if it eventually sees the effects.`;
 const racismEssay = `Racism isn't always expressed as hatred toward another race; it's often also expressed as a claimed love for one's own. But love of one's group becomes racist when it depends on devaluing, excluding, or excusing harm to others. In that sense, racism can operate as a destructive language of belonging: it turns loyalty into indifference toward the harm done in the group's name, encourages fear, concentrates power, and builds systems that preserve that power. The problem isn't belonging or cultural pride. It's using them to justify domination or unequal treatment. That form of 'love' must be rooted out of society.`;
 const notes = [
-  "I have unrecognized greatness within me, so I'll give it to the world.",
+  "I have untapped greatness in me so I'm going to give it to the world.",
   "I don't want thinking to be my responsibility; I want it to be my freedom.",
-  "Winning through conquest is less admirable than winning without it. We should be so formidable that we can deter enemies without killing. Killing is a degree of losing.",
-  "The most interesting thing to me is the science of building a better world.",
-  "In worldly matters, others may be loyal to an ideology. My loyalty is to effectiveness.",
-  "It is a blessing to dream.",
+  "Winning by conquest is less to be admired than winning without conquest. We should be so formidable that we can simply deter the enemy without the need to kill. Killing is a form of losing.",
+  "What really interests me is the science of building a better world.",
+  "In all other respects people may be loyal to an ideology. My loyalty is to effectiveness.",
+  "It's a real blessing to dream.",
 ];
 
 export default function IdeasPage() {
@@ -36,10 +36,10 @@ export default function IdeasPage() {
               <h1 className="font-display text-[clamp(4.5rem,10vw,9rem)] leading-[0.82] tracking-[-0.025em]">THE INNER<br />WORKINGS.</h1>
             </div>
             <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed">I keep coming back to questions about <strong>what drives us</strong>, what restrains us, and how we build a society that reflects the better parts of human nature.</p>
+              <p className="font-sans text-lg leading-relaxed">I keep coming back to the question of what motivates us, what holds us back and how do we build a society that is in fact a reflection of the better aspects of our nature?</p>
               <details className="group mt-5">
                 <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-black/55 underline decoration-black/25 underline-offset-4">A little more about this page <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span></summary>
-                <p className="mt-3 font-sans text-sm leading-relaxed text-black/65">Some thoughts are political. Some are personal. Some involve <strong>following questions</strong> much further than I originally intended. There is no guarantee of a tidy conclusion. You have been warned. =)</p>
+                <p className="mt-3 font-sans text-sm leading-relaxed text-black/65">Some of the thoughts are political. Some are personal. Some of them take you down a route you didn't originally intend to go down. There's no guarantee of a clean conclusion. You've been warned. =)</p>
               </details>
             </div>
           </div>
