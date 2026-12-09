@@ -31,7 +31,7 @@ const areas = [
   {
     number: "01",
     formalTitle: "Democracy and Government Accountability",
-    title: "So, Who Put Them in Charge?",
+    title: "So who put them in charge?",
     intro: <>Public office is <strong>a responsibility</strong>, not a personal possession.</>,
     description: <>
       Strengthen <strong>congressional oversight</strong>, protect military independence, improve judicial ethics, protect whistleblowers, and make legislation and government contracting more transparent. The agenda also proposes a larger House of Representatives, multimember districts, proportional ranked-choice voting, and constitutional reform addressing <strong>money in elections</strong> and presidential immunity.
@@ -41,7 +41,7 @@ const areas = [
     number: "02",
     formalTitle: "Economic Fairness and Corporate Power",
     title: "A Little Less Untouchable, Please",
-    intro: <>A successful business should compete by <strong>serving people</strong>, not by making itself impossible to challenge.</>,
+    intro: <>A good business will win by serving the people, not by making it impossible to beat.</>,
     description: <>
       Strengthen antitrust enforcement, improve worker protections and wages, reform the tax system on the most extreme levels of wealth, restrict the most exploitative forms of private equity and put an end to the practice of 'buying' businesses. Support public-benefit grocery systems, public banks, affordable housing, independent businesses, and special economic zones for cooperatives and open-source startups. Hold digital advertising platforms accountable when they facilitate <strong>fraud</strong>.
     </>,
@@ -119,10 +119,10 @@ const areas = [
   {
     number: "11",
     formalTitle: "Information and Media",
-    title: "Who Gets to Shape What We Know?",
+    title: "Who gets to decide what we know?",
     intro: <>Free speech matters. So does access to <strong>reliable information</strong> and the ability to question it.</>,
     description: <>
-      Increase transparency in <strong>media ownership</strong>, political advertising, and algorithmic content systems while protecting freedom of speech. Support independent and local journalism, media literacy, public access to primary sources and government records, and clearer distinctions between <strong>reporting, analysis, and opinion</strong>.
+      Increase transparency in <strong>media ownership</strong>, political advertising, and algorithmic content systems whilst protecting freedom of speech. Support independent and local journalism, media literacy, public access to primary sources and government records, and clearer distinctions between <strong>reporting, analysis, and opinion</strong>.
     </>,
   },
   {
@@ -174,9 +174,9 @@ const areas = [
     number: "17",
     formalTitle: "The American AI Dividend",
     title: "You Helped Build AI. Where's Your Money?",
-    intro: <>The public helped build the future. The public <strong>deserves a stake</strong> in it.</>,
+    intro: <>The public helped to build the future. The public should have a stake in it.</>,
     description: <>
-      Establish an independent <strong>AI sovereign wealth fund</strong> that acquires limited, minority, non-voting stakes in major AI companies over time. Prevent the fund from acquiring corporate control, establish transparent revenue mechanisms, require independent audits and long-term governance safeguards, and <strong>distribute investment returns</strong> directly to American citizens.
+      Create an independent AI sovereign wealth fund that, over time, takes limited, minority, non-voting stakes in major AI companies. The fund must not take corporate control of any of the companies it invests in. The fund must have transparent revenue-generation mechanisms, independent audits, and long-term governance safeguards, and returns on the investment must be paid directly to the American people.
     </>,
   },
 ];
@@ -193,22 +193,22 @@ export default function CountervailancePage() {
           <div aria-hidden="true" className="pointer-events-none absolute -right-[8vw] -top-[12vw] h-[40vw] w-[40vw] rounded-full bg-[#F2C94C]/20 blur-[6vw]" />
 
           <div className="relative mx-auto max-w-[1200px]">
-            <p className="mb-6 font-sans text-sm font-semibold tracking-[0.08em] text-[#F2C94C]">COUNTERVAILANCE · THE ACCOUNTABILITY AGENDA</p>
+            <p className="mb-6 font-sans text-sm font-semibold tracking-[0.08em] text-[#F2C94C]">THE ACCOUNTABILITY AGENDA</p>
             <h1 className="max-w-[1100px] font-display text-[clamp(4.2rem,12vw,10.5rem)] leading-[0.8]">
-              Power should<br />never lack a<br />counterweight.
+              Power should<br />always have a<br />counterweight.
             </h1>
 
             <div className="mt-10 grid gap-8 md:grid-cols-[1.1fr_0.9fr] md:items-end">
               <div>
                 <p className="max-w-[700px] font-sans text-[clamp(1.1rem,2vw,1.5rem)] leading-[1.6] text-white/90">
-                  Start with one question really: <strong>who has the power</strong>, and who gets to check it?
+                  Start with one question: <strong>who has the power</strong>, and who gets to check it?
                 </p>
                 <details className="group mt-4 max-w-[660px]">
                   <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#F2C94C] underline decoration-white/40 underline-offset-4">
                     What does that mean? <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <p className="mt-3 font-sans leading-[1.8] text-white/75">
-                    Countervailance is a working policy agenda to make power answerable, to change the rules that protect the powerful and to build systems that serve the people who are affected by them.
+                    Countervailance is a working policy agenda to make power answerable, change the rules that protect the powerful, and build systems that serve the people affected by them.
                   </p>
                 </details>
               </div>
@@ -228,7 +228,7 @@ export default function CountervailancePage() {
           <div className="mx-auto grid max-w-[1200px] gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
               <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">First, the ground rules</p>
-              <h2 className="mt-4 font-display text-[clamp(3.4rem,7vw,6rem)] leading-[0.86]">Government: useful tool, terrible religion.</h2>
+              <h2 className="mt-4 font-display text-[clamp(3.4rem,7vw,6rem)] leading-[0.86]">Government: a useful tool, a terrible religion.</h2>
             </div>
             <div className="max-w-[720px]">
               <p className="font-sans text-lg leading-[1.8] text-black/75">
@@ -236,11 +236,11 @@ export default function CountervailancePage() {
               </p>
               <details className="group mt-4">
                 <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#164E63] underline underline-offset-4">
-                  When should government step in? <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
+                  When should the Government get involved? <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <div className="mt-3 space-y-3 font-sans text-sm leading-[1.8] text-black/65">
                   <p>Government should be the <strong>real remedy</strong> for market failure, concentrated power, systemic risk and abuse of authority.</p>
-                  <p>When government does act it should set out clear objectives, be transparent about the costs involved, measure the outcomes and be prepared to change direction if the evidence suggests that is the right thing to do.</p>
+                  <p>When the government does act, it should set out clear objectives, be transparent about the costs involved, measure the outcomes, and be prepared to change direction if the evidence suggests that is the right thing to do.</p>
                 </div>
               </details>
             </div>
@@ -260,7 +260,7 @@ export default function CountervailancePage() {
                 A little more context <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
               </summary>
               <p className="mt-3 font-sans text-sm leading-[1.8] text-black/60">
-                The agenda is open to criticism. None of the proposed solutions are going to get a free run.
+                The agenda is open to criticism. None of the proposed solutions will get a free run.
               </p>
             </details>
 
@@ -279,10 +279,10 @@ export default function CountervailancePage() {
         {/* A QUICK MAP */}
         <section id="agenda" className="scroll-mt-8 bg-white px-[6vw] py-[clamp(4rem,8vw,7rem)]">
           <div className="mx-auto max-w-[1200px]">
-            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">A map, not a magic wand 🗺️</p>
-            <h2 className="mt-4 max-w-[1000px] font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">Seventeen areas.<br />One basic question.</h2>
+            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">A map, not a magic wand</p>
+            <h2 className="mt-4 max-w-[1000px] font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">17 areas.<br />One core question.</h2>
             <p className="mt-6 max-w-[720px] font-sans leading-[1.8] text-black/70">
-              Seventeen subjects. <strong>No required order.</strong> Start wherever your curiosity takes you.
+              17 subjects. No prescribed order. Start wherever your interest leads you.
             </p>
 
             <nav aria-label="Jump to a policy area" className="mt-9 flex flex-wrap gap-2">
@@ -331,7 +331,7 @@ export default function CountervailancePage() {
                   <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/75">
                     <p>Establish an Executive Demerit system administered by the Executive Office to publicly identify serious failures in <strong>ethics and accountability</strong>, safety, transparency, or public stewardship.</p>
                     <p>A demerit would require verified misconduct, abuse of authority, gross negligence, or a serious failure of responsibility causing significant public harm or substantial erosion of public trust. An <strong>independent bipartisan panel</strong> would review the evidence and publicly explain its recommendation.</p>
-                    <p>It would be a <em>public accountability</em> measure, not a criminal or civil punishment. It could not be issued solely for political disagreement, ideology, lawful unpopular speech, or disagreement over policy. Demerits should be rare enough not to become <strong>another partisan weapon</strong>.</p>
+                    <p>It would be a <em>public accountability</em> measure, not a criminal or civil punishment. It could not be issued simply because of political disagreement, ideological disagreement, lawful and unpopular speech, or policy disagreement. The demerit would be so rare that it wouldn't become another tool in the partisan arsenal.</p>
                   </div>
                 </details>
               </article>
@@ -344,8 +344,8 @@ export default function CountervailancePage() {
                   </summary>
                   <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/80">
                     <p>Ask the same questions of every institution: who has the power, who checks it, what evidence supports its use, who can challenge the decision, and <strong>what happens when it fails</strong>?</p>
-                    <p>No corporation should dictate a market's terms without competition. No government agency should evade oversight. No technology platform should control your information without giving you <strong>meaningful agency over it</strong>. No intelligence agency should be beyond democratic review. No political ally should receive an exemption from standards applied to an adversary.</p>
-                    <p>No institution should operate <strong>without accountability</strong>.</p>
+                    <p>No company should be in a position to set the terms of a market without competition. No government body should be above oversight. No tech platform should be able to control your information without giving you real agency over it. No intelligence agency should be above democratic scrutiny. No political ally should be entitled to an exemption from the standards that would apply to an enemy.</p>
+                    <p>No organization should be running without some form of accountability.</p>
                   </div>
                 </details>
               </article>
@@ -361,7 +361,7 @@ export default function CountervailancePage() {
             <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-black/55">And that's the point</p>
             <h2 className="mt-5 max-w-[950px] font-display text-[clamp(4rem,10vw,9rem)] leading-[0.8]">Power is a<br />responsibility.</h2>
             <p className="mt-8 max-w-[720px] font-sans text-lg leading-[1.8]">
-              Power's purpose is to <strong>build better systems</strong>. Democracy is strongest when <strong>power is distributed</strong>, institutions can be challenged, people are informed, and accountability still applies when it is inconvenient.
+              Power exists to build better systems. Democracy is strongest when power is widely distributed, institutions can be challenged, people are properly informed, and accountability remains even when it's inconvenient.
             </p>
             <p className="mt-6 font-display text-3xl">Power should never lack a counterweight.</p>
             <nav aria-label="Explore more of Samaadi.net" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 font-sans text-sm font-bold">
@@ -375,7 +375,7 @@ export default function CountervailancePage() {
           </div>
         </section>
         <p className="mx-auto mt-7 max-w-[800px] px-[6vw] pb-8 font-sans text-sm leading-[1.8] text-black/50">
-          This page is an overview, not the <a href="https://docs.google.com/document/d/10vc88JKkNPM6tvgCyUFty89aLTJn36lq/edit?usp=sharing&ouid=109046789529405891188&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164E63] underline underline-offset-4 transition-colors hover:text-[#A9161E]">complete policy text</a>. Proposals remain open to research, legal analysis, public scrutiny, and revision.
+          This is an overview page, not the <a href="https://docs.google.com/document/d/10vc88JKkNPM6tvgCyUFty89aLTJn36lq/edit?usp=sharing&ouid=109046789529405891188&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164E63] underline underline-offset-4 transition-colors hover:text-[#A9161E]">full policy text</a>. Proposals are still open to research, legal analysis, public comment, and amendment.
         </p>
       </main>
     </>
