@@ -101,7 +101,7 @@ const smobRoles = [
     emphasis: ["social media role", "still taking shape"],
     status: "Current role",
     description:
-      "I've taken on the county Student Member of the Board's social media role. The responsibilities and direction of the work are still taking shape.",
+      "I've taken on the county Student Member of the Board's social media role. The responsibilities and direction of the work are still in the works.",
   },
   {
     title: "Maryland State SMOB Advisory Council",
@@ -175,7 +175,7 @@ export default function CivicPage() {
             <h1 className="max-w-[1200px] font-display text-[clamp(3.8rem,10vw,9.5rem)] leading-[0.84] tracking-[-0.025em]">
               Making youth
               <br />
-              programs around
+              programs in and around
               <br />
               Annapolis work
               <br />
@@ -201,13 +201,13 @@ export default function CivicPage() {
                 The thing I'm trying to change
               </p>
               <h2 className="mt-6 font-display text-[clamp(3.4rem,7vw,6.5rem)] leading-[0.86]">
-                Okay, but
+                Right, so
                 <br />
                 can we
                 <br />
                 actually do
                 <br />
-                something?
+                anything?
               </h2>
             </div>
 
@@ -466,9 +466,9 @@ export default function CivicPage() {
                 Outside the meeting room
               </p>
               <h2 className="font-display text-[clamp(3.8rem,8vw,7.5rem)] leading-[0.84]">
-                And yes,
+                And yes, I do
                 <br />
-                I talk about it.
+                talk about it:
               </h2>
             </div>
 
@@ -540,7 +540,7 @@ export default function CivicPage() {
             <h2 className="font-display text-[clamp(3.8rem,8vw,7.5rem)] leading-[0.84]">
               Still more
               <br />
-              to get done.
+              to do.
             </h2>
             <div className="flex flex-col items-start gap-6">
               <p className="max-w-xl font-sans text-base leading-7 text-black/65">
