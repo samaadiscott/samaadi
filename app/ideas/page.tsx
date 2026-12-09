@@ -48,7 +48,7 @@ export default function IdeasPage() {
         <section className="mx-auto grid max-w-[1440px] gap-12 px-[6vw] py-[11vh] lg:grid-cols-[0.35fr_1fr]">
           <aside className="lg:pt-2"><p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">01 / Philosophy</p></aside>
           <article className="max-w-3xl">
-            <h2 className="mb-8 font-display text-[clamp(2.7rem,5.5vw,5rem)] leading-[0.9]">01 / Philosophy: The Unconscious, Religion &amp; God</h2>
+            <h2 className="mb-8 font-display text-[clamp(2.7rem,5.5vw,5rem)] leading-[0.9]">THE UNCONSCIOUS,<br />RELIGION &amp; GOD.</h2>
             <details className="group border-y border-black/15 py-5">
               <summary className="cursor-pointer list-none font-sans text-sm font-bold underline decoration-[#CF1C25] underline-offset-4">Read the full writing <span aria-hidden="true" className="ml-2 inline-block transition-transform group-open:rotate-45">+</span></summary>
               <div className="mt-7 space-y-7 font-sans text-base leading-[1.85] text-black/80">
