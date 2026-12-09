@@ -187,7 +187,7 @@ export default function CivicPage() {
                 An invitation is all very well. A proper say is better.
               </p>
               <p className="max-w-3xl font-sans text-lg leading-[1.8] text-black/65">
-                <EmphasizedText text="I'm interested in what happens when young people get more than an invitation to participate. When we get the chance to organize, make decisions, and take action." emphasis={["young people", "organize, make decisions"]} />
+                <EmphasizedText text="An invitation is all very well. A proper say is better." emphasis={["young people", "organize, make decisions"]} />
               </p>
             </div>
           </div>
@@ -213,13 +213,13 @@ export default function CivicPage() {
 
             <div className="flex flex-col justify-end gap-6 pb-1">
               <p className="font-sans text-lg leading-[1.8] text-white/75">
-                <EmphasizedText text="Young people have opinions about our schools and communities. But having a voice and having a meaningful way to use it are two different things." emphasis={["opinions", "meaningful way"]} />
+                <EmphasizedText text="You don't have to be great to make a difference. You need to show up." emphasis={["opinions", "meaningful way"]} />
               </p>
               <p className="font-sans text-lg leading-[1.8] text-white/75">
-                <EmphasizedText text="I want to help close that gap by building organizations, bringing people together, communicating ideas, and making institutions more responsive to the people they affect." emphasis={["close that gap"]} />
+                <EmphasizedText text="" emphasis={["close that gap"]} />
               </p>
               <p className="border-l-2 border-[#E05A60] pl-5 font-display text-[clamp(1.8rem,3vw,2.8rem)] leading-[1.05] text-white">
-                You don't have to be great to make a difference. You just need to show up.
+                You don't have to be great to make a difference. You need to show up.
               </p>
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function CivicPage() {
                 taking shape.
               </h2>
               <p className="max-w-md font-sans text-base leading-7 text-black/55">
-                <EmphasizedText text="Three initiatives, each with its own context, name and status, with links where available." emphasis={["Different settings", "young people"]} />
+                <EmphasizedText text="The page has a series of initiatives with their context, name, status, and (where available) a link." emphasis={["Different settings", "young people"]} />
               </p>
             </div>
 
@@ -374,7 +374,7 @@ export default function CivicPage() {
             <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:items-end md:gap-16">
               <h2 className="font-display text-[clamp(3.5rem,7vw,6.5rem)] leading-[0.86]">Reach, work,<br />results.</h2>
               <p className="max-w-2xl font-sans text-base leading-7 text-black/60">
-                Titles tell you where I served. These numbers add context: <strong>what I produced</strong> and <strong>what reached an audience</strong>.
+                The titles tell you where I've worked. The numbers give you context on what I've produced and who I've reached.
               </p>
             </div>
             <div className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -402,7 +402,7 @@ export default function CivicPage() {
               </article>
             </div>
             <p className="mt-10 border-t border-black/10 pt-5 font-sans text-xs leading-6 text-black/45">
-              Context matters: posts measure <strong>output</strong>, views measure <strong>reported reach</strong>, and book sales are a <strong>direct result</strong>. I do not treat those as interchangeable.
+              Context is important. Posts measure output, views measure reported reach, and book sales are a direct result. I don't treat those as being the same thing at all.
             </p>
           </div>
         </section>
@@ -548,7 +548,7 @@ export default function CivicPage() {
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href="#work" className={primaryCta}>
-                  <span>Let my work shape your perspective</span>
+                  <span>Let my work inform your view</span>
                   <span
                     aria-hidden="true"
                     className="inline-block origin-center transition-transform duration-200 ease-out group-hover:rotate-[-18deg] group-hover:scale-110"
