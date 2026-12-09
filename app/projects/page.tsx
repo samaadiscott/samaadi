@@ -54,7 +54,7 @@ export default function ProjectsPage() {
             <p className="mt-[2.36vw] max-w-[38rem] font-sans text-[clamp(1rem,1.3vw,1.25rem)] leading-[1.65] text-black/60">
               Ideas are fun.{" "}
               <strong className="font-semibold text-[#171717]">
-                Getting them to actually work
+                Getting them to work
               </strong>{" "}
               is a different ball game altogether. A few attempts at taking something from 'what if?' to 'what happens if I actually build it?'
             </p>
@@ -146,7 +146,7 @@ export default function ProjectsPage() {
                         <strong className="font-semibold text-white">
                           concentrated power
                         </strong>{" "}
-                        more accountable, transparent, and responsive to people.
+                        more accountable, transparent, and responsive to the people.
                       </>
                     )}
                   </p>
@@ -200,21 +200,21 @@ export default function ProjectsPage() {
                 </h2>
 
                 <p className="mt-7 max-w-xl font-sans text-lg leading-[1.7] text-[#6B6B6B]">
-                  Rally is a community app I’m designing and building.
-                  It’s an attempt to make digital spaces
+                  Rally is a community app that I'm building and designing.
+                  It's an attempt to make digital spaces
                   better at{" "}
                   <strong className="font-semibold text-[#171717]">
                     connecting people
                   </strong>{" "}
                   with communities, activities, and opportunities to{" "}
-                  <strong className="font-semibold text-[#171717]">participate in real life</strong>.
+                  <strong className="font-semibold text-[#171717]">get involved in real life</strong>.
                 </p>
 
                 <p className="mt-5 max-w-xl font-sans text-base leading-[1.8] text-[#6B6B6B]">
-                  Instead of competing for attention through followers,
-                  likes, and endless feeds, Rally focuses on{" "}
+                  Rather than fighting for attention through followers,
+                  likes, and endless feeds, Rally helps people find{" "}
                   <strong className="font-semibold text-[#171717]">
-                    discovering communities
+                    communities
                   </strong>{" "}
                   and <strong className="font-semibold text-[#171717]">making participation easier</strong>.
                 </p>
@@ -255,7 +255,7 @@ export default function ProjectsPage() {
                       </h3>
 
                       <p className="mt-3 text-sm leading-6 text-[#6B6B66]">
-                        Discover communities, events, and people like you,
+                        Discover communities, events, and people like you
                         around you.
                       </p>
                     </div>
