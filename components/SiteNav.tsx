@@ -120,6 +120,19 @@ export default function SiteNav({ activePage }: SiteNavProps) {
             About
           </a>
           <a
+            href="/feedback"
+            aria-current={activePage === "feedback" ? "page" : undefined}
+            className={`relative py-[1.2vh] text-white transition-opacity hover:opacity-60 ${
+              activePage === "feedback" ? "font-bold" : "font-medium"
+            }`}
+          >
+            Feedback
+            {activePage === "feedback" && (
+              <span className="absolute bottom-0 left-1/2 h-[7px] w-[calc(100%+0.8rem)] -translate-x-1/2 bg-[#A9161E]" />
+            )}
+          </a>
+
+          <a
             href="/search"
             aria-label="Search the site"
             className={`inline-flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10 hover:text-white ${activePage === "search" ? "bg-white/10" : ""}`}
