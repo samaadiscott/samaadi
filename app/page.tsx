@@ -55,7 +55,7 @@ export default function Home() {
 
               <div className="mt-[2.36vh] ml-[38.2%] w-[61.8%] max-w-[760px]">
                 <p className="font-sans text-[clamp(1rem,1.46vw,1.45rem)] font-medium leading-[1.45] text-white">
-                  I'm interested in how society works, what people can achieve and what they can build, and how we can get our systems to work better and work for us.
+                  I'm interested in how <strong>society works</strong>, what <strong>people can achieve</strong> and what they can <strong>build</strong>, and how we can get our systems to work better and work for us.
                 </p>
 
                 <div className="mt-[1.8vh] flex flex-wrap items-center gap-[1.2vw]">
@@ -83,7 +83,7 @@ export default function Home() {
                 <p className="mb-3 font-sans text-xs font-extrabold uppercase tracking-[0.18em] text-[#164E63]">What you can expect</p>
                 <h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.86] text-[#171717]">THE SAMAADI PROMISE.</h2>
               </div>
-              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a much clearer picture of how society works, why it works that way and where you can actually go and make a difference.</p>
+              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a <strong>much clearer picture</strong> of how society works, why it works that way and where you can <strong>actually go and make a difference</strong>.</p>
             </div>
             <div className="grid gap-5 border-t border-black/15 pt-7 md:grid-cols-2 md:gap-10">
               <div className="flex items-start gap-5">
@@ -109,10 +109,10 @@ export default function Home() {
 
             <div className="flex flex-col justify-center">
               <p className="font-sans text-lg leading-[1.8] text-black/75">
-                So many aspects of our everyday lives are determined by systems which we didn't design at all: schools, markets, technology, government and the rules that bind them all together.
+                So many aspects of our everyday lives are determined by <strong>systems which we didn't design at all</strong>: schools, markets, technology, government and the rules that bind them all together.
               </p>
               <p className="mt-5 max-w-[680px] font-sans text-base leading-[1.8] text-black/65">
-                They can open doors and create opportunities, just as easily as they can shut people out. If something's not working then it's worth asking better questions.
+                They can <strong>open doors</strong> and create opportunities, just as easily as they can <strong>shut people out</strong>. If something's not working then it's worth <strong>asking better questions</strong>.
               </p>
 
               <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -147,13 +147,13 @@ export default function Home() {
                   I'm interested in how society works, what people can actually achieve and what they can build, and how we can get our systems to work better and work for us.
                 </p>
                 <p>
-                  That's what drives me. I build things, I live in the world of the systems of society, I make videos, I write about ideas and I ask the questions that people would rather you didn't.
+                  That's what <strong>drives me</strong>. I <strong>build things</strong>, I live in the world of the systems of society, I <strong>make videos</strong>, I write about ideas and I ask the <strong>questions that people would rather you didn't</strong>.
                 </p>
                 <p>
-                  You don't need to have it all figured out before you actually start. You learn by doing, by building, by getting it wrong and then making it better.
+                  You don't need to <strong>have it all figured out</strong> before you actually start. You learn by doing, by building, by getting it wrong and then <strong>making it better</strong>.
                 </p>
                 <p className="text-white">
-                  That's what I'm doing. This is the site where I'm putting it all together.
+                  That's <strong>what I'm doing</strong>. This is the site where I'm <strong>putting it all together</strong>.
                 </p>
 
                 <div className="mt-4 flex flex-wrap gap-4">
