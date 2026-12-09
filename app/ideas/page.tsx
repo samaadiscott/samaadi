@@ -12,7 +12,7 @@ const mainEssay = [
 ];
 
 const prideEssay = <>Plato’s argument suggests that when people believe they can act unjustly without consequence, they will. Perhaps the Unconscious’s constant judgment helps restrain that impulse. The reason pride is considered the worst sin <em>is</em> that it can lead you to believe your Ego or Soul is greater than God. It can also convince you that you are above the judgment of the Unconscious. Once you're convinced of that, you may feel free to act unjustly. The more often you act unjustly, the more vulnerable your Soul, and eventually your Ego, may become to obsession with those actions.</>;
-const soulEssay = `I’ve been noticing that the desires, actions, and thoughts of your Ego (the conscious self) may take longer to become embedded in your Soul (the subconscious self). But when they do, they can settle deeply, shaping the part of you the world cannot directly see, even if it eventually sees the effects.`;
+const soulEssay = `The Ego's desires, actions, and thoughts may take a long time to get embedded in the Soul. Once they have, they can settle in very deeply and become the part of the person which the world can't see (even if it can see the consequences).`;
 const racismEssay = `Racism isn't necessarily hatred of another race. It can also be expressed as a claimed love of your own race. That love becomes racist when it is predicated on devaluing, excluding, or excusing harm to others. In that sense, it can be a destructive language of belonging: it turns loyalty into apathy toward harm done in the group's name, breeds fear, concentrates power, and builds systems to preserve it. The problem isn't belonging or ethnic pride. The problem is using those things to justify domination and unequal treatment. That form of 'love' has to be unrooted from society.`;
 const notes = [
   "I have untapped greatness in me, so I'm going to give it to the world.",
@@ -55,7 +55,7 @@ export default function IdeasPage() {
                 {mainEssay.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
               </div>
             </details>
-            <div className="my-12 border-l-[3px] border-[#CF1C25] py-2 pl-6"><p className="font-display text-3xl leading-tight">What if the unconscious is man's portal to experience God?</p></div>
+            <div className="my-12 border-l-[3px] border-[#CF1C25] py-2 pl-6"><p className="font-display text-3xl leading-tight">What if the unconscious is man's gateway into the experience of God?</p></div>
           </article>
         </section>
 
