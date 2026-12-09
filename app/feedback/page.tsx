@@ -89,7 +89,7 @@ export default function FeedbackPage() {
 
             {status === "success" && (
               <p role="status" aria-live="polite" className="border border-green-800/20 bg-green-900/5 px-4 py-3 font-sans text-sm text-green-900">
-                Feedback sent. Thanks for taking the time to write.
+                Feedback sent. Thanks for taking the time to write!
               </p>
             )}
             {status === "error" && (
