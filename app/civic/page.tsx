@@ -101,7 +101,7 @@ const smobRoles = [
     emphasis: ["social media role", "still taking shape"],
     status: "Current role",
     description:
-      "I've taken on the county Student Member of the Board's social media role. The responsibilities and direction of the work are still in the works.",
+      "I've taken on the county Student Member of the Board's social media role. The responsibilities and direction of the work are still taking shape.",
   },
   {
     title: "Maryland State SMOB Advisory Council",
@@ -186,9 +186,6 @@ export default function CivicPage() {
               <p className="max-w-md font-display text-[clamp(1.8rem,3.2vw,3rem)] leading-[0.98]">
                 An invitation is all very well. A proper say is better.
               </p>
-              <p className="max-w-3xl font-sans text-lg leading-[1.8] text-black/65">
-                <EmphasizedText text="An invitation is all very well. A proper say is better." emphasis={["young people", "organize, make decisions"]} />
-              </p>
             </div>
           </div>
         </section>
@@ -212,12 +209,6 @@ export default function CivicPage() {
             </div>
 
             <div className="flex flex-col justify-end gap-6 pb-1">
-              <p className="font-sans text-lg leading-[1.8] text-white/75">
-                <EmphasizedText text="You don't have to be great to make a difference. You need to show up." emphasis={["opinions", "meaningful way"]} />
-              </p>
-              <p className="font-sans text-lg leading-[1.8] text-white/75">
-                <EmphasizedText text="" emphasis={["close that gap"]} />
-              </p>
               <p className="border-l-2 border-[#E05A60] pl-5 font-display text-[clamp(1.8rem,3vw,2.8rem)] leading-[1.05] text-white">
                 You don't have to be great to make a difference. You need to show up.
               </p>
@@ -236,10 +227,10 @@ export default function CivicPage() {
               <h2 className="font-display text-[clamp(3.8rem,8vw,7.5rem)] leading-[0.85]">
                 Three things
                 <br />
-                taking shape.
+                in the works.
               </h2>
               <p className="max-w-md font-sans text-base leading-7 text-black/55">
-                <EmphasizedText text="The page has a series of initiatives with their context, name, status, and (where available) a link." emphasis={["Different settings", "young people"]} />
+                The page has a series of initiatives with their context, name, status, and (where available) a link.
               </p>
             </div>
 
@@ -544,7 +535,7 @@ export default function CivicPage() {
             </h2>
             <div className="flex flex-col items-start gap-6">
               <p className="max-w-xl font-sans text-base leading-7 text-black/65">
-                <EmphasizedText text="Let my work inform your view." emphasis={["ongoing", "more questions"]} />
+                Let my work inform your view.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href="#work" className={primaryCta}>
