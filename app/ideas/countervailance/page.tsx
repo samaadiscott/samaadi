@@ -292,8 +292,8 @@ export default function CountervailancePage() {
                     <span aria-hidden="true" className="shrink-0 text-2xl text-[#F2C94C] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/75">
-                    <p>Establish an Executive Demerit system administered by the Executive Office to publicly identify serious failures in <strong>ethics and accountability</strong>, safety, transparency, or public stewardship.</p>
-                    <p>A demerit would require verified misconduct, abuse of authority, gross negligence, or a serious failure of responsibility causing significant public harm or substantial erosion of public trust. An <strong>independent bipartisan panel</strong> would review the evidence and publicly explain its recommendation.</p>
+                    <p>Establish an Executive Demerit system, run by the Executive Office, to publicly flag serious failures in ethics and accountability, safety, transparency, or public stewardship.</p>
+                    <p>A demerit would require proven misconduct, abuse of authority, gross negligence, or a serious failure of responsibility that results in significant public detriment or substantially erodes public trust. An independent bipartisan panel would review the evidence and make a public recommendation.</p>
                     <p>It would be a <em>public accountability</em> measure, not a criminal or civil punishment. It could not be issued simply because of political disagreement, ideological disagreement, lawful and unpopular speech, or policy disagreement. The demerit would be so rare that it wouldn't become another tool in the partisan arsenal.</p>
                   </div>
                 </details>
@@ -321,7 +321,7 @@ export default function CountervailancePage() {
         <section className="relative overflow-hidden bg-[#F2C94C] px-[6vw] py-[clamp(5rem,10vw,9rem)]">
           <div aria-hidden="true" className="pointer-events-none absolute -right-[5vw] -top-[10vw] h-[30vw] w-[30vw] rounded-full bg-[#E05A60]/20 blur-[5vw]" />
           <div className="relative mx-auto max-w-[1200px]">
-            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-black/55">And that's the point</p>
+            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-black/55">And that's the point.</p>
             <h2 className="mt-5 max-w-[950px] font-display text-[clamp(4rem,10vw,9rem)] leading-[0.8]">Power is a<br />responsibility.</h2>
             <p className="mt-8 max-w-[720px] font-sans text-lg leading-[1.8]">
               Power exists to build better systems. Democracy is strongest when power is widely distributed, institutions can be challenged, people are properly informed, and accountability remains even when it's inconvenient.
