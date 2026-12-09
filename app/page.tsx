@@ -66,7 +66,7 @@ export default function Home() {
                   </p>
 
                   <a href="#work" className={primaryCta}>
-                    <span>Let my work shape your perspective</span>
+                    <span>Let my work inform your view</span>
                     <span aria-hidden="true" className="inline-block origin-center transition-transform duration-200 ease-out group-hover:rotate-[-18deg] group-hover:scale-110">😁</span>
                   </a>
                 </div>
@@ -83,7 +83,7 @@ export default function Home() {
                 <p className="mb-3 font-sans text-xs font-extrabold uppercase tracking-[0.18em] text-[#164E63]">What you can expect</p>
                 <h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.86] text-[#171717]">THE SAMAADI PROMISE.</h2>
               </div>
-              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a <strong>much clearer picture</strong> of how society works, why it works that way and where you can <strong>actually go and make a difference</strong>.</p>
+              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a <strong>much clearer picture</strong> of how society works, why it works that way, and where you can <strong>actually go and make a difference</strong>.</p>
             </div>
             <div className="grid gap-5 border-t border-black/15 pt-7 md:grid-cols-2 md:gap-10">
               <div className="flex items-start gap-5">
@@ -109,10 +109,10 @@ export default function Home() {
 
             <div className="flex flex-col justify-center">
               <p className="font-sans text-lg leading-[1.8] text-black/75">
-                So many aspects of our everyday lives are determined by <strong>systems which we didn't design at all</strong>: schools, markets, technology, government and the rules that bind them all together.
+                So many aspects of our everyday lives are shaped by <strong>systems we didn't design</strong>: schools, markets, technology, government, and the rules that bind them all together.
               </p>
               <p className="mt-5 max-w-[680px] font-sans text-base leading-[1.8] text-black/65">
-                They can <strong>open doors</strong> and create opportunities, just as easily as they can <strong>shut people out</strong>. If something's not working then it's worth <strong>asking better questions</strong>.
+                They can <strong>open doors</strong> and create opportunities, just as easily as they can <strong>shut people out</strong>. If something isn't working, it's worth <strong>asking better questions</strong>.
               </p>
 
               <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -133,12 +133,12 @@ export default function Home() {
             <div className="grid gap-[5vw] md:grid-cols-[1fr_1fr]">
               <div className="md:order-2">
                 <h2 className="max-w-[700px] font-display text-[clamp(4rem,9.44vw,9rem)] leading-[0.82]">
-                  I’m figuring it out
+                  I'm working it out
                   <br />
                   by doing it
                 </h2>
                 <p className="mt-[2.36vw] max-w-[25rem] font-sans text-[0.95rem] leading-[1.6] text-white/65">
-                  Which is definitely a <strong>more interesting way</strong> to learn anyway!
+                  Which is definitely a <strong>far more interesting way</strong> to learn, all the same!
                 </p>
               </div>
 
@@ -147,7 +147,7 @@ export default function Home() {
                   I'm interested in how society works, what people can actually achieve and what they can build, and how we can get our systems to work better and work for us.
                 </p>
                 <p>
-                  That's what <strong>drives me</strong>. I <strong>build things</strong>, I live in the world of the systems of society, I <strong>make videos</strong>, I write about ideas and I ask the <strong>questions that people would rather you didn't</strong>.
+                  That's what <strong>drives me</strong>. I <strong>build things</strong>, live in the world of society's systems, I <strong>make videos</strong>, I write about ideas and ask the <strong>questions people would rather you didn't</strong>.
                 </p>
                 <p>
                   You don't need to <strong>have it all figured out</strong> before you actually start. You learn by doing, by building, by getting it wrong and then <strong>making it better</strong>.
@@ -202,7 +202,7 @@ export default function Home() {
                 </article>
               </div>
               <p className="mt-7 max-w-3xl font-sans text-xs leading-6 text-white/45">
-                These figures describe different things: book sales are an <strong>outcome</strong>, posts are <strong>output</strong>, and views are <strong>reported reach</strong>. They are not interchangeable.
+                These numbers represent different things entirely. Book sales are an <strong>outcome</strong>. Posts are <strong>output</strong>. Views are <strong>reported reach</strong>. They're not the same thing at all.
               </p>
             </div>
           </div>
@@ -220,14 +220,14 @@ export default function Home() {
                   plan
                 </h2>
                 <p className="mt-[1.8vw] max-w-[25rem] font-sans text-base leading-[1.65] text-black/65">
-                  Three ways to move from <strong>understanding the world</strong> to <strong>doing something about it</strong>.
+                  A path from curiosity to action. Three ways of going from 'I understand the world' to 'I'm going to do something about it'.
                 </p>
               </div>
               <div className="w-full md:w-[61.8%]">
                 {[
-                  { title: "Explore", text: <>Understand the <strong>systems shaping everyday life</strong>, from schools and technology to markets and government.</>, href: "/civic" },
-                  { title: "Question", text: <>Examine the ideas behind those systems, <strong>test assumptions</strong>, and ask who holds power and who benefits.</>, href: "/ideas" },
-                  { title: "Build", text: <>Turn what you learn into <strong>initiatives and projects</strong>, and practical ways to make things better.</>, href: "/projects" },
+                  { title: "Explore", text: <>Understand the systems that shape our lives: schools, technology, markets and government.</>, href: "/civic" },
+                  { title: "Question", text: <>Look at the underlying ideas of those systems, test the assumptions, and ask who has the power and who benefits.</>, href: "/ideas" },
+                  { title: "Build", text: <>Turn what you learn into initiatives and projects and practical ways of doing things better.</>, href: "/projects" },
                 ].map((item, index) => (
                   <a
                     key={item.title}
@@ -253,17 +253,17 @@ export default function Home() {
         <section id="faq" className="px-[4.7vw] py-[7.64vw]">
           <div className="mx-auto grid max-w-[1440px] gap-[4vw] md:grid-cols-[0.8fr_1.2fr]">
             <div>
-              <p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">A few answers</p>
+              <p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">Good questions</p>
               <h2 className="font-display text-[clamp(4rem,9.44vw,8rem)] leading-[0.82]">GOOD<br />QUESTIONS.</h2>
               <p className="mt-6 max-w-sm font-sans text-base leading-[1.7] text-black/60">A little context before you explore.</p>
             </div>
             <div className="border-t border-black/20">
               {[
-                { q: "What is this site?", a: <>A home for my <strong>civic work, projects, and writing</strong>. It connects what I’m learning about society with the things I’m trying to build and improve.</> },
-                { q: "Who is this for?", a: <>This is for people who want to look beneath the surface of how society works: to <strong>understand why its systems operate</strong> as they do, <strong>question what is not working</strong>, and take part in improving them. You do not need a title or expertise, just genuine curiosity and a willingness to engage.</> },
-                { q: "What does “civic entrepreneur” mean?", a: <>Someone who approaches public problems <strong>like a builder</strong>: identifying what is not working, bringing people and ideas together, <strong>testing practical solutions</strong>, and putting an initiative into motion to address the problem.</> },
-                { q: "What is Countervailance?", a: <><a href="/ideas/countervailance" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Countervailance</a> is an accountability framework built around one principle: power should never lack a counterweight. It explores how institutions and people with power can be checked.</> },
-                { q: "Are these ideas final positions?", a: <>Not always. Some are <strong>developed arguments</strong>; others are questions, early thoughts, or <strong>works in progress</strong>. Disagreement and thoughtful criticism are welcome.</> },
+                { q: "What is this site?", a: <>A home for my civic work, my projects, and my writing. It's a place where what I'm learning about society connects to what I'm building and trying to improve.</> },
+                { q: "Who is this for?", a: <>This is for the people who want to go beneath the surface of how society actually works. It's about understanding why society's systems work as they do, questioning what's not working, and helping improve them. You don't need a title or any expertise, just genuine interest and a desire to get involved.</> },
+                { q: "What does “civic entrepreneur” mean?", a: <>Someone who approaches public problems as a builder: you identify what isn't working, bring people together, bring ideas together, test practicality, and launch an initiative to solve the problem.</> },
+                { q: "What is Countervailance?", a: <><a href="/ideas/countervailance" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Countervailance</a> is an accountability framework built around one principle: power must always have a counterweight. It explores how institutions and people with power can be checked.</> },
+                { q: "Are these ideas final positions?", a: <>Not always. Some are fully developed arguments, some are just questions (early thoughts, really), and some are works in progress. Disagreement and considered criticism are absolutely fine.</> },
               ].map((item, index) => (
                 <details key={item.q} className="group border-b border-black/20 py-5">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-sans text-base font-bold">
