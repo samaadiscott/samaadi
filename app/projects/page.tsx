@@ -52,16 +52,11 @@ export default function ProjectsPage() {
             </h1>
 
             <p className="mt-[2.36vw] max-w-[38rem] font-sans text-[clamp(1rem,1.3vw,1.25rem)] leading-[1.65] text-black/60">
-              Ideas are interesting.{" "}
+              Ideas are fun.{" "}
               <strong className="font-semibold text-[#171717]">
-                Making them work
+                Getting them to actually work
               </strong>{" "}
-              is a different sport. These are a couple of attempts to take
-              something from “what if?” to “what happens if I{" "}
-              <strong className="font-semibold text-[#171717]">
-                actually build it
-              </strong>
-              ?”
+              is a different ball game altogether. A few attempts at taking something from 'what if?' to 'what happens if I actually build it?'
             </p>
           </div>
         </section>
