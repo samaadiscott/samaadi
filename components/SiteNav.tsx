@@ -1,13 +1,13 @@
 
 type SiteNavProps = {
-  activePage: "home" | "projects" | "civic" | "ideas" | "countervailance" | "search";
+  activePage: "home" | "projects" | "civic" | "ideas" | "countervailance" | "search" | "feedback";
 };
 
 const linkStyle =
   "flex items-center justify-between gap-6 whitespace-nowrap px-4 py-3 text-sm text-white transition-colors hover:bg-white/10 hover:text-white";
 
 export default function SiteNav({ activePage }: SiteNavProps) {
-  const workIsActive = activePage !== "home" && activePage !== "search";
+  const workIsActive = activePage !== "home" && activePage !== "search" && activePage !== "feedback";
   const ideasIsActive =
     activePage === "ideas" || activePage === "countervailance";
 
