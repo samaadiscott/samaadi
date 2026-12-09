@@ -18,12 +18,12 @@ const rallyPrinciples = [
   {
     number: "01",
     title: "Real community",
-    text: <>Help people find groups and <strong className="font-semibold text-[#171717]">shared interests</strong> around them.</>,
+    text: <>Help people find groups and <strong className="font-semibold text-[#171717]">shared interests</strong> in their area.</>,
   },
   {
     number: "02",
     title: "Participation over attention",
-    text: <>Make it easier to <strong className="font-semibold text-[#171717]">get involved</strong> instead of optimizing for endless scrolling.</>,
+    text: <>Make it easy to <strong className="font-semibold text-[#171717]">get involved</strong> in rather than optimize for endless scrolling.</>,
   },
   {
     number: "03",
@@ -52,11 +52,7 @@ export default function ProjectsPage() {
             </h1>
 
             <p className="mt-[2.36vw] max-w-[38rem] font-sans text-[clamp(1rem,1.3vw,1.25rem)] leading-[1.65] text-black/60">
-              Ideas are fun.{" "}
-              <strong className="font-semibold text-[#171717]">
-                Getting them to work
-              </strong>{" "}
-              is a different ball game altogether. A few attempts at taking something from 'what if?' to 'what happens if I actually build it?'
+              Ideas are fun. Getting them to work is a different ballgame altogether. A few attempts at taking something from 'what if?' to 'what happens if I actually build it?'
             </p>
           </div>
         </section>
@@ -211,12 +207,7 @@ export default function ProjectsPage() {
                 </p>
 
                 <p className="mt-5 max-w-xl font-sans text-base leading-[1.8] text-[#6B6B6B]">
-                  Rather than fighting for attention through followers,
-                  likes, and endless feeds, Rally helps people find{" "}
-                  <strong className="font-semibold text-[#171717]">
-                    communities
-                  </strong>{" "}
-                  and <strong className="font-semibold text-[#171717]">making participation easier</strong>.
+                  Rather than fighting for attention through followers, likes, and endless feeds, Rally helps people find communities and makes it easier to get involved.
                 </p>
 
                 <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#E7E5DF] px-4 py-2 font-sans text-sm font-medium text-[#6B6B6B]">
