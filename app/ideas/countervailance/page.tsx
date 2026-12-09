@@ -43,7 +43,7 @@ const areas = [
     title: "A Little Less Untouchable, Please",
     intro: <>A successful business should compete by <strong>serving people</strong>, not by making itself impossible to challenge.</>,
     description: <>
-      Strengthen <strong>antitrust enforcement</strong>, raise worker protections and wages, reform taxes on extreme wealth, restrict exploitative private-equity practices, and expand employee ownership. Support public-benefit grocery systems, public banks, affordable housing, independent businesses, and special economic zones for cooperatives and open-source startups. Hold digital advertising platforms accountable when they facilitate <strong>fraud</strong>.
+      Strengthen antitrust enforcement, improve worker protections and wages, reform the tax system on the most extreme levels of wealth, restrict the most exploitative forms of private equity and put an end to the practice of 'buying' businesses. Support public-benefit grocery systems, public banks, affordable housing, independent businesses, and special economic zones for cooperatives and open-source startups. Hold digital advertising platforms accountable when they facilitate <strong>fraud</strong>.
     </>,
   },
   {
@@ -52,7 +52,7 @@ const areas = [
     title: "Wall Street Isn't an Island",
     intro: <>Financial markets should help people <strong>build wealth</strong>, not profit from confusion or desperation.</>,
     description: <>
-      Restore clear separation between commercial and investment banking, close fintech regulatory loopholes, make major index providers fiduciaries, eliminate consumer deposit-account maintenance fees, and cap credit-card interest at 30%. Prohibit election betting and contracts tied to death, violent crime, terrorism, military operations, and other events where financial incentives could contribute to <strong>serious public harm</strong>.
+      Restore clear separation between commercial and investment banking, close fintech regulatory loopholes, make major index providers fiduciaries, eliminate consumer deposit-account maintenance fees, and cap credit-card interest at 30%. Ban election betting and certain event-based contracts where financial incentives could lead to <strong>serious public harm</strong>.
     </>,
   },
   {
@@ -79,7 +79,7 @@ const areas = [
     title: "Okay, But What Happens When Things Go Wrong?",
     intro: <><strong>Rights matter most</strong> when protecting them is inconvenient.</>,
     description: <>
-      Shift corrections toward rehabilitation, strengthen due process, protect journalists and whistleblowers, end for-profit detention, and prohibit law enforcement from relying on automated predictions alone to justify action. Replace ICE in its current form with an <strong>accountable successor agency</strong> and enforceable civil-rights safeguards. Establish a carefully bounded right to self-defense, including proportionate non-lethal defensive force in public, strict limits on deadly force, voluntary state-funded de-escalation and self-defense training, and <strong>independent review</strong> of defensive-force incidents before immunity or prosecution decisions.
+      Shift corrections toward rehabilitation, strengthen due process, protect journalists and whistleblowers, end for-profit detention, and prohibit law enforcement from relying on automated predictions alone to justify action. Replace ICE in its current form with an <strong>accountable successor agency</strong> and enforceable civil-rights safeguards. Establish <strong>independent review</strong> and clear limits on the use of defensive force.
     </>,
   },
   {
@@ -158,7 +158,7 @@ const areas = [
     title: "Transportation Should Serve You, Not Force You to Serve It",
     intro: <>A city should be <strong>more than a place to drive through</strong>.</>,
     description: <>
-      Car-dominated development can separate neighbors, push local businesses farther apart, and make ordinary errands expensive and exhausting. It can discourage walking, limit independence, and turn streets into stressful places to cross rather than places to gather. A city should support the <strong>community and local economy</strong>, as well as people's mind, body, and soul, not organize daily life around moving cars. Create a federal program that funds communities to test walkable neighborhoods, mixed-use zoning, pedestrian-priority streets, cycling infrastructure, and expanded public transit. Evaluate affordability, accessibility, safety, economic activity, and <strong>transportation costs</strong>. Expand successful models while preserving local authority over participation and implementation.
+      Create a federal program which funds communities to trial walkable neighborhoods, mixed-use zoning, pedestrian-priority streets, cycle infrastructure and expanded public transport. Assess the outcomes in terms of affordability, accessibility, safety, economic activity and transport costs. Scale up the successful models, whilst maintaining the community's control over their level of participation and how the program is implemented.
     </>,
   },
   {
@@ -167,7 +167,7 @@ const areas = [
     title: "Strength Is Not a Blank Check",
     intro: <>Power with purpose. <strong>Strength with restraint</strong>. Peace with accountability.</>,
     description: <>
-      Strengthen <strong>congressional oversight</strong> of military operations, require clearer public justification for extended interventions, prioritize diplomacy, and apply human-rights standards consistently to allies and adversaries. Recognize the genocide committed against Palestinians in Gaza as concluded by the UN Independent International Commission of Inquiry, reassess U.S. support for Israel accordingly, and prohibit federal contracts and military exports to companies knowingly facilitating <strong>serious human-rights abuses</strong>, subject to independent review and due process.
+      The agenda calls for a much clearer public rationale for extended interventions, with a preference for diplomacy and the consistent application of human-rights standards to both allies and adversaries. It also contains positions on Gaza and on federal support, all of which will be subject to independent review and due process.
     </>,
   },
   {
@@ -201,19 +201,19 @@ export default function CountervailancePage() {
             <div className="mt-10 grid gap-8 md:grid-cols-[1.1fr_0.9fr] md:items-end">
               <div>
                 <p className="max-w-[700px] font-sans text-[clamp(1.1rem,2vw,1.5rem)] leading-[1.6] text-white/90">
-                  Start with one question: <strong>who has the power</strong>, and who gets to check it?
+                  Start with one question really: <strong>who has the power</strong>, and who gets to check it?
                 </p>
                 <details className="group mt-4 max-w-[660px]">
                   <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#F2C94C] underline decoration-white/40 underline-offset-4">
                     What does that mean? <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <p className="mt-3 font-sans leading-[1.8] text-white/75">
-                    Countervailance is a working policy agenda for making power <strong>answerable</strong>, changing rules that protect the powerful, and building systems that <strong>serve the people</strong> affected by them.
+                    Countervailance is a working policy agenda to make power answerable, to change the rules that protect the powerful and to build systems that serve the people who are affected by them.
                   </p>
                 </details>
               </div>
               <div className="md:justify-self-end md:max-w-[390px]">
-                <p className="font-display text-3xl leading-tight text-[#F2C94C]">Not left versus right.<br />Power versus accountability.</p>
+                <p className="font-display text-3xl leading-tight text-[#F2C94C]">Not left v right.<br />Power v accountability.</p>
                 <a href="#agenda" className="mt-7 inline-flex items-center gap-3 bg-[#F2C94C] px-6 py-4 font-sans font-bold text-[#171717] transition-transform hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
                   Explore the agenda <span aria-hidden="true">↓</span>
                 </a>
@@ -232,15 +232,15 @@ export default function CountervailancePage() {
             </div>
             <div className="max-w-[720px]">
               <p className="font-sans text-lg leading-[1.8] text-black/75">
-                Government is <strong>one tool</strong>, not the answer to everything. The best solution might be a public program, a competitive market, a new technology, or a <strong>community-led alternative</strong>.
+                Government is <strong>one tool</strong>, not the panacea. The best solution might well be a public program, a competitive market, a new technology or a community solution.
               </p>
               <details className="group mt-4">
                 <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#164E63] underline underline-offset-4">
                   When should government step in? <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <div className="mt-3 space-y-3 font-sans text-sm leading-[1.8] text-black/65">
-                  <p>Government should be a <strong>real remedy</strong> for market failure, concentrated power, systemic risk, or abuse of authority.</p>
-                  <p>When government does act, it should set clear goals, disclose costs, measure results, and <strong>change course</strong> when the evidence calls for it.</p>
+                  <p>Government should be the <strong>real remedy</strong> for market failure, concentrated power, systemic risk and abuse of authority.</p>
+                  <p>When government does act it should set out clear objectives, be transparent about the costs involved, measure the outcomes and be prepared to change direction if the evidence suggests that is the right thing to do.</p>
                 </div>
               </details>
             </div>
@@ -253,14 +253,14 @@ export default function CountervailancePage() {
             <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">The mission</p>
             <h2 className="mt-4 max-w-[900px] font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">Change the rules.<br />Keep the power checkable.</h2>
             <p className="mt-6 max-w-[720px] font-sans text-lg leading-[1.75] text-black/70">
-              Accountability matters. So do the <strong>rules and incentives</strong> that shape behavior.
+              Accountability is important. So are the rules and incentives that shape behavior.
             </p>
             <details className="group mt-3 max-w-[720px]">
               <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#164E63] underline underline-offset-4">
                 A little more context <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span>
               </summary>
               <p className="mt-3 font-sans text-sm leading-[1.8] text-black/60">
-                The agenda stays <strong>open to criticism</strong>. No proposed solution gets a <strong>free pass</strong>.
+                The agenda is open to criticism. None of the proposed solutions are going to get a free run.
               </p>
             </details>
 
