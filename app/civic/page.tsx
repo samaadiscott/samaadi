@@ -184,7 +184,7 @@ export default function CivicPage() {
 
             <div className="mt-10 grid gap-6 md:grid-cols-[0.8fr_1.2fr] md:items-end">
               <p className="max-w-md font-display text-[clamp(1.8rem,3.2vw,3rem)] leading-[0.98]">
-                An invitation is nice. A real say is better.
+                An invitation is all very well. A proper say is better.
               </p>
               <p className="max-w-3xl font-sans text-lg leading-[1.8] text-black/65">
                 <EmphasizedText text="I'm interested in what happens when young people get more than an invitation to participate. When we get the chance to organize, make decisions, and take action." emphasis={["young people", "organize, make decisions"]} />
@@ -239,7 +239,7 @@ export default function CivicPage() {
                 taking shape.
               </h2>
               <p className="max-w-md font-sans text-base leading-7 text-black/55">
-                <EmphasizedText text="Different settings, different challenges. The common thread is making it easier for young people to take part and make things happen." emphasis={["Different settings", "young people"]} />
+                <EmphasizedText text="Three initiatives, each with its own context, name and status, with links where available." emphasis={["Different settings", "young people"]} />
               </p>
             </div>
 
@@ -544,7 +544,7 @@ export default function CivicPage() {
             </h2>
             <div className="flex flex-col items-start gap-6">
               <p className="max-w-xl font-sans text-base leading-7 text-black/65">
-                <EmphasizedText text="This work is ongoing. There are more people to bring in, more questions to ask, and plenty left to figure out." emphasis={["ongoing", "more questions"]} />
+                <EmphasizedText text="Let my work inform your view." emphasis={["ongoing", "more questions"]} />
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href="#work" className={primaryCta}>
