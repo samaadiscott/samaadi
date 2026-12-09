@@ -277,6 +277,31 @@ export default function Home() {
           </div>
         </section>
 
+        {/* FEEDBACK */}
+        <section id="feedback" className="bg-[#DCE5E7] px-[4.7vw] py-[7.64vw]">
+          <div className="mx-auto grid max-w-[1440px] gap-8 md:grid-cols-[0.8fr_1.2fr] md:items-center">
+            <div>
+              <p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#164E63]">Your turn</p>
+              <h2 className="font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">HAVE SOMETHING TO SAY?</h2>
+            </div>
+            <div>
+              <p className="max-w-2xl font-sans text-lg leading-[1.8] text-black/75">
+                Challenge an argument, suggest an improvement, point out something I've missed, or tell me what you'd like to see on the site. <strong>Thoughtful disagreement is welcome.</strong>
+              </p>
+              <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a href="/feedback" className={primaryCta}>
+                  <span>Send feedback</span><span aria-hidden="true">↗</span>
+                </a>
+                <div className="flex flex-wrap gap-x-4 gap-y-2 font-sans text-sm font-bold">
+                  <a href="https://www.instagram.com/samaadicivic/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-[#CF1C25]">Instagram</a>
+                  <a href="https://www.tiktok.com/@samaadicivic" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-[#CF1C25]">TikTok</a>
+                  <a href="https://www.youtube.com/@samaadicivic" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-[#CF1C25]">YouTube</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* THE OPEN ENDING */}
         <section className="bg-[#171717] px-[4.7vw] py-[clamp(5rem,10vw,9rem)] text-white">
           <div className="mx-auto max-w-[1440px]">
