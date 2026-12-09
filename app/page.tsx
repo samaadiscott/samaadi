@@ -43,7 +43,7 @@ export default function Home() {
             <div className="w-full">
               <div className="mb-[1.8vh] w-fit max-w-[38.2%] rounded-[0.65rem] bg-[#DCE5E7] px-[1.2vw] py-[1.1vh]">
                 <p className="font-sans text-[clamp(0.85rem,1.05vw,1.1rem)] font-semibold leading-[1.2] text-[#171717]">
-                  Trying to figure out how society works?
+                  Trying to work out how society works?
                 </p>
               </div>
 
@@ -55,7 +55,7 @@ export default function Home() {
 
               <div className="mt-[2.36vh] ml-[38.2%] w-[61.8%] max-w-[760px]">
                 <p className="font-sans text-[clamp(1rem,1.46vw,1.45rem)] font-medium leading-[1.45] text-white">
-                  I’m interested in how <strong>society works</strong>, what <strong>people can build</strong>, and how we can make our systems work better and work for us.
+                  I'm interested in how society works, what people can achieve and what they can build, and how we can get our systems to work better and work for us.
                 </p>
 
                 <div className="mt-[1.8vh] flex flex-wrap items-center gap-[1.2vw]">
@@ -83,16 +83,16 @@ export default function Home() {
                 <p className="mb-3 font-sans text-xs font-extrabold uppercase tracking-[0.18em] text-[#164E63]">What you can expect</p>
                 <h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.86] text-[#171717]">THE SAMAADI PROMISE.</h2>
               </div>
-              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a <strong>clearer view</strong> of how society works, why it works that way, and where you can <strong>help make a difference</strong>.</p>
+              <p className="max-w-md font-sans text-base leading-[1.7] text-black/65">Leave with a much clearer picture of how society works, why it works that way and where you can actually go and make a difference.</p>
             </div>
             <div className="grid gap-5 border-t border-black/15 pt-7 md:grid-cols-2 md:gap-10">
               <div className="flex items-start gap-5">
                 <span aria-hidden="true" className="font-display text-4xl text-[#CF1C25]">◎</span>
-                <p className="max-w-lg font-display text-[clamp(1.8rem,3.2vw,3rem)] leading-[1.02] text-[#171717]">Understand the systems shaping everyday life.</p>
+                <p className="max-w-lg font-display text-[clamp(1.8rem,3.2vw,3rem)] leading-[1.02] text-[#171717]">Understand the systems that shape our lives.</p>
               </div>
               <div className="flex items-start gap-5">
                 <span aria-hidden="true" className="font-display text-4xl text-[#CF1C25]">↗</span>
-                <p className="max-w-lg font-display text-[clamp(1.8rem,3.2vw,3rem)] leading-[1.02] text-[#171717]">Find ideas worth questioning, and ways to put them into action.</p>
+                <p className="max-w-lg font-display text-[clamp(1.8rem,3.2vw,3rem)] leading-[1.02] text-[#171717]">Find ideas worth challenging and ways of actually putting them into action.</p>
               </div>
             </div>
           </div>
@@ -109,10 +109,10 @@ export default function Home() {
 
             <div className="flex flex-col justify-center">
               <p className="font-sans text-lg leading-[1.8] text-black/75">
-                A lot of everyday life is shaped by <strong>everyday systems</strong> most of us <strong>didn’t design</strong>: schools, markets, technology, government, and the rules connecting them.
+                So many aspects of our everyday lives are determined by systems which we didn't design at all: schools, markets, technology, government and the rules that bind them all together.
               </p>
               <p className="mt-5 max-w-[680px] font-sans text-base leading-[1.8] text-black/65">
-                They can <strong>open doors</strong> and create opportunities. They can also leave people feeling shut out. When something isn’t working, it’s worth <strong>asking better questions</strong>.
+                They can open doors and create opportunities, just as easily as they can shut people out. If something's not working then it's worth asking better questions.
               </p>
 
               <div className="mt-7 grid gap-3 sm:grid-cols-3">
@@ -144,16 +144,16 @@ export default function Home() {
 
               <div className="flex flex-col justify-center gap-6 font-sans md:order-1 text-base leading-8 text-white/75 md:text-lg">
                 <p>
-                  I’m interested in how <strong>society works</strong>, what <strong>people can build</strong>, and how we can make our systems work better and work for us.
+                  I'm interested in how society works, what people can actually achieve and what they can build, and how we can get our systems to work better and work for us.
                 </p>
                 <p>
-                  That <strong>curiosity drives me</strong>. I build things, live and breathe the systems of society, <strong>make videos</strong>, write about ideas, and ask questions they’d rather you not ask.
+                  That's what drives me. I build things, I live in the world of the systems of society, I make videos, I write about ideas and I ask the questions that people would rather you didn't.
                 </p>
                 <p>
-                  You really don’t need to <strong>have everything</strong> figured out before you actually start. You learn by trying, building, getting things wrong, and <strong>making them better</strong>.
+                  You don't need to have it all figured out before you actually start. You learn by doing, by building, by getting it wrong and then making it better.
                 </p>
                 <p className="text-white">
-                  So that’s <strong>what I’m doing</strong>. And this site is where I’m <strong>putting it together</strong>.
+                  That's what I'm doing. This is the site where I'm putting it all together.
                 </p>
 
                 <div className="mt-4 flex flex-wrap gap-4">
