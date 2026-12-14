@@ -4,25 +4,25 @@ const principles = [
   {
     number: "01",
     title: "Make power answer for its actions.",
-    description: <>Enhance oversight, expose conflicts of interest, protect whistleblowers, and hold public officials, corporations, and contractors accountable for serious failings.</>,
+    description: <>Strengthen oversight, expose conflicts of interest, protect whistleblowers, and hold public officials, corporations, and contractors accountable. Make failures visible and require meaningful correction.</>,
     color: "#F2C94C",
   },
   {
     number: "02",
     title: "Change the rules that protect the powerful.",
-    description: <>Challenge the concentration of wealth, the power of corporate interests, political corruption, market unfairness, and the way institutions shift costs onto us all.</>,
+    description: <>Challenge concentrated wealth, corporate political influence, corruption, unfair markets, exploitative business practices, and institutions that shift their costs onto the public.</>,
     color: "#DCE5E7",
   },
   {
     number: "03",
     title: "Protect freedom and personal agency.",
-    description: <>Protect civil liberties, personal data, privacy, digital freedom, and people's ability to make informed choices without the risk of institutional abuse.</>,
+    description: <>Protect civil liberties, personal data, privacy, digital freedom, and people's ability to make informed choices without institutional abuse or manipulation.</>,
     color: "#F0B5B8",
   },
   {
     number: "04",
     title: "Make public systems work for people.",
-    description: <>Improve healthcare, housing, education, infrastructure and public services. Measure the results, learn from failure and change what doesn't work.</>,
+    description: <>Improve healthcare, housing, education, infrastructure, and public services. Set clear goals, disclose costs, measure results, and change what doesn't work.</>,
     color: "#D7E5C5",
   },
 ];
@@ -33,119 +33,119 @@ const areas = [
     formalTitle: "Democracy and Government Accountability",
     title: "So who put them in charge?",
     intro: <>Public office is a responsibility, not a private possession.</>,
-    description: <>Strengthen <strong>congressional oversight</strong>, protect military independence, improve judicial ethics, protect whistleblowers, and make legislation and government contracting more transparent. The agenda also includes a larger House of Representatives, multimember districts, proportional ranked-choice voting, and constitutional reform on campaign finance and presidential immunity.</>,
+    description: <>Strengthen <strong>congressional and judicial oversight</strong>, protect military independence, improve judicial ethics, protect whistleblowers, and make legislation, public spending, and government contracting more transparent. Structural proposals include a larger House, proportional ranked-choice voting, independent redistricting, an anti-corruption bureau, and reforms to campaign finance, presidential immunity, pardons, and judicial terms.</>,
   },
   {
     number: "02",
     formalTitle: "Economic Fairness and Corporate Power",
     title: "A Little Less Untouchable, Please",
     intro: <>A good business will win by serving the people, not by making it impossible to beat.</>,
-    description: <>Strengthen <strong>antitrust enforcement</strong>, improve worker protections and wages, reform the tax system at the highest levels of wealth, restrict the most exploitative forms of private equity, and end the practice of 'buying' businesses. Back public-benefit grocers, public banks, affordable housing, independent businesses, and special economic zones for co-ops and open-source start-ups. Make digital advertising platforms accountable when they facilitate fraud.</>,
+    description: <>Strengthen <strong>antitrust enforcement</strong>, improve wages and worker protections, reform taxes on concentrated wealth, and restrict exploitative private-equity practices. Support worker co-ops, employee ownership, public-benefit grocers, public banks, affordable housing, independent businesses, and open-source start-ups. Make digital ad platforms accountable when they enable fraud, and hold parent companies responsible when they abuse corporate structures to evade obligations.</>,
   },
   {
     number: "03",
     formalTitle: "Financial Market Reform",
     title: "Wall Street Isn't an Island",
     intro: <>Financial markets should help people build wealth, not profit off confusion and desperation.</>,
-    description: <>Restore the <strong>clear separation</strong> between commercial and investment banking, close the regulatory loopholes opened by the fintech sector, make major index providers fiduciaries, eliminate consumer deposit account maintenance fees, cap credit card interest at 30%, and ban election betting and certain event-based contracts where financial incentives could cause serious public harm.</>,
+    description: <>Restore the <strong>separation</strong> between commercial and investment banking, close fintech regulatory loopholes, make major index providers fiduciaries, eliminate consumer deposit-account fees, and cap credit-card interest at 30%. Prohibit election betting and other markets tied to death, violent crime, terrorism, military operations, or events where financial incentives could cause serious public harm. Add enforceable spending limits, cooling-off periods, self-exclusion, and safeguards against manipulative platform design.</>,
   },
   {
     number: "04",
     formalTitle: "Technology, Privacy, and Artificial Intelligence",
     title: "Your Data Isn't a Public Playground",
     intro: <>Technology should give you more agency, not turn you into the 'great walking dataset'.</>,
-    description: <>Give people <strong>control over their data</strong>. Need affirmative consent before any personal data is shared or used to train AI, or before any optional AI feature is activated. No surveillance pricing. No undisclosed cross-platform tracking. Right to access and delete your data. Greater platform transparency and net neutrality. Easier to leave digital services. Vehicle privacy protected. Better response to organized online fraud. Support an internationally coordinated slowdown of superintelligence until safety is established and the public agrees to proceed.</>,
+    description: <>Give people <strong>control over their data</strong>. Require affirmative consent before personal data is shared or used to train AI, and before optional AI features are activated. Prohibit surveillance pricing and undisclosed cross-platform tracking. Establish rights to access and delete personal data, strengthen platform transparency and net neutrality, make digital services easier to leave, protect vehicle privacy, and improve the response to organized online fraud. Support an internationally coordinated slowdown of superintelligent AI until safety is established and the public agrees to proceed.</>,
   },
   {
     number: "05",
     formalTitle: "Intelligence and Transparency",
     title: "The More Secret the Power, the Stronger the Oversight",
     intro: <>National security can require secrecy. It cannot, however, make oversight optional.</>,
-    description: <>Strengthen <strong>oversight of the intelligence community</strong> and classified programs by Congress and the Judiciary. Implement an automatic review of domestic intelligence records after 25 years, with narrow national security exceptions. Release the Epstein files to the extent that is permitted by law, taking due care to protect the victims, the minors, and the legally protected information. Require companies to disclose material safety risks and adverse findings to regulators and affected communities.</>,
+    description: <>Strengthen <strong>congressional and judicial oversight</strong> of intelligence agencies and classified programs. Automatically review domestic intelligence records after 25 years, subject to narrow national-security exceptions. Release the Epstein files to the maximum extent permitted by law while protecting victims, minors, and legally protected information. Require companies to disclose material safety risks and adverse findings to regulators and affected communities.</>,
   },
   {
     number: "06",
     formalTitle: "Justice, Rights, and Civil Liberties",
     title: "Okay, But What Happens When Things Go Wrong?",
     intro: <>Rights matter most when protecting them is inconvenient.</>,
-    description: <>Shift corrections towards <strong>rehabilitation</strong>, strengthen due process, protect journalists and whistleblowers, end for-profit detention and prohibit law enforcement from relying on automated predictions as the sole basis for action. Replace ICE in its present form with an accountable successor agency and enforceable civil rights safeguards. Establish independent review and clear limits on the use of defensive force.</>,
+    description: <>Shift corrections towards <strong>rehabilitation, education, treatment, and reintegration</strong>; strengthen due process; protect journalists and whistleblowers; and end private prisons and for-profit detention. Prohibit law enforcement from relying on automated predictions alone as the basis for action. Replace ICE in its present form with an accountable successor agency, strengthen detention oversight, and establish independent review and clear limits on defensive force.</>,
   },
   {
     number: "07",
     formalTitle: "Health and Environment",
     title: "A Healthier Society Is a Public Project",
     intro: <>You shouldn't have to pick between getting care and being financially secure.</>,
-    description: <>Guarantee <strong>full health care</strong> with no premiums and no cost-sharing for essential covered care. Negotiate prescription drug prices, maintain and adjust the insulin cap for inflation, improve drinking water standards, hold polluters accountable, improve food nutrition labeling, support behavioral health, and protect nursing home residents from extractive ownership. Make healthcare costs clear and invest in prevention and safer communities.</>,
+    description: <>Guarantee <strong>comprehensive healthcare</strong> without premiums or cost-sharing for covered essential services. Negotiate prescription drug prices, maintain and index the insulin cap, improve drinking-water standards, hold polluters accountable, strengthen behavioral-health support, and protect nursing-home residents from extractive ownership. Introduce standardized nutrition scores, direct food-tax revenue toward healthier options, disclose care costs, and invest in prevention and environmental health.</>,
   },
   {
     number: "08",
     formalTitle: "Reproductive Rights",
     title: "Your Autonomy Deserves Protection",
     intro: <>Personal medical decisions must be protected.</>,
-    description: <>Protect access to <strong>free abortion</strong> in the first four months of pregnancy. After four months, protect access for maternal health, severe fetal abnormalities, rape, and incest.</>,
+    description: <>Protect access to <strong>free abortion</strong> during the first four months of pregnancy. After four months, protect access for maternal health, severe fetal conditions, rape, and incest.</>,
   },
   {
     number: "09",
     formalTitle: "Education and Social Infrastructure",
     title: "School Should Open Doors, Not Just Fill Seats",
     intro: <>Education should equip people to think, participate, work, and lead a life.</>,
-    description: <>Strengthen <strong>civic education and critical thinking</strong>, literacy, mentoring, and career preparation. Raise teacher pay, expand counseling services and the number of apprenticeships, guarantee access to work-based learning before graduation, improve childcare, and ensure paid parental leave. Invest in public spaces, language learning, digital and media literacy, and practical educational resources.</>,
+    description: <>Strengthen <strong>civic education and critical thinking</strong>, literacy, mentoring, and career preparation. Raise teacher compensation, expand counseling and apprenticeships, guarantee every high-school student access to work-based learning before graduation, improve childcare, and guarantee paid parental leave. Invest in public spaces, language learning, digital and media literacy, and open educational resources.</>,
   },
   {
     number: "10",
     formalTitle: "Civic Participation and National Service",
     title: "Civic Life Needs More Than Election Day",
     intro: <>Democracy works better when people can participate in between the elections as well.</>,
-    description: <>Expand <strong>citizen assemblies</strong>, participatory budgeting, public forums, citizen review panels, and voluntary civic service. Strengthen civic education and civic dialogue, establish leadership fellowships, protect lawful political activity, and make Election Day a paid federal holiday with accessible early voting required in all states that receive federal election funding.</>,
+    description: <>Expand <strong>citizen assemblies</strong>, participatory budgeting, public forums, citizen review panels, and voluntary civic service. Strengthen civic dialogue, establish leadership fellowships, protect lawful political activity, and make Election Day a paid federal holiday while requiring accessible early voting in states receiving federal election funding. Guarantee free school breakfast and lunch, and provide every citizen an opt-out free passport at age 16.</>,
   },
   {
     number: "11",
     formalTitle: "Information and Media",
     title: "Who gets to decide what we know?",
     intro: <>Free speech is important. So is access to reliable information and the ability to question that information.</>,
-    description: <>Increase <strong>transparency in media ownership</strong>, political advertising and algorithmic content systems whilst protecting freedom of speech. Support independent and local journalism, media literacy, access to the public domain (primary sources and government records) and clear labeling of reporting, analysis and opinion.</>,
+    description: <>Increase <strong>transparency in media ownership</strong>, political advertising, and algorithmic content systems while protecting freedom of speech. Support independent and local journalism, media literacy, public access to primary sources and government records, and clear distinctions between reporting, analysis, and opinion. Modernize broadcast and cable fairness requirements without imposing false equivalence or government control of editorial conclusions.</>,
   },
   {
     number: "12",
     formalTitle: "Government Effectiveness",
     title: "Government Should Actually Work",
     intro: <>A government that can't deliver competently will have a hard time earning public trust and often won't deserve it.</>,
-    description: <>Modernize <strong>government technology</strong>, publish open and accessible public data, reduce the burden of unnecessary administration, and improve the independence of major program evaluations. Improve public safety response models, be open about the extent to which consultants materially influence major decisions, strengthen contractor oversight, protect research funding, and consider public alternatives where private markets consistently fail to deliver for the public.</>,
+    description: <>Modernize <strong>government technology</strong>, publish searchable public data and secure APIs, reduce unnecessary administrative delays, and independently evaluate major programs. Disclose when consultants materially influence consequential decisions, strengthen contractor transparency and accountability, protect civilian research funding, and consider public alternatives when private markets consistently fail to serve the public interest. Officials remain responsible for decisions they authorize, even when others provide the analysis.</>,
   },
   {
     number: "13",
     formalTitle: "Maryland Innovation",
     title: "Maryland Can Be the Test Kitchen",
     intro: <>Good ideas need to be trialed, measured, and improved in the real world.</>,
-    description: <>Build a <strong>College Park–Rockville quantum enterprise zone</strong>, reform corporate political spending, have data centers pay their full share of the additional infrastructure costs, expand the range of land value taxation options, publish state contract records, support employee ownership, ban artificial entities from voting in local elections, and end Maryland's participation in mass surveillance systems (Flock, etc.) subject to transparent public safeguards.</>,
+    description: <>Build a <strong>College Park–Rockville quantum enterprise zone</strong>; restrict corporate political spending and require disclosure of permitted spending; make data centers pay the additional energy, water, and infrastructure costs they create; expand local land-value taxation options; publish state contract records; support employee ownership; reserve municipal voting for individual residents; and end Maryland's participation in mass-surveillance systems such as Flock, subject to transparent public safeguards.</>,
   },
   {
     number: "14",
     formalTitle: "Climate and Energy Transition",
     title: "Make the Clean Choice the Easier Choice",
     intro: <>Climate policy should protect the future without ignoring the costs and needs of today.</>,
-    description: <>Expand <strong>renewables and nuclear</strong>, storage, grid modernization, domestic manufacturing and energy efficiency via performance-based incentives. Invest in climate adaptation and resilient infrastructure. Reduce unnecessary permitting delays while maintaining the requisite safety and environmental standards, and require full transparency on costs and independent assessment of any major program.</>,
+    description: <>Expand <strong>renewables, nuclear power, energy storage, grid modernization, domestic manufacturing, and energy efficiency</strong> through performance-based incentives. Invest in climate adaptation and resilient infrastructure. Reduce unnecessary permitting delays while maintaining safety and environmental standards, and require transparent costs, measurable targets, and independent evaluation of major programs.</>,
   },
   {
     number: "15",
     formalTitle: "National Transportation Innovation Zones",
     title: "Transportation Should Serve You, Not Force You to Serve It",
     intro: <>A city should be more than a place to drive through.</>,
-    description: <>Create a <strong>federal program</strong> which funds communities to trial walkable neighborhoods, mixed-use zoning, pedestrian-priority streets, cycle infrastructure and expanded public transport. Assess the outcomes in terms of affordability, accessibility, safety, economic activity and transport costs. Scale up the successful models, of course, whilst maintaining the community's control over their level of participation and how the program is implemented.</>,
+    description: <>Create a <strong>federal program</strong> that funds communities to test walkable neighborhoods, mixed-use zoning, pedestrian-priority streets, cycling infrastructure, and expanded public transit. Evaluate affordability, accessibility, safety, economic activity, and transportation costs. Expand successful models while preserving local authority over participation and implementation.</>,
   },
   {
     number: "16",
     formalTitle: "Foreign Policy",
     title: "Strength Is Not a Blank Check",
     intro: <>Power with purpose. Strength with restraint. Peace with accountability.</>,
-    description: <>The agenda calls for a <strong>much clearer public rationale</strong> for extended interventions, with a preference for diplomacy and the consistent application of human rights standards to both allies and adversaries. It also contains positions on Gaza and on federal support, all of which will be subject to independent review and due process.</>,
+    description: <>Strengthen <strong>congressional oversight</strong> of military interventions and require clearer public justification for extended operations. Prioritize diplomacy, apply human-rights standards consistently to allies and adversaries, scrutinize civilian harm, and condition federal contracts and military exports on responsible conduct. The agenda explicitly calls for recognition of the genocide committed against Palestinians in Gaza, as concluded by the UN Independent International Commission of Inquiry, and reassessment of U.S. support for Israel.</>,
   },
   {
     number: "17",
     formalTitle: "The American AI Dividend",
     title: "You Helped Build AI. Where's Your Money?",
     intro: <>The public helped to build the future. The public should have a stake in it.</>,
-    description: <>Create an independent <strong>AI sovereign wealth fund</strong> that, over time, takes limited, minority, non-voting stakes in major AI companies. The fund must not take corporate control of any of the companies it invests in. The fund must have transparent revenue-generation mechanisms, independent audits, and long-term governance safeguards, and returns on the investment must be paid directly to the American people.</>,
+    description: <>Create an independent <strong>AI sovereign wealth fund</strong> that gradually acquires limited, minority, non-voting stakes in major AI companies. The fund must not take corporate control. Establish transparent revenue mechanisms, independent audits, and long-term governance safeguards, then distribute a portion of investment returns directly to American citizens.</>,
   },
 ];
 
@@ -163,7 +163,7 @@ export default function CountervailancePage() {
           <div className="relative mx-auto max-w-[1200px]">
             <p className="mb-6 font-sans text-sm font-semibold tracking-[0.08em] text-[#F2C94C]">THE ACCOUNTABILITY AGENDA</p>
             <h1 className="max-w-[1100px] font-display text-[clamp(4.2rem,12vw,10.5rem)] leading-[0.8]">
-              Power should<br />always have a<br />counterweight.
+              Power must<br />always have a<br />check.
             </h1>
 
             <div className="mt-10 grid gap-8 md:grid-cols-[1.1fr_0.9fr] md:items-end">
@@ -174,7 +174,7 @@ export default function CountervailancePage() {
                 <div className="mt-5 max-w-[660px]">
                   <h2 className="font-display text-3xl text-[#F2C94C]">What does that mean?</h2>
                   <p className="mt-3 font-sans leading-[1.8] text-white/75">
-                    Countervailance is a working policy agenda to make power answerable, change the rules that protect the powerful, and build systems that serve the people affected by them.
+                    Countervailance is a working policy agenda to make power answerable, change the rules that protect the powerful, and build institutions that serve the people affected by them.
                   </p>
                 </div>
               </div>
@@ -198,13 +198,13 @@ export default function CountervailancePage() {
             </div>
             <div className="max-w-[720px]">
               <p className="font-sans text-lg leading-[1.8] text-black/75">
-                Government is <strong>one tool</strong>, not the panacea. The best solution might well be a public program, a competitive market, a new technology or a community solution.
+                Government is <strong>not the default answer</strong>. The best solution might be a competitive market, a neighborhood association, a charity, a worker co-op, or simply letting people choose. Government can facilitate solutions without having to create them.
               </p>
               <div className="mt-5">
                 <h3 className="font-display text-2xl">When should the Government get involved?</h3>
                 <div className="mt-3 space-y-3 font-sans text-sm leading-[1.8] text-black/65">
-                  <p>Government should be the <strong>real remedy</strong> for market failure, concentrated power, systemic risk, and abuse of authority.</p>
-                  <p>When the government does act, it should set out clear objectives, be transparent about the costs involved, measure the outcomes, and be prepared to change direction if the evidence suggests that is the right thing to do.</p>
+                  <p>Government intervention in markets is warranted when there is <strong>public failure</strong>: significant concentration, high systemic risk, abuse of power, or a serious avoidance of responsibility.</p>
+                  <p>When government does act, it should define its objectives, disclose its costs, undergo independent review, measure outcomes, and correct course when evidence shows that it should. A public program should not be allowed to fail without explanation.</p>
                 </div>
               </div>
             </div>
@@ -222,7 +222,7 @@ export default function CountervailancePage() {
             <div className="mt-3 max-w-[720px]">
               <h3 className="font-display text-2xl">A little further information</h3>
               <p className="mt-3 font-sans text-sm leading-[1.8] text-black/60">
-                The agenda is open to criticism. None of the proposed solutions will get a free run.
+                Every proposal is open to criticism, evidence, legal analysis, public comment, and amendment. No proposal gets a free pass simply because it appears in this agenda.
               </p>
             </div>
 
@@ -293,8 +293,8 @@ export default function CountervailancePage() {
                   </summary>
                   <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/75">
                     <p>Establish an Executive Demerit system, run by the Executive Office, to publicly flag serious failures in ethics and accountability, safety, transparency, or public stewardship.</p>
-                    <p>A demerit would require proven misconduct, abuse of authority, gross negligence, or a serious failure of responsibility that results in significant public detriment or substantially erodes public trust. An independent bipartisan panel would review the evidence and make a public recommendation.</p>
-                    <p>It would be a <em>public accountability</em> measure, not a criminal or civil punishment. It could not be issued simply because of political disagreement, ideological disagreement, lawful and unpopular speech, or policy disagreement. The demerit would be so rare that it wouldn't become another tool in the partisan arsenal.</p>
+                    <p>A demerit may be issued only when there is demonstrable misconduct, abuse of authority, gross negligence, or a serious failure of responsibility that has caused significant public harm or seriously eroded public trust. An independent, bipartisan oversight panel should review the evidence and publicly explain its recommendation before a demerit is issued.</p>
+                    <p>An Executive Demerit would be a <em>public accountability</em> measure, not a criminal or civil penalty. It could not be issued for political or ideological disagreement, lawful unpopular speech, or policy disagreement. Demerits should be exceptional; otherwise, the system itself could become another political tool.</p>
                   </div>
                 </details>
               </article>
@@ -324,7 +324,7 @@ export default function CountervailancePage() {
             <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-black/55">And that's the point.</p>
             <h2 className="mt-5 max-w-[950px] font-display text-[clamp(4rem,10vw,9rem)] leading-[0.8]">Power is a<br />responsibility.</h2>
             <p className="mt-8 max-w-[720px] font-sans text-lg leading-[1.8]">
-              Power exists to build better systems. Democracy is strongest when power is widely distributed, institutions can be challenged, people are properly informed, and accountability remains even when it's inconvenient.
+              Power's purpose is to build systems that improve people's lives. A good government creates institutions that can check power, correct errors, adapt to new evidence, and ultimately operate without dependence on those who created them. Democracy is strongest when power is dispersed, institutions are contestable, people are informed, and accountability remains even when it's inconvenient.
             </p>
             <p className="mt-6 font-display text-3xl">Power should always have a counterweight.</p>
             <nav aria-label="Explore more of Samaadi.net" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 font-sans text-sm font-bold">
