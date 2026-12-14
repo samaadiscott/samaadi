@@ -326,7 +326,7 @@ export default function CountervailancePage() {
             <p className="mt-8 max-w-[720px] font-sans text-lg leading-[1.8]">
               Power's purpose is to build systems that improve people's lives. A good government creates institutions that can check power, correct errors, adapt to new evidence, and ultimately operate without dependence on those who created them. Democracy is strongest when power is dispersed, institutions are contestable, people are informed, and accountability remains even when it's inconvenient.
             </p>
-            <p className="mt-6 font-display text-3xl">Power should always have a counterweight.</p>
+            <p className="mt-6 font-display text-3xl">Power must have a counterweight.</p>
             <nav aria-label="Explore more of Samaadi.net" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 font-sans text-sm font-bold">
               <a href="/ideas" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">More ideas and writing ↗</a>
               <a href="/civic" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">Civic work ↗</a>
