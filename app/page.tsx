@@ -138,7 +138,7 @@ export default function Home() {
                   by doing it
                 </h2>
                 <p className="mt-[2.36vw] max-w-[25rem] font-sans text-[0.95rem] leading-[1.6] text-white/65">
-                  Which is definitely a <strong>far more interesting way</strong> to learn, all the same!
+                  Which is definitely a <strong>far more interesting way</strong> to learn, anyway!
                 </p>
               </div>
 
@@ -147,7 +147,7 @@ export default function Home() {
                   I'm interested in how society works, what people can actually achieve and what they can build, and how we can get our systems to work better and work for us.
                 </p>
                 <p>
-                  That's what <strong>drives me</strong>. I <strong>build things</strong>, live in the world of society's systems, I <strong>make videos</strong>, I write about ideas and ask the <strong>questions people would rather you didn't</strong>.
+                  That's what <strong>drives me</strong>. I <strong>build things</strong>, I live embedded in the world of society's systems, I <strong>make videos</strong>, I write about ideas and ask the <strong>questions people would rather you didn't</strong>.
                 </p>
                 <p>
                   You don't need to <strong>have it all figured out</strong> before you actually start. You learn by doing, by building, by getting it wrong and then <strong>making it better</strong>.
