@@ -15,11 +15,11 @@ const prideEssay = <>Plato’s argument suggests that when people believe they c
 const soulEssay = `The Ego's desires, actions, and thoughts may take a long time to get embedded in the Soul. Once they have, they can settle in very deeply and become the part of the person which the world can't see (even if it can see the consequences).`;
 const racismEssay = `Racism isn't necessarily hatred of another race. It can also be expressed as a claimed love of your own race. That love becomes racist when it is predicated on devaluing, excluding, or excusing harm to others. In that sense, it can be a destructive language of belonging: it turns loyalty into apathy toward harm done in the group's name, breeds fear, concentrates power, and builds systems to preserve it. The problem isn't belonging or ethnic pride. The problem is using those things to justify domination and unequal treatment. That form of 'love' has to be unrooted from society.`;
 const notes = [
-  "I have untapped greatness in me, so I'm going to give it to the world.",
+  "I have untapped greatness in me, so I'll give it to the world.",
   "I don't want thinking to be my responsibility; I want it to be my freedom.",
   "Winning by conquest is less admirable than winning without conquest. We should be so formidable that we can deter the enemy without needing to kill. Killing is a form of losing.",
   "What really interests me is the science of building a better world.",
-  "In all other respects, people may be loyal to an ideology. My loyalty is to effectiveness.",
+  "In worldly things, others may be loyal to an ideology. My loyalty is to effectiveness.",
   "It's a real blessing to dream.",
 ];
 
@@ -137,8 +137,7 @@ export default function IdeasPage() {
               <p className="mb-8 max-w-lg font-sans text-lg leading-relaxed text-white/90">
                 These writings explore the forces that shape and restrain the
                 individual. Countervailance takes a related question into
-                public life: what keeps powerful people and institutions
-                <strong>accountable</strong> when their own judgment is not enough?
+                public life: what keeps powerful people and institutions <strong>accountable</strong> when their own judgment is not enough?
               </p>
               <Link
                 href="/ideas/countervailance"
