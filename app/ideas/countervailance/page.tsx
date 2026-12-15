@@ -247,6 +247,25 @@ export default function CountervailancePage() {
             <p className="mt-6 max-w-[720px] font-sans leading-[1.8] text-black/70">
               17 subjects. No prescribed order. Start wherever your interest leads you.
             </p>
+            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 font-sans text-sm text-black/60">
+              <span><strong className="text-[#171717]">17 policy areas</strong></span>
+              <span>5 topic clusters</span>
+              <span>About 7 min read</span>
+            </div>
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+              {[
+                ["Democracy & Accountability", "5 areas"],
+                ["Markets & Economic Power", "3 areas"],
+                ["Rights & Public Services", "4 areas"],
+                ["Technology, Climate & AI", "3 areas"],
+                ["Infrastructure & Foreign Affairs", "2 areas"],
+              ].map(([topic, count]) => (
+                <div key={topic} className="border-l-2 border-[#164E63] bg-[#F5F1EA] px-4 py-3">
+                  <p className="font-sans text-xs leading-snug text-black/60">{topic}</p>
+                  <p className="mt-1 font-display text-xl">{count}</p>
+                </div>
+              ))}
+            </div>
 
             <nav aria-label="Jump to a policy area" className="mt-9 flex flex-wrap gap-2">
               {areas.map((area) => (
