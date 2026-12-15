@@ -45,6 +45,21 @@ export default function IdeasPage() {
           </div>
         </section>
 
+        <section aria-label="Ideas at a glance" className="border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-8">
+          <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-6">
+            <div>
+              <p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#164E63]">The collection</p>
+              <p className="mt-2 font-display text-2xl">10 ideas <span className="font-sans text-sm font-normal text-black/55">· 4 topic clusters · about 5 min read</span></p>
+            </div>
+            <div className="flex flex-wrap gap-x-6 gap-y-2 font-sans text-sm text-black/70">
+              <span>Philosophy <strong>· 1</strong></span>
+              <span>Conscience &amp; Identity <strong>· 2</strong></span>
+              <span>Society <strong>· 1</strong></span>
+              <span>Fragments <strong>· 6</strong></span>
+            </div>
+          </div>
+        </section>
+
         <section className="mx-auto grid max-w-[1440px] gap-12 px-[6vw] py-[11vh] lg:grid-cols-[0.35fr_1fr]">
           <aside className="lg:pt-2"><p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">01 / Philosophy</p></aside>
           <article className="max-w-3xl">
