@@ -133,12 +133,12 @@ export default function Home() {
             <div className="grid gap-[5vw] md:grid-cols-[1fr_1fr]">
               <div className="md:order-2">
                 <h2 className="max-w-[700px] font-display text-[clamp(4rem,9.44vw,9rem)] leading-[0.82]">
-                  I'm working it out
+                  Why I
                   <br />
-                  by doing it
+                  Started This
                 </h2>
-                <p className="mt-[2.36vw] max-w-[25rem] font-sans text-[0.95rem] leading-[1.6] text-white/65">
-                  Which is definitely a <strong>far more interesting way</strong> to learn, anyway!
+                <p className="mt-[2.36vw] max-w-[32rem] font-sans text-[0.95rem] leading-[1.6] text-white/65">
+                  I'm working it out by doing it; which is definitely a <strong>far more interesting way</strong> to learn, anyway!
                 </p>
               </div>
 
