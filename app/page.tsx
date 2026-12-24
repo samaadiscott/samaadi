@@ -30,6 +30,19 @@ export default function Home() {
       <SiteNav activePage="home" />
 
       <main className="min-h-screen bg-[#F5F1EA] text-[#171717]">
+        {/* PROSE PROMOTION */}
+        <section aria-label="Explore prose" className="bg-[#DCE5E7] px-[5vw] py-5 sm:py-6">
+          <div className="mx-auto flex max-w-[1440px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p className="font-sans text-xs font-extrabold uppercase tracking-[0.16em] text-[#164E63]">A little change of pace</p>
+              <h2 className="mt-1 font-display text-[clamp(1.8rem,3.4vw,3rem)] leading-[0.95] text-[#171717]">A little less policy. A little more prose.</h2>
+              <p className="mt-2 font-sans text-sm leading-6 text-black/65">Fiction, poetry, and stories that don't need to make a point.</p>
+            </div>
+            <a href="/prose" className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 bg-[#CF1C25] px-6 py-3 font-sans text-sm font-bold text-white transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171717]">
+              <span>Explore Prose</span><span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">↗</span>
+            </a>
+          </div>
+        </section>
         {/* HERO: restored to the deliberately designed version */}
         <section className="relative min-h-[65.4vh] overflow-hidden">
           <div
