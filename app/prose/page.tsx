@@ -51,8 +51,7 @@ const pieces = [
   {
     title: "You Only Pray at Night",
     type: "Poetry",
-    stanzas: [`You Only Pray at Night
-
+    stanzas: [`
 								 You
 
            Shrouded in				are
@@ -266,15 +265,27 @@ feel like a fraud.				          Not
   }
 ];
 
+function renderInline(text: string) {
+  return text.split(/(\\*\\*[^*]+\\*\\*|\\*[^*]+\\*)/g).map((part, index) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={index}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith("*") && part.endsWith("*")) {
+      return <em key={index}>{part.slice(1, -1)}</em>;
+    }
+    return part;
+  });
+}
+
 export default function ProsePage() {
   return (
     <>
-      <SiteNav activePage="prose" />
+      <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
         <section className="border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-[12vh]">
           <div className="mx-auto max-w-[1440px]">
             <Link href="/" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#CF1C25] underline underline-offset-4 hover:text-black">← Back to home</Link>
-            <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Writing / Prose</p>
+            <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Original Art / Prose</p>
             <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.82] tracking-[-0.025em]">PROSE.</h1>
             <p className="mt-8 max-w-xl font-sans text-lg leading-relaxed text-black/70">Fiction, poetry, and longer pieces. Work in progress, preserved as written.</p>
             <p className="mt-5 font-sans text-xs font-bold uppercase tracking-[0.14em] text-black/45">5 pieces · Fiction &amp; poetry</p>
@@ -290,9 +301,9 @@ export default function ProsePage() {
                   <h2 className="max-w-4xl font-display text-[clamp(2.3rem,5vw,4.5rem)] leading-[0.95]">{piece.title}</h2>
                 </div>
               </div>
-              {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div>}
-              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-wrap">{stanza}</p>)}</div>}
-              {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div></section>)}</div>}
+              {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>}
+              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas?.map((stanza, i) => <pre key={i} className="max-w-full overflow-x-auto whitespace-pre font-mono text-sm leading-[1.2] text-black/80 [tab-size:4]">{stanza}</pre>)}</div>}
+              {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
             </article>
           ))}
         </section>
