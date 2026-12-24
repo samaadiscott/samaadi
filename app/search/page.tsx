@@ -6,6 +6,7 @@ const pages = [
   { title: "Projects", href: "/projects", description: "Projects and things being built, including Rally.", keywords: "projects building rally community app" },
   { title: "Civic", href: "/civic", description: "Civic work, youth leadership, public service, and community involvement.", keywords: "civic youth leadership public service advocacy CAO YAOTW VOTE" },
   { title: "Ideas & Writings", href: "/ideas", description: "Writing about philosophy, religion, conscience, identity, society, and belonging.", keywords: "ideas philosophy unconscious religion God pride conscience identity soul racism belonging dream" },
+  { title: "Prose", href: "/prose", description: "Fiction, poetry, and longer creative writing.", keywords: "prose fiction poetry stories creative writing employee failure Angela You Only Pray at Night" },
   { title: "Countervailance", href: "/ideas/countervailance", description: "An accountability agenda built around the principle that power needs a counterweight.", keywords: "countervailance accountability power government policy democracy liberty checks balances" },
 ];
 
