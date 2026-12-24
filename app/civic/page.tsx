@@ -104,11 +104,25 @@ const smobRoles = [
       "I've taken on the county Student Member of the Board's social media role. The responsibilities and direction of the work are still taking shape.",
   },
   {
+    title: "New Village Academy Board",
+    emphasis: ["board member", "work has not yet begun"],
+    status: "Board member",
+    description:
+      "I'm a member of New Village Academy's board. The work has not yet begun, so this role is still at the starting line.",
+  },
+  {
     title: "Maryland State SMOB Advisory Council",
     emphasis: ["council discussions", "student issues"],
     status: "Council member",
     description:
       "I take part in council discussions, share my perspective on student issues, and support outreach to county student leads and advisors.",
+  },
+  {
+    title: "Maryland Fund IRL Youth Ambassador",
+    emphasis: ["youth ambassador", "Maryland Fund IRL"],
+    status: "Youth ambassador",
+    description:
+      "I serve as a Maryland Fund IRL Youth Ambassador, taking part in a statewide effort to bring young people into conversations about Maryland's future.",
   },
 ];
 
@@ -410,7 +424,7 @@ export default function CivicPage() {
         <section className="px-[6vw] py-[8vw]">
           <div className="mx-auto max-w-[1440px]">
             <p className="mb-5 font-sans text-sm font-bold uppercase tracking-[0.16em] text-[#A9161E]">
-              New responsibilities
+              Leadership & advisory roles
             </p>
             <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
               <div>
