@@ -1,6 +1,6 @@
 
 type SiteNavProps = {
-  activePage: "home" | "projects" | "civic" | "ideas" | "countervailance" | "search" | "feedback";
+  activePage: "home" | "projects" | "civic" | "ideas" | "prose" | "countervailance" | "search" | "feedback";
 };
 
 const linkStyle =
@@ -80,6 +80,14 @@ export default function SiteNav({ activePage }: SiteNavProps) {
                 }`}
               >
                 Civic
+              </a>
+
+              <a
+                href="/prose"
+                aria-current={activePage === "prose" ? "page" : undefined}
+                className={`${linkStyle} ${activePage === "prose" ? "font-bold" : "font-medium"}`}
+              >
+                Prose
               </a>
 
               <div className="group/ideas relative">
