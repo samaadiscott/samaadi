@@ -3,7 +3,7 @@ import SiteNav from "@/components/SiteNav";
 const blueFilter =
   "grayscale(1) brightness(0) saturate(100%) invert(13%) sepia(62%) saturate(2554%) hue-rotate(202deg) brightness(83%) contrast(109%)";
 
-const caoTint = "saturate(0.9) sepia(0.12) hue-rotate(330deg)";
+const nsmTint = "saturate(0.9) sepia(0.12) hue-rotate(330deg)";
 
 const initiatives = [
   {
@@ -39,18 +39,18 @@ const initiatives = [
     linkLabel: "Explore Maryland chapters",
   },
   {
-    name: "Civic Action Organization",
+    name: "No Small Matter!",
     emphasis: ["students", "turn ideas into action"],
-    detailEmphasis: ["civic action", "take responsibility"],
+    detailEmphasis: ["student civic action", "take responsibility"],
     context: "New Village Academy",
     description:
       "I'm building a space where students can take on issues they care about and turn ideas into action at school and beyond.",
     detail:
-      "The goal is to make civic action approachable: students should be able to show up, contribute, take responsibility, and see what their work changes.",
+      "No Small Matter makes student civic action approachable: students can show up, contribute, take responsibility, and see what their work changes.",
     status: "Founder",
-    logo: "/cao-logo.png",
+    logo: undefined,
     color: "#CF1C25",
-    filter: caoTint,
+    filter: nsmTint,
     href: undefined,
     linkLabel: undefined,
   },
@@ -275,12 +275,20 @@ export default function CivicPage() {
                             : ""
                         }`}
                       >
-                        <img
-                          src={initiative.logo}
-                          alt={`${initiative.name} logo`}
-                          className="max-h-full max-w-full object-contain"
-                          style={{ filter: initiative.filter ?? "none" }}
-                        />
+                        {initiative.logo ? (
+                          <img
+                            src={initiative.logo}
+                            alt={`${initiative.name} logo`}
+                            className="max-h-full max-w-full object-contain"
+                            style={{ filter: initiative.filter ?? "none" }}
+                          />
+                        ) : (
+                          <span className="font-display text-center text-2xl leading-[0.9] text-[#CF1C25]">
+                            No Small
+                            <br />
+                            Matter!
+                          </span>
+                        )}
                       </div>
                       <div className="min-w-0">
                         <p className="max-w-xl font-sans text-sm leading-7 text-black/65">
