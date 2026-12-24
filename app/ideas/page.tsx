@@ -45,12 +45,6 @@ export default function IdeasPage() {
           </div>
         </section>
 
-        <section className="border-b border-black/10 bg-[#F5F1EA] px-[6vw] py-6">
-          <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4">
-            <p className="font-sans text-sm text-black/65">Looking for fiction, poetry, and longer writing?</p>
-            <Link href="/ideas/prose" className="inline-flex items-center gap-3 border border-black/25 px-5 py-3 font-sans text-sm font-bold transition-colors hover:border-[#CF1C25] hover:text-[#CF1C25]">Enter the prose space <span aria-hidden="true">→</span></Link>
-          </div>
-        </section>
 
         <section aria-label="Ideas at a glance" className="border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-8">
           <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-6">
