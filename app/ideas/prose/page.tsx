@@ -49,6 +49,65 @@ const pieces = [
     ]
   },
   {
+    title: "You Only Pray at Night",
+    type: "Poetry",
+    stanzas: [`You Only Pray at Night
+
+								 You
+
+           Shrouded in				are
+
+          a sheet of		  the		     light!
+
+  dark, fear				    You’re the	 creation!
+
+         overcomes			    You’re the joy, the love,
+
+     your mind.				      the fear! For without
+
+ Trespassing						 you, there would be
+
+         past the gate,				      no contrast! All would be so
+
+         your ment—				    unnotable! Only worth an
+
+     al state. You				an unimpressed “ah.”
+
+     can’t emp—			     All		 would
+
+    athize, peo—					 be ah.
+
+  ple know God,					 All
+
+ can articulate a—					 ah.
+
+bout what part of					 His
+
+creation they awed;				 you
+
+feel like a fraud.				          Not
+
+     worthy of the rug				          you
+
+     prostrate your head,				     knees,
+
+     chest and hands upon.			 So, you
+
+         ask the Lord for guidance.		     ‘Cause he is
+
+          there when the sun sets. When		        life returns to its
+
+ natural state, the looming, cold darkness, because be—
+
+     fore He may let there be light, there must be dark.
+
+          So you ask Allah to speak light into your life,
+
+              and you ask him to forgive you, because
+
+                      	    you only pray at night.`]
+  },
+  {
     title: "An Employee",
     type: "Long-form fiction",
     chapters: [
@@ -232,7 +291,7 @@ export default function ProsePage() {
                 </div>
               </div>
               {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{piece.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div>}
-              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
+              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas.map((stanza, i) => <p key={i} className="whitespace-pre-wrap">{stanza}</p>)}</div>}
               {"chapters" in piece && <div className="space-y-12">{piece.chapters.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div></section>)}</div>}
             </article>
           ))}
