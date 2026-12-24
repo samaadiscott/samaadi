@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
-export default function OldProseRoute() {
-  redirect("/prose");
+export default function LegacyProseRoute() {
+  redirect("/art/prose");
 }
