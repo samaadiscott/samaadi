@@ -51,8 +51,7 @@ const pieces = [
   {
     title: "You Only Pray at Night",
     type: "Poetry",
-    stanzas: [`
-								 You
+    stanzas: [`								 You
 
            Shrouded in				are
 
@@ -284,7 +283,7 @@ export default function ProsePage() {
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
         <section className="border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-[12vh]">
           <div className="mx-auto max-w-[1440px]">
-            <Link href="/" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#CF1C25] underline underline-offset-4 hover:text-black">← Back to home</Link>
+            <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#CF1C25] underline underline-offset-4 hover:text-black">← Original Art</Link>
             <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Original Art / Prose</p>
             <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.82] tracking-[-0.025em]">PROSE.</h1>
             <p className="mt-8 max-w-xl font-sans text-lg leading-relaxed text-black/70">Fiction, poetry, and longer pieces. Work in progress, preserved as written.</p>
