@@ -1,6 +1,6 @@
 
 type SiteNavProps = {
-  activePage: "home" | "projects" | "civic" | "ideas" | "prose" | "countervailance" | "search" | "feedback";
+  activePage: "home" | "projects" | "civic" | "ideas" | "art" | "art-prose" | "art-photography" | "countervailance" | "search" | "feedback";
 };
 
 const linkStyle =
@@ -131,8 +131,8 @@ export default function SiteNav({ activePage }: SiteNavProps) {
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:-translate-y-[7px] group-open/menu:-rotate-45" />
             </summary>
             <div className="absolute right-0 top-full z-50 mt-3 min-w-48 border border-white/10 bg-[#171717] py-2 shadow-xl">
-              <a href="/prose" aria-current={activePage === "prose" ? "page" : undefined} className={linkStyle}>
-                <span>Prose</span><span className="text-white/60">↗</span>
+              <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={linkStyle}>
+                <span>Original Art</span><span className="text-white/60">↗</span>
               </a>
               <a href="/feedback" aria-current={activePage === "feedback" ? "page" : undefined} className={linkStyle}>
                 <span>Feedback</span><span className="text-white/60">↗</span>
