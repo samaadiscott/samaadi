@@ -38,7 +38,7 @@ export default function Home() {
               <h2 className="mt-1 font-display text-[clamp(1.8rem,3.4vw,3rem)] leading-[0.95] text-[#171717]">A little less policy. A little more prose.</h2>
               <p className="mt-2 font-sans text-sm leading-6 text-black/65">Fiction, poetry, and stories that don't need to make a point.</p>
             </div>
-            <a href="/prose" className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 bg-[#CF1C25] px-6 py-3 font-sans text-sm font-bold text-white transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171717]">
+            <a href="/art/prose" className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 bg-[#CF1C25] px-6 py-3 font-sans text-sm font-bold text-white transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171717]">
               <span>Explore Prose</span><span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">↗</span>
             </a>
           </div>
@@ -275,7 +275,7 @@ export default function Home() {
                 { q: "What is this site?", a: <>A home for my civic work, my projects, and my writing. It's a place where what I'm learning about society connects to what I'm building and trying to improve.</> },
                 { q: "Who is this for?", a: <>This is for the people who want to go beneath the surface of how society actually works. It's about understanding why society's systems work as they do, questioning what's not working, and helping improve them. You don't need a title or any expertise, just genuine interest and a desire to get involved.</> },
                 { q: "What does “civic entrepreneur” mean?", a: <>Someone who approaches public problems as a builder: you identify what isn't working, bring people together, bring ideas together, test practicality, and launch an initiative to solve the problem.</> },
-                { q: "Where can I find fiction and poetry?", a: <>Visit <a href="/prose" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Prose</a> for fiction, poetry, and longer creative writing.</> },
+                { q: "Where can I find fiction and poetry?", a: <>Visit <a href="/art/prose" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Prose</a> for fiction, poetry, and longer creative writing.</> },
                 { q: "What is Countervailance?", a: <><a href="/ideas/countervailance" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Countervailance</a> is an accountability framework built around one principle: power must always have a counterweight. It explores how institutions and people with power can be checked.</> },
                 { q: "Are these the final positions?", a: <>Not always. Some are fully developed arguments, some are just questions (early thoughts, really), and some are works in progress. Disagreement and considered criticism are absolutely fine.</> },
               ].map((item, index) => (
