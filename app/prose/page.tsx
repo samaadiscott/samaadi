@@ -290,9 +290,9 @@ export default function ProsePage() {
                   <h2 className="max-w-4xl font-display text-[clamp(2.3rem,5vw,4.5rem)] leading-[0.95]">{piece.title}</h2>
                 </div>
               </div>
-              {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{piece.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div>}
-              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas.map((stanza, i) => <p key={i} className="whitespace-pre-wrap">{stanza}</p>)}</div>}
-              {"chapters" in piece && <div className="space-y-12">{piece.chapters.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div></section>)}</div>}
+              {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div>}
+              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-wrap">{stanza}</p>)}</div>}
+              {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</div></section>)}</div>}
             </article>
           ))}
         </section>
