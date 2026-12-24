@@ -82,13 +82,6 @@ export default function SiteNav({ activePage }: SiteNavProps) {
                 Civic
               </a>
 
-              <a
-                href="/prose"
-                aria-current={activePage === "prose" ? "page" : undefined}
-                className={`${linkStyle} ${activePage === "prose" ? "font-bold" : "font-medium"}`}
-              >
-                Prose
-              </a>
 
               <div className="group/ideas relative">
                 <a
@@ -127,18 +120,25 @@ export default function SiteNav({ activePage }: SiteNavProps) {
           >
             About
           </a>
-          <a
-            href="/feedback"
-            aria-current={activePage === "feedback" ? "page" : undefined}
-            className={`relative py-[1.2vh] text-white transition-opacity hover:opacity-60 ${
-              activePage === "feedback" ? "font-bold" : "font-medium"
-            }`}
-          >
-            Feedback
-            {activePage === "feedback" && (
-              <span className="absolute bottom-0 left-1/2 h-[7px] w-[calc(100%+0.8rem)] -translate-x-1/2 bg-[#A9161E]" />
-            )}
-          </a>
+
+          <details className="group/menu relative">
+            <summary
+              aria-label="Open more links"
+              className="flex h-10 w-10 cursor-pointer list-none flex-col items-center justify-center gap-[5px] rounded-full text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white [&::-webkit-details-marker]:hidden"
+            >
+              <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:translate-y-[7px] group-open/menu:rotate-45" />
+              <span className="h-[2px] w-5 bg-current transition-opacity duration-200 group-open/menu:opacity-0" />
+              <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:-translate-y-[7px] group-open/menu:-rotate-45" />
+            </summary>
+            <div className="absolute right-0 top-full z-50 mt-3 min-w-48 border border-white/10 bg-[#171717] py-2 shadow-xl">
+              <a href="/prose" aria-current={activePage === "prose" ? "page" : undefined} className={linkStyle}>
+                <span>Prose</span><span className="text-white/60">↗</span>
+              </a>
+              <a href="/feedback" aria-current={activePage === "feedback" ? "page" : undefined} className={linkStyle}>
+                <span>Feedback</span><span className="text-white/60">↗</span>
+              </a>
+            </div>
+          </details>
 
           <a
             href="/search"
