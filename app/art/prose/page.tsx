@@ -29,7 +29,7 @@ const pieces = [
       "Angela’s had this coming for a long time. Sure, you could argue that my daughter deserves some grace, because “she’s family after all, isn’t she?”",
       "But I hate my daughter. And boy, do I mean hate! But oh, there’s no way I can let her know this yet. Not until I’ve set up my betrayal perfectly. “Angela!” I commanded, strolling towards her as I’d practiced for the past week. I squinted at her doughy damn face’s desperate attempt at a normal smile. Gosh, why does she have to be so humiliating?",
       "“How are you?” I asked with teeth clenched like a prison’s iron bars. A prison’s iron bars that held my true thoughts of this disgrace of a legacy.",
-      "“I’m at peace, Mom,” she said as if I should be happy for her. I’ll never forgive her for how she made me look! In front of my siblings nonetheless. If only she could read my mind right now. I’d love to see her heartbroken. And oh, I will."
+      "“I’m at peace, Mom,” she said as if I should be happy for her. I’ll never forgive her for how she made me look! In front of my siblings, nonetheless. If only she could read my mind right now. I’d love to see her heartbroken. And oh, I will."
     ]
   },
   {
@@ -270,7 +270,7 @@ const visualPoemLines = [
 [226,203,"Trespassing"],[210,228,"past the gate,"],[193,253,"your ment—"],[181,278,"al state. You"],[170,303,"can’t emp—"],
 [164,328,"athize, peo—"],[160,353,"ple know God,"],[153,378,"can articulate a—"],[151,403,"bout what part of"],[166,428,"creation they awed;"],
 [185,453,"feel like a fraud."],[204,478,"worthy of the rug"],[226,503,"prostrate your head,"],[260,528,"chest and hands upon."],
-[300,553,"ask the Lord for guidance."],[355,578,"there when the sun sets. When"],
+[300,553,"ask the Lord for guidance."],[300,578,"there when the sun sets. When"],
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
 [770,53,"You","#9B7B18"],[743,78,"are","#9B7B18"],[719,103,"light!","#9B7B18"],[567,103,"the","#9B7B18"],
@@ -279,7 +279,7 @@ const visualPoemLines = [
 [682,253,"unnotable! Only worth an","#9B7B18"],[675,278,"unimpressed “ah.”","#9B7B18"],[525,303,"All","#9B7B18"],
 [684,303,"would","#9B7B18"],[684,328,"be ah.","#9B7B18"],[667,353,"All","#9B7B18"],[689,378,"ah.","#9B7B18"],
 [770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
-[673,553,"‘Cause he is"],[602,578,"life returns to its"]
+[673,553,"‘Cause he is"],[745,578,"life returns to its"]
 ] as const;
 
 function VisualPoem() {
@@ -296,7 +296,7 @@ function VisualPoem() {
           </text>
         ))}
         <text x="445" y="603" textAnchor="middle" fill="#171717"
-          fontFamily="Montserrat, sans-serif" fontSize="23">
+          fontFamily="Montserrat, sans-serif" fontSize="18">
           natural state, the looming, cold darkness, because be—
         </text>
       </svg>
@@ -343,7 +343,7 @@ export default function ProsePage() {
                     <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#164E63] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <div className="pb-8 pt-7">
-                    {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>}
+                    {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i} className={piece.title === "“Angela’s had this a long time coming.”" && i === 4 ? "mt-12" : undefined}>{renderInline(paragraph)}</p>)}</div>}
                     {"stanzas" in piece && "layout" in piece && piece.layout === "visual" && <VisualPoem />}
                     {"stanzas" in piece && (!("layout" in piece) || piece.layout !== "visual") && <div className="max-w-3xl space-y-7 font-sans text-base leading-[1.85] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
                     {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
