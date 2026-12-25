@@ -15,7 +15,7 @@ const pieces = [
       "“Well, you only have that if you get grandkids.”",
       "Silence. The splashing and squealing of children felt muted, as if someone had scooped them into a bottle. Suddenly, the crashing waves sounded like a crisp cola being poured into a glass. The man on the left tried to respond; he stuttered open his mouth. Only more piercing, uncomfortable silence rang in their ears.",
       "Like an attorney ready to prove a point in court, his best friend approached the water. He skipped into the sea and pranced with all too much emotion.",
-      "All the man could do was sit in his rocking chair and dig his heels into the sand. He knew he would fill his socks with sand, but he couldn’t think of any better way to let it out. All he could think was, he’ll never be the failure I am."
+      "All the man could do was sit in his rocking chair and dig his heels into the sand. He knew he would fill his socks with sand, but he couldn’t think of any better way to let it out. All he could think was, *He’ll never be the failure I am.*"
     ]
   },
   {
@@ -273,11 +273,11 @@ const visualPoemLines = [
 [300,553,"ask the Lord for guidance."],[355,578,"there when the sun sets. When"],
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
-[770,53,"You","#806B12"],[743,78,"are","#806B12"],[719,103,"light!","#806B12"],[567,103,"the","#806B12"],
-[595,128,"You’re the","#806B12"],[700,128,"creation!","#806B12"],[664,153,"You’re the joy, the love,","#806B12"],
-[681,178,"the fear! For without","#806B12"],[696,203,"you, there would be","#806B12"],[706,228,"no contrast! All would be so","#806B12"],
-[682,253,"unnotable! Only worth an","#806B12"],[675,278,"unimpressed “ah.”","#806B12"],[525,303,"All","#806B12"],
-[684,303,"would","#806B12"],[684,328,"be ah.","#806B12"],[667,353,"All","#806B12"],[689,378,"ah.","#806B12"],
+[770,53,"You","#9B7B18"],[743,78,"are","#9B7B18"],[719,103,"light!","#9B7B18"],[567,103,"the","#9B7B18"],
+[595,128,"You’re the","#9B7B18"],[700,128,"creation!","#9B7B18"],[664,153,"You’re the joy, the love,","#9B7B18"],
+[681,178,"the fear! For without","#9B7B18"],[696,203,"you, there would be","#9B7B18"],[706,228,"no contrast! All would be so","#9B7B18"],
+[682,253,"unnotable! Only worth an","#9B7B18"],[675,278,"unimpressed “ah.”","#9B7B18"],[525,303,"All","#9B7B18"],
+[684,303,"would","#9B7B18"],[684,328,"be ah.","#9B7B18"],[667,353,"All","#9B7B18"],[689,378,"ah.","#9B7B18"],
 [770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
 [673,553,"‘Cause he is"],[602,578,"life returns to its"]
 ] as const;
@@ -291,12 +291,12 @@ function VisualPoem() {
         xmlns="http://www.w3.org/2000/svg">
         {visualPoemLines.map(([x,y,text,fill], index) => (
           <text key={index} x={x} y={y} textAnchor="middle"
-            fill={fill ?? "#171717"} fontFamily="Georgia, 'Times New Roman', serif" fontSize="23" fontWeight="400">
+            fill={fill ?? "#171717"} fontFamily="Montserrat, sans-serif" fontSize="23" fontWeight="400">
             {text}
           </text>
         ))}
         <text x="445" y="603" textAnchor="middle" fill="#171717"
-          fontFamily="Georgia, 'Times New Roman', serif" fontSize="23">
+          fontFamily="Montserrat, sans-serif" fontSize="23">
           natural state, the looming, cold darkness, because be—
         </text>
       </svg>
