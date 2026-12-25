@@ -139,7 +139,7 @@ export default function Home() {
                 </p>
 
                 <div className="mt-4 flex flex-wrap gap-4">
-                  <a href="#work" className={secondaryCta}>
+                  <a href="#work" className={primaryCta}>
                     <span>Let my work inform your view</span>
                     <span aria-hidden="true" className="inline-block origin-center transition-transform duration-200 ease-out group-hover:rotate-[-18deg] group-hover:scale-110">😁</span>
                   </a>
@@ -294,7 +294,7 @@ export default function Home() {
               </p>
               <p className="mt-6 font-display text-3xl">There’s more to explore.</p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href="#work" className={secondaryCta}>
+                <a href="#work" className={primaryCta}>
                   <span>Let my work inform your view</span>
                   <span aria-hidden="true" className="inline-block origin-center transition-transform duration-200 ease-out group-hover:rotate-[-18deg] group-hover:scale-110">😁</span>
                 </a>
