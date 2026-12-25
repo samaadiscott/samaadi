@@ -305,7 +305,7 @@ export default function ProsePage() {
                   </summary>
                   <div className="pb-8 pt-7">
                     {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>}
-                    {"stanzas" in piece && "layout" in piece && piece.layout === "visual" && <div className="max-w-full overflow-x-auto"><pre className="w-max min-w-full whitespace-pre font-mono text-sm leading-[1.2] text-black/80 [tab-size:4]">{piece.stanzas?.join("\n\n")}</pre></div>}
+                    {"stanzas" in piece && "layout" in piece && piece.layout === "visual" && <div className="max-w-full overflow-x-auto"><pre className="mx-auto w-fit whitespace-pre font-serif text-[clamp(1rem,2.6vw,1.5rem)] leading-[1.08] text-black/90 [tab-size:4]">{piece.stanzas?.join("\n\n")}</pre></div>}
                     {"stanzas" in piece && (!("layout" in piece) || piece.layout !== "visual") && <div className="max-w-3xl space-y-7 font-sans text-base leading-[1.85] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
                     {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
                   </div>
