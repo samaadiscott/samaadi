@@ -51,6 +51,7 @@ const pieces = [
   {
     title: "You Only Pray at Night",
     type: "Poetry",
+    layout: "visual",
     stanzas: [`								 You
 
            Shrouded in				are
@@ -286,25 +287,32 @@ export default function ProsePage() {
             <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#CF1C25] underline underline-offset-4 hover:text-black">← Original Art</Link>
             <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Original Art / Prose</p>
             <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.82] tracking-[-0.025em]">PROSE.</h1>
-            <p className="mt-8 max-w-xl font-sans text-lg leading-relaxed text-black/70">Fiction, poetry, and longer pieces. Work in progress, preserved as written.</p>
-            <p className="mt-5 font-sans text-xs font-bold uppercase tracking-[0.14em] text-black/45">5 pieces · Fiction &amp; poetry</p>
+            <p className="mt-8 max-w-xl font-sans text-lg leading-relaxed text-black/70">Stories, poems, and things in between.</p>
           </div>
         </section>
 
-        <section className="mx-auto max-w-[1100px] px-[6vw] py-16">
-          {pieces.map((piece, index) => (
-            <article key={piece.title} className="border-b border-black/15 py-12 first:pt-0">
-              <div className="mb-8 flex flex-wrap items-baseline justify-between gap-3">
-                <div>
-                  <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">0{index + 1} / {piece.type}</p>
-                  <h2 className="max-w-4xl font-display text-[clamp(2.3rem,5vw,4.5rem)] leading-[0.95]">{piece.title}</h2>
-                </div>
-              </div>
-              {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>}
-              {"stanzas" in piece && <div className="max-w-3xl space-y-8 font-sans text-base leading-[1.9] text-black/80">{piece.stanzas?.map((stanza, i) => <pre key={i} className="max-w-full overflow-x-auto whitespace-pre font-mono text-sm leading-[1.2] text-black/80 [tab-size:4]">{stanza}</pre>)}</div>}
-              {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.9] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
-            </article>
-          ))}
+        <section className="mx-auto max-w-[1100px] px-[6vw] py-12">
+          <div className="border-t border-black/20">
+            {pieces.map((piece, index) => (
+              <article key={piece.title} className="border-b border-black/20">
+                <details className="group py-6">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
+                    <div>
+                      <p className="mb-2 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#164E63]">0{index + 1} / {piece.type}</p>
+                      <h2 className="max-w-4xl font-display text-[clamp(2rem,4.5vw,4rem)] leading-[0.95]">{piece.title}</h2>
+                    </div>
+                    <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#164E63] transition-transform group-open:rotate-45">+</span>
+                  </summary>
+                  <div className="pb-8 pt-7">
+                    {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>}
+                    {"stanzas" in piece && piece.layout === "visual" && <div className="max-w-full overflow-x-auto"><pre className="w-max min-w-full whitespace-pre font-mono text-sm leading-[1.2] text-black/80 [tab-size:4]">{piece.stanzas?.join("\n\n")}</pre></div>}
+                    {"stanzas" in piece && piece.layout !== "visual" && <div className="max-w-3xl space-y-7 font-sans text-base leading-[1.85] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
+                    {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
+                  </div>
+                </details>
+              </article>
+            ))}
+          </div>
         </section>
         <footer className="bg-[#171717] px-[6vw] py-8 text-[#F5F1EA]"><div className="mx-auto flex max-w-[1440px] justify-between gap-4 font-sans text-xs text-white/50"><span>Prose / Writings</span><Link href="/" className="transition-colors hover:text-white">Samaadi.net →</Link></div></footer>
       </main>
