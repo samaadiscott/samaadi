@@ -26,7 +26,7 @@ const pieces = [
       "“Angela!” Mom announced as she walked, strolling as if she were on a stage. “How are you, dear?”",
       "Those four familiar words caused a soft smile to mold my face from somewhat unenthused to the cheesy grin I got from one of Mom’s hugs.",
       "“I’m at peace, Mom.”",
-      "Angela’s had this coming for a long time. Sure, you could argue that my daughter deserves some grace, because “she’s family after all, isn’t she?”",
+      "Angela’s had this a long time coming. Sure, you could argue that my daughter deserves some grace, because “she’s family after all, isn’t she?”",
       "But I hate my daughter. And boy, do I mean hate! But oh, there’s no way I can let her know this yet. Not until I’ve set up my betrayal perfectly. “Angela!” I commanded, strolling towards her as I’d practiced for the past week. I squinted at her doughy damn face’s desperate attempt at a normal smile. Gosh, why does she have to be so humiliating?",
       "“How are you?” I asked with teeth clenched like a prison’s iron bars. A prison’s iron bars that held my true thoughts of this disgrace of a legacy.",
       "“I’m at peace, Mom,” she said as if I should be happy for her. I’ll never forgive her for how she made me look! In front of my siblings, nonetheless. If only she could read my mind right now. I’d love to see her heartbroken. And oh, I will."
