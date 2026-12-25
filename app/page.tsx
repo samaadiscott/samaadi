@@ -1,28 +1,13 @@
 import SiteNav from "@/components/SiteNav";
 
-const work = [
-  {
-    title: "Projects",
-    text: <>Things I’m building to <strong>turn ideas into something real</strong>.</>,
-    href: "/projects",
-  },
-  {
-    title: "Civic",
-    text: <>The work I do to <strong>understand, participate in, and improve</strong> the systems around me.</>,
-    href: "/civic",
-  },
-  {
-    title: "Ideas",
-    text: <>Questions, writing, and commentary that show what I’m <strong>thinking through next</strong>.</>,
-    href: "/ideas",
-  },
-];
-
 const primaryCta =
   "group inline-flex min-h-14 items-center justify-center gap-3 bg-[#CF1C25] px-6 py-4 font-sans text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-base";
 
 const secondaryCta =
   "group inline-flex min-h-12 items-center justify-center gap-3 border border-white/40 bg-transparent px-6 py-3 font-sans text-sm font-bold text-white transition-all duration-200 hover:-translate-y-1 hover:border-white hover:bg-white hover:text-[#171717] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+
+const secondaryCtaOnLight =
+  "group inline-flex min-h-12 items-center justify-center gap-3 border border-black/30 bg-transparent px-6 py-3 font-sans text-sm font-bold text-[#171717] transition-all duration-200 hover:-translate-y-1 hover:border-[#171717] hover:bg-[#171717] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171717]";
 
 export default function Home() {
   return (
@@ -30,20 +15,7 @@ export default function Home() {
       <SiteNav activePage="home" />
 
       <main className="min-h-screen bg-[#F5F1EA] text-[#171717]">
-        {/* PROSE PROMOTION */}
-        <section aria-label="Explore prose" className="bg-[#DCE5E7] px-[5vw] py-5 sm:py-6">
-          <div className="mx-auto flex max-w-[1440px] flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="font-sans text-xs font-extrabold uppercase tracking-[0.16em] text-[#164E63]">A little change of pace</p>
-              <h2 className="mt-1 font-display text-[clamp(1.8rem,3.4vw,3rem)] leading-[0.95] text-[#171717]">A little less policy. A little more prose.</h2>
-              <p className="mt-2 font-sans text-sm leading-6 text-black/65">Fiction, poetry, and stories that don't need to make a point.</p>
-            </div>
-            <a href="/art/prose" className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 bg-[#CF1C25] px-6 py-3 font-sans text-sm font-bold text-white transition-all duration-200 hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#171717]">
-              <span>Explore Prose</span><span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1">↗</span>
-            </a>
-          </div>
-        </section>
-        {/* HERO: restored to the deliberately designed version */}
+        {/* HERO */}
         <section className="relative min-h-[65.4vh] overflow-hidden">
           <div
             aria-hidden="true"
@@ -157,9 +129,6 @@ export default function Home() {
 
               <div className="flex flex-col justify-center gap-6 font-sans md:order-1 text-base leading-8 text-white/75 md:text-lg">
                 <p>
-                  I'm interested in how society works, what people can actually achieve and what they can build, and how we can get our systems to work better and work for us.
-                </p>
-                <p>
                   That's what <strong>drives me</strong>. I <strong>build things</strong>, I live embedded in the world of society's systems, I <strong>make videos</strong>, I write about ideas and ask the <strong>questions people would rather you didn't</strong>.
                 </p>
                 <p>
@@ -232,9 +201,6 @@ export default function Home() {
                   <br />
                   plan
                 </h2>
-                <p className="mt-[1.8vw] max-w-[25rem] font-sans text-base leading-[1.65] text-black/65">
-                  A path from curiosity to action. Three ways of going from 'I understand the world' to 'I'm going to do something about it'.
-                </p>
               </div>
               <div className="w-full md:w-[61.8%]">
                 {[
@@ -272,12 +238,12 @@ export default function Home() {
             </div>
             <div className="border-t border-black/20">
               {[
-                { q: "What is this site?", a: <>A home for my civic work, my projects, and my writing. It's a place where what I'm learning about society connects to what I'm building and trying to improve.</> },
-                { q: "Who is this for?", a: <>This is for the people who want to go beneath the surface of how society actually works. It's about understanding why society's systems work as they do, questioning what's not working, and helping improve them. You don't need a title or any expertise, just genuine interest and a desire to get involved.</> },
-                { q: "What does “civic entrepreneur” mean?", a: <>Someone who approaches public problems as a builder: you identify what isn't working, bring people together, bring ideas together, test practicality, and launch an initiative to solve the problem.</> },
-                { q: "Where can I find fiction and poetry?", a: <>Visit <a href="/art/prose" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Prose</a> for fiction, poetry, and longer creative writing.</> },
-                { q: "What is Countervailance?", a: <><a href="/ideas/countervailance" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Countervailance</a> is an accountability framework built around one principle: power must always have a counterweight. It explores how institutions and people with power can be checked.</> },
-                { q: "Are these the final positions?", a: <>Not always. Some are fully developed arguments, some are just questions (early thoughts, really), and some are works in progress. Disagreement and considered criticism are absolutely fine.</> },
+                { q: "What is this site?", a: <>A home for my work, projects, and writing.</> },
+                { q: "Who is this for?", a: <>Anyone curious about how society works, what's not working, and what they can do about it.</> },
+                { q: "What does “civic entrepreneur” mean?", a: <>Someone who treats public problems as things people can build solutions for.</> },
+                { q: "Where can I find fiction and poetry?", a: <>They're in <a href="/art/prose" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Prose</a>.</> },
+                { q: "What is Countervailance?", a: <><a href="/ideas/countervailance" className="font-semibold text-[#164E63] underline decoration-[#164E63]/40 underline-offset-4 transition-colors hover:text-[#CF1C25]">Countervailance</a> asks who has power, who checks it, and what happens when they fail.</> },
+                { q: "Are these the final positions?", a: <>Some are settled. Others are still being worked out. Disagreement is welcome.</> },
               ].map((item, index) => (
                 <details key={item.q} className="group border-b border-black/20 py-5">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-sans text-base font-bold">
@@ -303,7 +269,7 @@ export default function Home() {
                 Challenge an argument, suggest an improvement, point out something I've missed, or tell me what you'd like to see on the site. <strong>Thoughtful disagreement is welcome.</strong>
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
-                <a href="/feedback" className={primaryCta}>
+                <a href="/feedback" className={secondaryCtaOnLight}>
                   <span>Send feedback</span><span aria-hidden="true">↗</span>
                 </a>
                 <div className="flex flex-wrap gap-x-4 gap-y-2 font-sans text-sm font-bold">
@@ -328,7 +294,7 @@ export default function Home() {
               </p>
               <p className="mt-6 font-display text-3xl">There’s more to explore.</p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <a href="#work" className={primaryCta}>
+                <a href="#work" className={secondaryCta}>
                   <span>Let my work inform your view</span>
                   <span aria-hidden="true" className="inline-block origin-center transition-transform duration-200 ease-out group-hover:rotate-[-18deg] group-hover:scale-110">😁</span>
                 </a>
