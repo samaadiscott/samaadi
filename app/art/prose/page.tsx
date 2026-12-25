@@ -6,16 +6,14 @@ const pieces = [
     title: "Failure",
     type: "Short fiction",
     paragraphs: [
-      "In a place you wouldn’t know, on a shore you’ve never heard of, two men sat in silence. In rocking chairs, they swung in a mismatched rhythm. The men gazed at children playing in the waves that crashed against the shore.",
-      "The man on the left turned to his right. “It’s funny how we ended up, isn’t it?”",
-      "“Is it?” His best friend asked, as if it were a challenge.",
-      "They watched others run, play, and flourish in the waves.",
-      "“Well, sure,” the man said. “Isn’t it wonderful seeing these kids thrive together? Enjoy their youth? Too bad it can’t be like that once they get to our age.”",
-      "“Is that true, though? I have this when I meet my grandkids.”",
-      "“Well, you only have that if you get grandkids.”",
-      "Silence. The splashing and squealing of children felt muted, as if someone had scooped them into a bottle. Suddenly, the crashing waves sounded like a crisp cola being poured into a glass. The man on the left tried to respond; he stuttered open his mouth. Only more piercing, uncomfortable silence rang in their ears.",
-      "Like an attorney ready to prove a point in court, his best friend approached the water. He skipped into the sea and pranced with all too much emotion.",
-      "All the man could do was sit in his rocking chair and dig his heels into the sand. He knew he would fill his socks with sand, but he couldn’t think of any better way to let it out. All he could think was, *He’ll never be the failure I am.*"
+      "In a place you wouldn’t know, on a shore you’ve never heard of, two men sat in silence. In rocking chairs, they swung in mismatched rhythm. The men gazed at children playing in the waves that crashed against the shore.",
+      "“Is it?” His best friend challenged, as if it were a debate.",
+      "Silence.",
+      "The splashing and squealing of children felt muted, as if God had scooped them into a bottle. Suddenly, the crashing waves sounded like a crisp cola being poured into a glass. The man on the left tried to respond; he stuttered and opened his mouth.",
+      "Only more piercing, uncomfortable silence rang in their ears.",
+      "Like an attorney ready to prove a point in court, his best friend approached the water. He skipped into the sea and pranced like he was competing with his shadow.",
+      "All the man could do was sit in his rocking chair and dig his heels into the sand. He knew he would fill his socks with muck, but he couldn’t think of any better way to let it out.",
+      "All he could think was, *He’ll never be the failure I am.*"
     ]
   },
   {
