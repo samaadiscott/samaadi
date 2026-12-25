@@ -265,6 +265,45 @@ feel like a fraud.				          Not
   }
 ];
 
+const visualPoemLines = [
+[395,78,"Shrouded in"],[338,103,"a sheet of"],[285,128,"dark, fear"],[270,153,"overcomes"],[246,178,"your mind."],
+[226,203,"Trespassing"],[210,228,"past the gate,"],[193,253,"your ment—"],[181,278,"al state. You"],[170,303,"can’t emp—"],
+[164,328,"athize, peo—"],[160,353,"ple know God,"],[153,378,"can articulate a—"],[151,403,"bout what part of"],[166,428,"creation they awed;"],
+[185,453,"feel like a fraud."],[204,478,"worthy of the rug"],[226,503,"prostrate your head,"],[260,528,"chest and hands upon."],
+[300,553,"ask the Lord for guidance."],[355,578,"there when the sun sets. When"],
+[445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
+[445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
+[770,53,"You","#806B12"],[743,78,"are","#806B12"],[719,103,"light!","#806B12"],[567,103,"the","#806B12"],
+[595,128,"You’re the","#806B12"],[700,128,"creation!","#806B12"],[664,153,"You’re the joy, the love,","#806B12"],
+[681,178,"the fear! For without","#806B12"],[696,203,"you, there would be","#806B12"],[706,228,"no contrast! All would be so","#806B12"],
+[682,253,"unnotable! Only worth an","#806B12"],[675,278,"unimpressed “ah.”","#806B12"],[525,303,"All","#806B12"],
+[684,303,"would","#806B12"],[684,328,"be ah.","#806B12"],[667,353,"All","#806B12"],[689,378,"ah.","#806B12"],
+[770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
+[673,553,"‘Cause he is"],[602,578,"life returns to its"]
+] as const;
+
+function VisualPoem() {
+  return (
+    <div className="w-full overflow-x-auto">
+      <svg viewBox="0 0 889 760" role="img"
+        aria-label="You Only Pray at Night, a spatial poem arranged in staggered columns that converge into a final stanza."
+        className="mx-auto block h-auto w-full min-w-[760px] max-w-[889px]"
+        xmlns="http://www.w3.org/2000/svg">
+        {visualPoemLines.map(([x,y,text,fill], index) => (
+          <text key={index} x={x} y={y} textAnchor="middle"
+            fill={fill ?? "#171717"} fontFamily="Georgia, 'Times New Roman', serif" fontSize="23" fontWeight="400">
+            {text}
+          </text>
+        ))}
+        <text x="445" y="603" textAnchor="middle" fill="#171717"
+          fontFamily="Georgia, 'Times New Roman', serif" fontSize="23">
+          natural state, the looming, cold darkness, because be—
+        </text>
+      </svg>
+    </div>
+  );
+}
+
 function renderInline(text: string) {
   return text.split(/(\\*\\*[^*]+\\*\\*|\\*[^*]+\\*)/g).map((part, index) => {
     if (part.startsWith("**") && part.endsWith("**")) {
@@ -305,7 +344,7 @@ export default function ProsePage() {
                   </summary>
                   <div className="pb-8 pt-7">
                     {"paragraphs" in piece && <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>}
-                    {"stanzas" in piece && "layout" in piece && piece.layout === "visual" && <div className="max-w-full overflow-x-auto"><pre className="mx-auto w-fit whitespace-pre font-serif text-[clamp(1rem,2.6vw,1.5rem)] leading-[1.08] text-black/90 [tab-size:4]">{piece.stanzas?.join("\n\n")}</pre></div>}
+                    {"stanzas" in piece && "layout" in piece && piece.layout === "visual" && <VisualPoem />}
                     {"stanzas" in piece && (!("layout" in piece) || piece.layout !== "visual") && <div className="max-w-3xl space-y-7 font-sans text-base leading-[1.85] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
                     {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#164E63]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
                   </div>
