@@ -99,7 +99,7 @@ export default function FeedbackPage() {
             )}
 
             <div className="flex flex-wrap items-center gap-5">
-              <button type="submit" disabled={status === "sending"} className="inline-flex min-h-14 items-center gap-3 bg-[#CF1C25] px-6 py-4 font-sans text-sm font-bold text-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#CF1C25] disabled:cursor-wait disabled:opacity-65 disabled:hover:translate-y-0 disabled:hover:shadow-sm">
+              <button type="submit" disabled={status === "sending"} className="inline-flex min-h-14 items-center gap-3 bg-[#164E63] px-6 py-4 font-sans text-sm font-bold text-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#164E63] disabled:cursor-wait disabled:opacity-65 disabled:hover:translate-y-0 disabled:hover:shadow-sm">
                 {status === "sending" ? "Sending..." : status === "success" ? "Send another" : "Send feedback"} <span aria-hidden="true">{status === "sending" ? "…" : "↗"}</span>
               </button>
               <p className="max-w-md font-sans text-xs leading-5 text-black/50">Your message will be sent to hello@samaadi.net.</p>
