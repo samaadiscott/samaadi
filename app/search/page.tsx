@@ -46,7 +46,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
               placeholder="Try “civic”, “power”, or “Rally”"
               className="min-h-14 min-w-0 flex-1 border border-black/20 bg-white px-5 font-sans text-base outline-none transition focus:border-[#CF1C25] focus:ring-2 focus:ring-[#CF1C25]/15"
             />
-            <button type="submit" className="min-h-14 bg-[#CF1C25] px-8 font-sans text-sm font-bold text-white transition hover:bg-[#A9161E]">Search</button>
+            <button type="submit" className="min-h-14 bg-[#164E63] px-8 font-sans text-sm font-bold text-white transition hover:bg-[#103B4A]">Search</button>
           </form>
 
           {query && (
