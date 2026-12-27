@@ -353,7 +353,7 @@ function VisualPoem() {
           </text>
         ))}
         <text x="445" y="603" textAnchor="middle" fill="#171717"
-          fontFamily="Montserrat, sans-serif" fontSize="18">
+          fontFamily="Montserrat, sans-serif" fontSize="23">
           natural state, the looming, cold darkness, because be—
         </text>
       </svg>
@@ -381,7 +381,7 @@ export default function ProsePage() {
         <section className="border-b border-black/10">
           <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
             <div>
-              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#171717] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Original Art</Link>
+              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#171717] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Art</Link>
               <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">01 / Words</p>
               <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE.</h1>
             </div>
