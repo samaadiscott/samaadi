@@ -1,5 +1,7 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
+import SiteFooter from "@/components/SiteFooter";
+import ArtPattern from "@/components/ArtPattern";
 
 const pieces = [
   {
@@ -319,10 +321,11 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-[12vh]">
-          <div className="mx-auto max-w-[1440px]">
+        <section className="relative overflow-hidden border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-[12vh]">
+          <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-8 h-[115%] w-[54%] opacity-80"><ArtPattern /></div>
+          <div className="relative z-10 mx-auto max-w-[1440px]">
             <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#CF1C25] underline underline-offset-4 hover:text-black">← Original Art</Link>
-            <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Original Art / Prose</p>
+            <p className="mb-5 inline-flex items-center gap-3 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]"><span className="h-[2px] w-8 bg-[#CF1C25]" />Original Art / Prose</p>
             <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.82] tracking-[-0.025em]">PROSE.</h1>
             <p className="mt-8 max-w-xl font-sans text-lg leading-relaxed text-black/70">Stories, poems, and things in between.</p>
           </div>
@@ -351,7 +354,7 @@ export default function ProsePage() {
             ))}
           </div>
         </section>
-        <footer className="bg-[#171717] px-[6vw] py-8 text-[#F5F1EA]"><div className="mx-auto flex max-w-[1440px] justify-between gap-4 font-sans text-xs text-white/50"><span>Prose / Writings</span><Link href="/" className="transition-colors hover:text-white">Samaadi.net →</Link></div></footer>
+        <SiteFooter section="Prose / Writings" />
       </main>
     </>
   );
