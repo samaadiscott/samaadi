@@ -330,11 +330,11 @@ const visualPoemLines = [
 [300,553,"ask the Lord for guidance."],[300,578,"there when the sun sets. When"],
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
-[770,53,"You","#9B7B18"],[743,78,"are","#9B7B18"],[719,103,"light!","#9B7B18"],[567,103,"the","#9B7B18"],
-[595,128,"You’re the","#9B7B18"],[700,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#9B7B18"],
-[681,185,"the fear! For without","#9B7B18"],[696,210,"you, there would be","#9B7B18"],[706,235,"no contrast! All would be so","#9B7B18"],
-[682,260,"unnotable! Only worth an","#9B7B18"],[675,285,"unimpressed “ah.”","#9B7B18"],[525,310,"All","#9B7B18"],
-[684,310,"would","#9B7B18"],[684,335,"be ah.","#9B7B18"],[667,360,"All","#9B7B18"],[689,385,"ah.","#9B7B18"],
+[770,53,"You","#B38612"],[743,78,"are","#B38612"],[719,103,"light!","#B38612"],[567,103,"the","#B38612"],
+[595,128,"You’re the","#B38612"],[700,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#B38612"],
+[681,185,"the fear! For without","#B38612"],[696,210,"you, there would be","#B38612"],[706,235,"no contrast! All would be so","#B38612"],
+[682,260,"unnotable! Only worth an","#B38612"],[675,285,"unimpressed “ah.”","#B38612"],[525,310,"All","#B38612"],
+[684,310,"would","#B38612"],[684,335,"be ah.","#B38612"],[667,360,"All","#B38612"],[689,385,"ah.","#B38612"],
 [770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
 [673,553,"‘Cause he is"],[745,578,"life returns to its"]
 ] as const;
