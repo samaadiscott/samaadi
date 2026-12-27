@@ -28,7 +28,7 @@ export default function PhotographyPage() {
               </div>
             ) : (
               <div className="relative isolate flex min-h-[48vh] items-end overflow-hidden rounded-[1.5rem] bg-[#DCE5E7] p-8 sm:p-12">
-                <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 -z-10 h-[28rem] w-[28rem] rounded-full bg-[#F2C94C] blur-[95px]" />
+                <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-0 opacity-[0.18]" style={{ backgroundImage: "radial-gradient(#164E63 1px, transparent 1px)", backgroundSize: "22px 22px", maskImage: "linear-gradient(120deg, transparent, black)" }} />
                 <div className="relative z-10 max-w-2xl"><p className="font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#164E63]">The collection</p><p className="mt-4 font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.8] text-[#171717]">A CLOSER LOOK.</p></div>
               </div>
             )}
