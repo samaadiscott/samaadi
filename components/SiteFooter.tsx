@@ -3,7 +3,6 @@ import Link from "next/link";
 export default function SiteFooter() {
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-[#171717] text-[#F5F1EA]">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.08]" style={{ backgroundImage: "radial-gradient(#F5F1EA 1px, transparent 1px)", backgroundSize: "18px 18px" }} />
       <div className="relative mx-auto max-w-[1440px] px-[6vw] py-10">
         <div className="flex flex-wrap items-center justify-between gap-8 border-b border-white/15 pb-8">
           <Link href="/" aria-label="Samaadi Scott home" className="flex items-center gap-4">
@@ -14,10 +13,10 @@ export default function SiteFooter() {
             </span>
           </Link>
           <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-7 gap-y-3 font-sans text-sm font-semibold">
-            <Link href="/projects" className="transition-colors hover:text-[#F2C94C]">Work</Link>
-            <Link href="/ideas" className="transition-colors hover:text-[#F2C94C]">Ideas</Link>
-            <Link href="/art" className="transition-colors hover:text-[#F2C94C]">Art</Link>
-            <Link href="/feedback" className="transition-colors hover:text-[#F2C94C]">Feedback</Link>
+            <Link href="/projects" className="transition-colors hover:text-[#CF1C25]">Work</Link>
+            <Link href="/ideas" className="transition-colors hover:text-[#CF1C25]">Ideas</Link>
+            <Link href="/art" className="transition-colors hover:text-[#CF1C25]">Art</Link>
+            <Link href="/feedback" className="transition-colors hover:text-[#CF1C25]">Feedback</Link>
           </nav>
         </div>
         <div className="flex flex-wrap items-center justify-between gap-3 pt-5 font-sans text-xs text-white/45">
