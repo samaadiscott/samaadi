@@ -23,9 +23,11 @@ export default function OriginalArtPage() {
     <>
       <SiteNav activePage="art" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10">\n          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[12vh] md:grid-cols-[1.25fr_0.75fr] md:items-end">
+        <section className="border-b border-black/10">
+          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[12vh] md:grid-cols-[1.25fr_0.75fr] md:items-end">
             <div>
-              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Things I make</p>\n              <h1 className="font-display text-[clamp(5rem,12vw,11rem)] leading-[0.76] tracking-[-0.025em]">MADE<br />BY ME.</h1>
+              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Things I make</p>
+              <h1 className="font-display text-[clamp(5rem,12vw,11rem)] leading-[0.76] tracking-[-0.025em]">MADE<br />BY ME.</h1>
             </div>
             <div className="max-w-md md:justify-self-end">
               <p className="font-sans text-lg leading-relaxed text-black/75">Writing and images, made for their own reasons.</p>
@@ -35,8 +37,10 @@ export default function OriginalArtPage() {
           </div>
         </section>
 
-        <section className="px-[6vw] py-[9vh]">\n          <div className="mx-auto max-w-[1440px]">
-            <div className="mb-8 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">THE WORK.</h2></div>\n            <div className="grid gap-0 md:grid-cols-2 md:divide-x md:divide-black/20">
+        <section className="px-[6vw] py-[9vh]">
+          <div className="mx-auto max-w-[1440px]">
+            <div className="mb-8 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">THE WORK.</h2></div>
+            <div className="grid gap-0 md:grid-cols-2 md:divide-x md:divide-black/20">
               {destinations.map((item) => (
                 <Link key={item.href} href={item.href} className="group flex min-h-[300px] flex-col border-b border-black/20 py-8 md:border-b-0 md:px-8 md:first:pl-0 md:last:pr-0">
                   <div className="flex items-center justify-between border-b border-black/20 pb-4">
