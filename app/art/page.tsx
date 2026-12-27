@@ -26,7 +26,7 @@ export default function OriginalArtPage() {
               </div>
               <div className="mt-auto">
                 <h2 className="font-display text-[clamp(4.5rem,8vw,8rem)] leading-[0.78]">PROSE<span className="text-[#F2C94C]">.</span></h2>
-                <p className="mt-5 max-w-sm font-sans text-base leading-relaxed text-white/80">Fiction, poetry, and longer pieces.</p>
+                <p className="mt-5 max-w-sm font-sans text-base leading-relaxed text-white/80">Writing that needed somewhere to go.</p>
                 <span className="mt-8 inline-flex items-center gap-3 font-sans text-sm font-bold">Read something <span aria-hidden="true" className="transition-transform group-hover:translate-x-2">↗</span></span>
               </div>
             </Link>
