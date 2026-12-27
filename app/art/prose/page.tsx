@@ -364,6 +364,7 @@ export default function ProsePage() {
               </article>
             ))}
           </div>
+          </div>
         </section>
         
       </main>
