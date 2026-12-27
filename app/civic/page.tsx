@@ -560,7 +560,7 @@ export default function CivicPage() {
                 Let my work inform your view.
               </p>
               <div className="flex flex-wrap gap-4">
-                <a href="#work" className={primaryCta}>
+                <a href="#work" className="group inline-flex min-h-14 items-center justify-center gap-3 bg-[#CF1C25] px-6 py-4 font-sans text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-1 hover:bg-[#A9161E] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#CF1C25] sm:text-base">
                   <span>Let my work inform your view</span>
                   <span
                     aria-hidden="true"
