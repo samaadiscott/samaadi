@@ -387,7 +387,7 @@ export default function ProsePage() {
                 <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#F2C94C]">01 / PROSE</p>
                 <h1 className="font-display text-[clamp(4.5rem,11.5vw,10.5rem)] leading-[0.94] tracking-[-0.035em]">BETWEEN<br />THE LINES.</h1>
               </div>
-              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-[#171717] md:justify-self-end">Writing that needed somewhere to go.</p>
+              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-[#F5F1EA] md:justify-self-end">Writing that needed somewhere to go.</p>
             </div>
           </div>
         </section>
