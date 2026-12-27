@@ -34,16 +34,75 @@ const pieces = [
     title: "Relention: the Feeling of Abandoning or Mitigating a Harsh Intention or Cruel Treatment",
     type: "Poetry",
     stanzas: [
-      "You’re trying.\nSo why does it feel like you’re prying?\nOn your phone, plying with words and images\nlike psychological scrimmages.\nYou tell yourself you don't care, but it feels like lying;\nit leaves you lying, crying.\nWhy are you even trying?\nWhy do you care about her heart’s wiring?\nMaybe what bothers you is that no one cares to tell you;\nyou care too much,\nyou share too much,\nyour flair’s not enough,\nyour soul is cuffed.\nThe chains won’t let it connect with another.\nYou’re resistant to your mother,\ndistant to your brother,\nyour emotions are wearing a cover\nthat hides them from another.\nYou wish you felt smothered,\nbut you’re scared to be uncovered\nhave the truth discovered;\nYou suffered.",
-      "At the mercy of attention,\nattachment,\nconnection.\nStarved of affection.\nFeelings caught in a web of suspension.\nA victim to your own relention.\nA victim to stubbornness, your own social detention.\nAt this point, closeness would be a pitiful pension,\nonly prolonging this toxic retention.\nNot to mention;",
-      "You’re lost.\nYou have the space to focus, but at what cost?\nTo you, the concept of focus seems lost.\nThe concept of balance is a looming albatross\nthat you’d hate to cross.",
-      "You love the concept of peace, but when it takes sacrifice, to you it seems cross,\nAt times, you’d probably rather be put on a cross.",
-      "You’re pathetic.\nIsn’t it poetic\nhow you idolize the idea of being prophetic\nwhen that connection must be kinetic?",
-      "You’re a loser.\nHorrified to lose her,\nyou panic when the connection feels looser;\nIs this why on the weekends, you’re bound to your lieu, sir?\nStuck until you have to use the loo, sir?\nNeglecting work like you have nothing to lose, sir?",
-      "And you have the humor of a teenage boy.\nWhat you call a “joke” is more like an immature “comedic” ploy.\nThat’s why your presence isn't worth more than a C-tier toy.",
-      "You’re like a doll.\nWhose wish to be respected is a pitiful downfall;\nYou wish you were a king, only a loser would let his crown fall;\nThe type to doom empires; get ignored and order, “Drown all!”",
-      "But your feelings sound lost.\nThese rhymes nothing more than a frowned scoff,\nget sad, decide to bound off\nto your notebook; you wouldn’t dare to reckon with\nthe one who’s wrecking shit\ninside your life.\n\nYou.",
-      "The only common thread, you can’t pretend;\nit’s you who won’t be your best friend;\nyour mind toiling problems that you can’t contend;\nmatter of fact, it’s you who never offers a hand to lend;\nit’s you whose connection to yourself you won’t mend."
+      "You’re trying.
+So why does it feel like you’re prying?
+On your phone, plying with words and images
+like psychological scrimmages.
+You tell yourself you don't care, but it feels like lying;
+it leaves you lying, crying.
+Why are you even trying?
+Why do you care about her heart’s wiring?
+Maybe what bothers you is that no one cares to tell you;
+you care too much,
+you share too much,
+your flair’s not enough,
+your soul is cuffed.
+The chains won’t let it connect with another.
+You’re resistant to your mother,
+distant to your brother,
+your emotions are wearing a cover
+that hides them from another.
+You wish you felt smothered,
+but you’re scared to be uncovered
+have the truth discovered;
+You suffered.",
+      "At the mercy of attention,
+attachment,
+connection.
+Starved of affection.
+Feelings caught in a web of suspension.
+A victim to your own relention.
+A victim to stubbornness, your own social detention.
+At this point, closeness would be a pitiful pension,
+only prolonging this toxic retention.
+Not to mention;",
+      "You’re lost.
+You have the space to focus, but at what cost?
+To you, the concept of focus seems lost.
+The concept of balance is a looming albatross
+that you’d hate to cross.",
+      "You love the concept of peace, but when it takes sacrifice, to you it seems cross,
+At times, you’d probably rather be put on a cross.",
+      "You’re pathetic.
+Isn’t it poetic
+how you idolize the idea of being prophetic
+when that connection must be kinetic?",
+      "You’re a loser.
+Horrified to lose her,
+you panic when the connection feels looser;
+Is this why on the weekends, you’re bound to your lieu, sir?
+Stuck until you have to use the loo, sir?
+Neglecting work like you have nothing to lose, sir?",
+      "And you have the humor of a teenage boy.
+What you call a “joke” is more like an immature “comedic” ploy.
+That’s why your presence isn't worth more than a C-tier toy.",
+      "You’re like a doll.
+Whose wish to be respected is a pitiful downfall;
+You wish you were a king, only a loser would let his crown fall;
+The type to doom empires; get ignored and order, “Drown all!”",
+      "But your feelings sound lost.
+These rhymes nothing more than a frowned scoff,
+get sad, decide to bound off
+to your notebook; you wouldn’t dare to reckon with
+the one who’s wrecking shit
+inside your life.
+
+You.",
+      "The only common thread, you can’t pretend;
+it’s you who won’t be your best friend;
+your mind toiling problems that you can’t contend;
+matter of fact, it’s you who never offers a hand to lend;
+it’s you whose connection to yourself you won’t mend."
     ]
   },
   {
@@ -319,7 +378,8 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10">\n          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
+        <section className="border-b border-black/10">
+          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
             <div>
               <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#171717] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Original Art</Link>
               <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">01 / Words</p>
@@ -334,7 +394,8 @@ export default function ProsePage() {
 
         <section className="px-[6vw] py-[8vh]">
           <div className="mx-auto max-w-[1180px]">
-            <div className="mb-7 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">THE WRITING.</h2></div>\n          <div className="border-t border-black/20">
+            <div className="mb-7 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">THE WRITING.</h2></div>
+          <div className="border-t border-black/20">
             {pieces.map((piece, index) => (
               <article key={piece.title} className="border-b border-black/20 px-2 sm:px-5">
                 <details className="group py-6">
