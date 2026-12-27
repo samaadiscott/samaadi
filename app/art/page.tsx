@@ -33,8 +33,8 @@ export default function OriginalArtPage() {
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.12]" style={{ backgroundImage: "radial-gradient(#171717 1px, transparent 1px)", backgroundSize: "18px 18px" }} />
           <div className="relative mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[12vh] md:grid-cols-[1.25fr_0.75fr] md:items-end">
             <div>
-              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Art / Original work</p>
-              <h1 className="font-display text-[clamp(5rem,12vw,11rem)] leading-[0.76] tracking-[-0.025em]">MADE<br />TO MAKE.</h1>
+              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">A different kind of work</p>
+              <h1 className="font-display text-[clamp(5rem,12vw,11rem)] leading-[0.76] tracking-[-0.025em]">ORIGINAL<br />ART.</h1>
             </div>
             <div className="max-w-md md:justify-self-end">
               <p className="font-sans text-lg leading-relaxed text-black/75">Not everything needs to make a point. Some things just need making.</p>
