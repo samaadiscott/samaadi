@@ -381,7 +381,7 @@ export default function ProsePage() {
         <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#3D2A24] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
           <span aria-hidden="true" className="pointer-events-none absolute right-[7vw] top-[7vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
           <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
-            <Link href="/art" className="w-fit font-sans text-sm font-semibold text-white/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
+            <Link href="/art" className="w-fit font-sans text-sm font-semibold text-[#F5F1EA]/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
             <div className="grid gap-8 md:grid-cols-[1fr_0.55fr] md:items-end">
               <div>
                 <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#F2C94C]">01 / PROSE</p>
@@ -406,10 +406,10 @@ export default function ProsePage() {
                     <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#A94F36] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <div className="pb-8 pt-7">
-                    {"paragraphs" in piece && (piece.title === "“Angela’s had this a long time coming.”" ? <div className="max-w-3xl font-sans text-base leading-[1.85] text-black/80"><div className="space-y-5">{piece.paragraphs?.slice(0, 4).map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div><div className="mt-14 space-y-5">{piece.paragraphs?.slice(4).map((paragraph, i) => <p key={i + 4}>{renderInline(paragraph)}</p>)}</div></div> : <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>)}
+                    {"paragraphs" in piece && (piece.title === "“Angela’s had this a long time coming.”" ? <div className="max-w-3xl font-sans text-base leading-[1.85] text-[#171717]/80"><div className="space-y-5">{piece.paragraphs?.slice(0, 4).map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div><div className="mt-14 space-y-5">{piece.paragraphs?.slice(4).map((paragraph, i) => <p key={i + 4}>{renderInline(paragraph)}</p>)}</div></div> : <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-[#171717]/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>)}
                     {"stanzas" in piece && "layout" in piece && piece.layout === "visual" && <VisualPoem />}
-                    {"stanzas" in piece && (!("layout" in piece) || piece.layout !== "visual") && <div className="max-w-3xl space-y-7 font-sans text-base leading-[1.85] text-black/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
-                    {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#171717]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
+                    {"stanzas" in piece && (!("layout" in piece) || piece.layout !== "visual") && <div className="max-w-3xl space-y-7 font-sans text-base leading-[1.85] text-[#171717]/80">{piece.stanzas?.map((stanza, i) => <p key={i} className="whitespace-pre-line">{stanza}</p>)}</div>}
+                    {"chapters" in piece && <div className="space-y-12">{piece.chapters?.map(chapter => <section key={chapter.heading}><h3 className="mb-6 font-display text-3xl text-[#171717]">{chapter.heading}</h3><div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-[#171717]/80">{chapter.paragraphs.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div></section>)}</div>}
                   </div>
                 </details>
               </article>
