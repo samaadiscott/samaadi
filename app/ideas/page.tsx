@@ -37,29 +37,10 @@ export default function IdeasPage() {
             </div>
             <div className="max-w-sm md:justify-self-end">
               <p className="font-sans text-lg leading-relaxed">I keep coming back to the question of what motivates us, what holds us back, and how we build a society that reflects the better aspects of our nature.</p>
-              <details className="group mt-5">
-                <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-black/55 underline decoration-black/25 underline-offset-4">A little more about this page <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span></summary>
-                <p className="mt-3 font-sans text-sm leading-relaxed text-black/65">Some of the thoughts are political. Some are personal. Some of them take you down a route you didn't originally intend to go down. There's no guarantee of a clean conclusion. You've been warned. =)</p>
-              </details>
             </div>
           </div>
         </section>
 
-
-        <section aria-label="Ideas at a glance" className="border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-8">
-          <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-6">
-            <div>
-              <p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#164E63]">The collection</p>
-              <p className="mt-2 font-display text-2xl">10 ideas <span className="font-sans text-sm font-normal text-black/55">· 4 topic clusters · about 5 min read</span></p>
-            </div>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 font-sans text-sm text-black/70">
-              <span>Philosophy <strong>· 1</strong></span>
-              <span>Conscience &amp; Identity <strong>· 2</strong></span>
-              <span>Society <strong>· 1</strong></span>
-              <span>Fragments <strong>· 6</strong></span>
-            </div>
-          </div>
-        </section>
 
         <section className="mx-auto grid max-w-[1440px] gap-12 px-[6vw] py-[11vh] lg:grid-cols-[0.35fr_1fr]">
           <aside className="lg:pt-2"><p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">01 / Philosophy</p></aside>
@@ -81,7 +62,6 @@ export default function IdeasPage() {
               <div><p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">02 / Related thoughts</p><h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.88]">THE SELF<br />AS ITS OWN CHECK.</h2></div>
               <div className="max-w-lg md:justify-self-end">
                 <p className="font-sans leading-relaxed text-white/75">If something in us is judging our desires, what happens when we stop listening? And how does our choice in that situation change who we are?</p>
-                <details className="group mt-4"><summary className="cursor-pointer list-none font-sans text-sm font-semibold text-[#F2C94C] underline decoration-white/40 underline-offset-4">Why these belong together <span aria-hidden="true" className="inline-block transition-transform group-open:rotate-45">+</span></summary><p className="mt-3 font-sans text-sm leading-relaxed text-white/65">These are separate thoughts really, not chapters in one grand theory. They all revolve around one question: how do we keep our own judgment honest?</p></details>
               </div>
             </div>
 
@@ -110,7 +90,7 @@ export default function IdeasPage() {
         </section>
 
         <section className="mx-auto max-w-[1440px] px-[6vw] py-[10vh]">
-          <div className="mb-12 flex flex-wrap items-end justify-between gap-5"><div><p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">04 / Fragments</p><h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.9]">THOUGHTS IN PASSING.</h2></div><p className="max-w-sm font-sans text-sm leading-relaxed text-black/65">Not every idea comes as a complete essay. Some are just ideas I wanted to keep before they went off and became something else.</p></div>
+          <div className="mb-12 flex flex-wrap items-end justify-between gap-5"><div><p className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">04 / Fragments</p><h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.9]">THOUGHTS IN PASSING.</h2></div></div>
           <div className={`grid gap-5 border-t border-black/20 pt-6 ${notes.length === 6 ? "grid-cols-2 grid-rows-3" : notes.length === 4 ? "grid-cols-2 grid-rows-2" : notes.length <= 5 ? "grid-cols-3 grid-rows-3" : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"}`}>
             {notes.map((note, index) => {
               const diePositions: Record<number, [number, number][]> = {
@@ -136,13 +116,8 @@ export default function IdeasPage() {
         </section>
 
         <section className="relative overflow-hidden bg-[#164E63] px-[6vw] py-[10vh] text-white">
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.12]" style={{ backgroundImage: "radial-gradient(#FFFFFF 1.2px, transparent 1.2px)", backgroundSize: "20px 20px" }} />
-          <div aria-hidden="true" className="pointer-events-none absolute -right-[7vw] -top-[10vw] h-[32vw] w-[32vw] rounded-full bg-[#F2C94C]/15 blur-[5vw]" />
           <div className="relative mx-auto grid max-w-[1440px] gap-10 md:grid-cols-[1fr_0.8fr] md:items-end">
             <div>
-              <p className="mb-5 font-sans text-xs font-semibold uppercase tracking-[0.16em] text-[#F2C94C]">
-                From the individual to society
-              </p>
               <h2 className="font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.85]">
                 POWER NEEDS
                 <br />
