@@ -331,9 +331,9 @@ const visualPoemLines = [
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
 [770,53,"You","#B38612"],[743,78,"are","#B38612"],[719,103,"light!","#B38612"],[567,103,"the","#B38612"],
-[595,128,"You’re the","#B38612"],[700,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#B38612"],
-[681,185,"the fear! For without","#B38612"],[696,210,"you, there would be","#B38612"],[706,235,"no contrast! All would be so","#B38612"],
-[682,260,"unnotable! Only worth an","#B38612"],[675,285,"unimpressed “ah.”","#B38612"],[525,310,"All","#B38612"],
+[595,128,"You’re the","#F2C94C"],[790,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#F2C94C"],
+[681,185,"the fear! For without","#F2C94C"],[696,210,"you, there would be","#F2C94C"],[706,235,"no contrast! All would be so","#F2C94C"],
+[682,260,"unnotable! Only worth an","#F2C94C"],[675,285,"unimpressed “ah.”","#F2C94C"],[525,310,"All","#B38612"],
 [684,310,"would","#B38612"],[684,335,"be ah.","#B38612"],[667,360,"All","#B38612"],[689,385,"ah.","#B38612"],
 [770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
 [673,553,"‘Cause he is"],[745,578,"life returns to its"]
@@ -378,16 +378,16 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10 bg-[#3D2A24] text-[#F5F1EA]">
-          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
-            <div>
-              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-white/80 underline decoration-[#F2C94C] underline-offset-4 hover:text-[#F2C94C]">← Art</Link>
-              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#F2C94C]">01 / Words</p>
-              <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE<span className="text-[#F2C94C]">.</span></h1>
-            </div>
-            <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed text-white/80">Fiction, poetry, and longer pieces.</p>
-              
+        <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#3D2A24] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
+          <span aria-hidden="true" className="pointer-events-none absolute right-[7vw] top-[7vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
+          <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
+            <Link href="/art" className="w-fit font-sans text-sm font-semibold text-white/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
+            <div className="grid gap-8 md:grid-cols-[1fr_0.55fr] md:items-end">
+              <div>
+                <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#F2C94C]">01 / PROSE</p>
+                <h1 className="font-display text-[clamp(4.5rem,11.5vw,10.5rem)] leading-[0.94] tracking-[-0.035em]">BETWEEN<br />THE LINES.</h1>
+              </div>
+              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-[#F5F1EA] md:justify-self-end">Writing that needed somewhere to go.</p>
             </div>
           </div>
         </section>
@@ -397,13 +397,13 @@ export default function ProsePage() {
           <div className="border-t border-black/20">
             {pieces.map((piece, index) => (
               <article key={piece.title} className="border-b border-black/20 px-2 sm:px-5">
-                <details className="group py-6">
+                <details className="group py-7 sm:py-8">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
                     <div>
-                      <p className="mb-2 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#171717]">0{index + 1} / {piece.type}</p>
+                      <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#A94F36]">0{index + 1} / {piece.type}</p>
                       <h2 className="max-w-4xl font-display text-[clamp(2rem,4.5vw,4rem)] leading-[0.95]">{piece.title}</h2>
                     </div>
-                    <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#CF1C25] transition-transform group-open:rotate-45">+</span>
+                    <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#A94F36] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <div className="pb-8 pt-7">
                     {"paragraphs" in piece && (piece.title === "“Angela’s had this a long time coming.”" ? <div className="max-w-3xl font-sans text-base leading-[1.85] text-black/80"><div className="space-y-5">{piece.paragraphs?.slice(0, 4).map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div><div className="mt-14 space-y-5">{piece.paragraphs?.slice(4).map((paragraph, i) => <p key={i + 4}>{renderInline(paragraph)}</p>)}</div></div> : <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>)}
