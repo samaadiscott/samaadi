@@ -9,7 +9,8 @@ export default function PhotographyPage() {
       <SiteNav activePage="art-photography" />
       <main className="overflow-hidden bg-[#171717] text-[#F5F1EA]">
         <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#A94F36] px-[7vw] pb-[10vh] pt-[9vh]">
-          <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">\n            <span aria-hidden="true" className="pointer-events-none absolute right-0 top-[-2vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
+          <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
+            <span aria-hidden="true" className="pointer-events-none absolute right-0 top-[-2vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
             <Link href="/art" className="w-fit font-sans text-sm font-semibold text-white/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
             <div className="grid gap-8 md:grid-cols-[1fr_0.55fr] md:items-end">
               <div>
