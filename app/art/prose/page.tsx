@@ -331,7 +331,7 @@ const visualPoemLines = [
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
 [770,53,"You","#F2C94C"],[743,78,"are","#F2C94C"],[719,103,"light!","#F2C94C"],[567,103,"the","#F2C94C"],
-[595,128,"You’re the","#F2C94C"],[690,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#F2C94C"],
+[595,128,"You’re the","#F2C94C"],[645,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#F2C94C"],
 [681,185,"the fear! For without","#F2C94C"],[696,210,"you, there would be","#F2C94C"],[706,235,"no contrast! All would be so","#F2C94C"],
 [682,260,"unnotable! Only worth an","#F2C94C"],[675,285,"unimpressed “ah.”","#F2C94C"],[525,310,"All","#F2C94C"],
 [684,310,"would","#F2C94C"],[684,335,"be ah.","#F2C94C"],[667,360,"All","#F2C94C"],[689,385,"ah.","#F2C94C"],
@@ -387,7 +387,7 @@ export default function ProsePage() {
                 <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#F2C94C]">01 / PROSE</p>
                 <h1 className="font-display text-[clamp(4.5rem,11.5vw,10.5rem)] leading-[0.94] tracking-[-0.035em]">BETWEEN<br />THE LINES.</h1>
               </div>
-              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-[#F5F1EA] md:justify-self-end">Writing that needed somewhere to go.</p>
+              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-[#171717] md:justify-self-end">Writing that needed somewhere to go.</p>
             </div>
           </div>
         </section>
