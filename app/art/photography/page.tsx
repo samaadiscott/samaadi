@@ -7,28 +7,32 @@ export default function PhotographyPage() {
   return (
     <>
       <SiteNav activePage="art-photography" />
-      <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10">
-          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[9vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
-            <div>
-              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#171717] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Original Art</Link>
-              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Through the lens</p>
-              <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.78] tracking-[-0.025em]">PHOTOGRAPHY.</h1>
-            </div>
-            <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed text-black/75">Things I stopped to look at.</p>
-              
+      <main className="overflow-hidden bg-[#29243A] text-[#F5F1EA]">
+        <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#39334B] px-[7vw] pb-[10vh] pt-[9vh]">
+          <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-[34rem] w-[34rem] rounded-full bg-[#BDA9D5]/80 blur-[105px]" />
+          <div aria-hidden="true" className="pointer-events-none absolute -bottom-56 left-[24%] h-[30rem] w-[30rem] rounded-full bg-[#D77E67]/70 blur-[100px]" />
+          <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
+            <Link href="/art" className="w-fit font-sans text-sm font-semibold text-white/70 transition-colors hover:text-white">← Other things</Link>
+            <div className="grid gap-8 md:grid-cols-[1fr_0.55fr] md:items-end">
+              <div>
+                <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-white/65">A collection of almost-missed moments</p>
+                <h1 className="font-display text-[clamp(4.5rem,11.5vw,10.5rem)] leading-[0.72] tracking-[-0.035em]">LOOK<br />AGAIN.</h1>
+              </div>
+              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-white/80 md:justify-self-end">The things that made me stop, look twice, and take the picture.</p>
             </div>
           </div>
         </section>
-        <section className="px-[6vw] py-[8vh]">
-          <div className="mx-auto max-w-[1440px]">
+        <section className="bg-[#F5F1EA] px-[4vw] py-[5vh] text-[#29243A]">
+          <div className="mx-auto max-w-[1600px]">
             {albumEmbedUrl ? (
-              <div className="w-full overflow-hidden">
-                <iframe src={albumEmbedUrl} title="Samaadi Scott photography album" className="h-[min(82vh,1000px)] w-full" loading="lazy" allowFullScreen />
+              <div className="w-full overflow-hidden rounded-[1.5rem]">
+                <iframe src={albumEmbedUrl} title="Samaadi Scott photography album" className="h-[min(86vh,1100px)] w-full" loading="lazy" allowFullScreen />
               </div>
             ) : (
-              <p className="border-t border-black/20 py-10 font-display text-4xl">The album is being put together.</p>
+              <div className="relative isolate flex min-h-[48vh] items-end overflow-hidden rounded-[1.5rem] bg-[#E9A58D] p-8 sm:p-12">
+                <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 -z-10 h-[28rem] w-[28rem] rounded-full bg-[#DCCFE8] blur-[95px]" />
+                <p className="max-w-2xl font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.8] text-[#34283A]">A CAMERA ROLL WITH A POINT OF VIEW.</p>
+              </div>
             )}
           </div>
         </section>
