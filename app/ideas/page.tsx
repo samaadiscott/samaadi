@@ -166,7 +166,7 @@ export default function IdeasPage() {
           </div>
         </section>
 
-        <footer className="px-[6vw] py-8"><div className="mx-auto flex max-w-[1440px] justify-between gap-4 font-sans text-xs text-black/50"><span>Ideas &amp; writings</span><Link href="/" className="transition-colors hover:text-[#CF1C25]">Samaadi.net →</Link></div></footer>
+        
       </main>
     </>
   );
