@@ -185,7 +185,6 @@ export default function CountervailancePage() {
                 </a>
               </div>
             </div>
-            <p className="mt-8 font-sans text-sm text-white/60">Nobody should be above accountability. =)</p>
           </div>
         </section>
 
@@ -219,12 +218,6 @@ export default function CountervailancePage() {
             <p className="mt-6 max-w-[720px] font-sans text-lg leading-[1.75] text-black/70">
               Accountability is important. So are the rules and incentives that shape behavior.
             </p>
-            <div className="mt-3 max-w-[720px]">
-              <h3 className="font-display text-2xl">A little further information</h3>
-              <p className="mt-3 font-sans text-sm leading-[1.8] text-black/60">
-                Every proposal is open to criticism, evidence, legal analysis, public comment, and amendment. No proposal gets a free pass simply because it appears in this agenda.
-              </p>
-            </div>
 
             <h3 className="mt-10 font-display text-3xl">Four principles</h3>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -242,30 +235,8 @@ export default function CountervailancePage() {
         {/* A QUICK MAP */}
         <section id="agenda" className="scroll-mt-8 bg-white px-[6vw] py-[clamp(4rem,8vw,7rem)]">
           <div className="mx-auto max-w-[1200px]">
-            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">A map, not a magic wand</p>
+            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">THE AGENDA</p>
             <h2 className="mt-4 max-w-[1000px] font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">17 areas.<br />One core question.</h2>
-            <p className="mt-6 max-w-[720px] font-sans leading-[1.8] text-black/70">
-              17 subjects. No prescribed order. Start wherever your interest leads you.
-            </p>
-            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 font-sans text-sm text-black/60">
-              <span><strong className="text-[#171717]">17 policy areas</strong></span>
-              <span>5 topic clusters</span>
-              <span>About 7 min read</span>
-            </div>
-            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-              {[
-                ["Democracy & Accountability", "5 areas"],
-                ["Markets & Economic Power", "3 areas"],
-                ["Rights & Public Services", "4 areas"],
-                ["Technology, Climate & AI", "3 areas"],
-                ["Infrastructure & Foreign Affairs", "2 areas"],
-              ].map(([topic, count]) => (
-                <div key={topic} className="border-l-2 border-[#164E63] bg-[#F5F1EA] px-4 py-3">
-                  <p className="font-sans text-xs leading-snug text-black/60">{topic}</p>
-                  <p className="mt-1 font-display text-xl">{count}</p>
-                </div>
-              ))}
-            </div>
 
             <nav aria-label="Jump to a policy area" className="mt-9 flex flex-wrap gap-2">
               {areas.map((area) => (
@@ -317,20 +288,6 @@ export default function CountervailancePage() {
                   </div>
                 </details>
               </article>
-              <article className="rounded-2xl bg-[#164E63] p-7 text-white sm:p-9">
-                <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">The standard: Learn. Test. Correct.</p>
-                <details className="group mt-4 border-t border-white/20 pt-4">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-                    <span className="font-display text-[clamp(2.7rem,5vw,4.5rem)] leading-[0.9]">Learn. Test. Correct.</span>
-                    <span aria-hidden="true" className="shrink-0 text-2xl text-[#F2C94C] transition-transform group-open:rotate-45">+</span>
-                  </summary>
-                  <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/80">
-                    <p>Ask the same questions of every institution: who has the power, who checks it, what evidence supports its use, who can challenge the decision, and <strong>what happens when it fails</strong>?</p>
-                    <p>No company should be in a position to set the terms of a market without competition. No government body should be above oversight. No tech platform should be able to control your information without giving you real agency over it. No intelligence agency should be above democratic scrutiny. No political ally should be entitled to an exemption from the standards that would apply to an enemy.</p>
-                    <p>No organization should be running without some form of accountability.</p>
-                  </div>
-                </details>
-              </article>
             </section>
 
           </div>
@@ -343,7 +300,7 @@ export default function CountervailancePage() {
             <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-black/55">And that's the point.</p>
             <h2 className="mt-5 max-w-[950px] font-display text-[clamp(4rem,10vw,9rem)] leading-[0.8]">Power is a<br />responsibility.</h2>
             <p className="mt-8 max-w-[720px] font-sans text-lg leading-[1.8]">
-              Power's purpose is to build systems that improve people's lives. A good government creates institutions that can check power, correct errors, adapt to new evidence, and ultimately operate without dependence on those who created them. Democracy is strongest when power is dispersed, institutions are contestable, people are informed, and accountability remains even when it's inconvenient.
+              Government should build institutions that improve people's lives, check power, correct errors, and adapt to evidence. Democracy is strongest when power is dispersed and accountability survives political convenience.
             </p>
             <p className="mt-6 font-display text-3xl">Power must have a counterweight.</p>
             <nav aria-label="Explore more of Samaadi.net" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 font-sans text-sm font-bold">
