@@ -1,4 +1,4 @@
-
+ 
 type SiteNavProps = {
   activePage: "home" | "projects" | "civic" | "ideas" | "art" | "art-prose" | "art-photography" | "countervailance" | "search" | "feedback";
 };
@@ -10,7 +10,6 @@ export default function SiteNav({ activePage }: SiteNavProps) {
   const workIsActive = ["projects", "civic", "ideas", "countervailance"].includes(activePage);
   const ideasIsActive =
     activePage === "ideas" || activePage === "countervailance";
-  const isArtPage = ["art", "art-prose", "art-photography"].includes(activePage);
 
   return (
     <header className="relative z-50 border-b border-white/10 bg-[#171717]">
@@ -83,7 +82,6 @@ export default function SiteNav({ activePage }: SiteNavProps) {
                 Civic
               </a>
 
-
               <div className="group/ideas relative">
                 <a
                   href="/ideas"
@@ -130,10 +128,10 @@ export default function SiteNav({ activePage }: SiteNavProps) {
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:translate-y-[7px] group-open/menu:rotate-45" />
               <span className="h-[2px] w-5 bg-current transition-opacity duration-200 group-open/menu:opacity-0" />
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:-translate-y-[7px] group-open/menu:-rotate-45" />
-              {["art", "art-prose", "art-photography", "feedback"].includes(activePage) && <span aria-hidden="true" className={`absolute right-1 top-1 h-2 w-2 rounded-full ${isArtPage ? "bg-[#F2C94C]" : "bg-[#CF1C25]"} ring-2 ring-[#171717]`} />}
+              {["art", "art-prose", "art-photography", "feedback"].includes(activePage) && <span aria-hidden="true" className="absolute right-1 top-1 h-2 w-2 rounded-full bg-[#CF1C25] ring-2 ring-[#171717]" />}
             </summary>
             <div className="absolute right-0 top-full z-50 mt-3 min-w-48 border border-white/10 bg-[#171717] py-2 shadow-xl">
-              <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={`${linkStyle} ${["art", "art-prose", "art-photography"].includes(activePage) ? `border-l-2 ${isArtPage ? "border-[#F2C94C]" : "border-[#CF1C25]"} bg-white/10 font-bold` : "border-l-2 border-transparent"}`}>
+              <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={`${linkStyle} ${["art", "art-prose", "art-photography"].includes(activePage) ? "border-l-2 border-[#CF1C25] bg-white/10 font-bold" : "border-l-2 border-transparent"}`}>
                 <span>Original Art</span><span className="text-white/60">↗</span>
               </a>
               <a href="/feedback" aria-current={activePage === "feedback" ? "page" : undefined} className={`${linkStyle} ${activePage === "feedback" ? "border-l-2 border-[#CF1C25] bg-white/10 font-bold" : "border-l-2 border-transparent"}`}>
