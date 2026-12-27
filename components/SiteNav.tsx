@@ -124,14 +124,15 @@ export default function SiteNav({ activePage }: SiteNavProps) {
           <details className="group/menu relative">
             <summary
               aria-label="Open more links"
-              className="flex h-10 w-10 cursor-pointer list-none flex-col items-center justify-center gap-[5px] rounded-full text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white [&::-webkit-details-marker]:hidden"
+              className="relative flex h-10 w-10 cursor-pointer list-none flex-col items-center justify-center gap-[5px] rounded-full text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white [&::-webkit-details-marker]:hidden"
             >
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:translate-y-[7px] group-open/menu:rotate-45" />
               <span className="h-[2px] w-5 bg-current transition-opacity duration-200 group-open/menu:opacity-0" />
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:-translate-y-[7px] group-open/menu:-rotate-45" />
+              {["art", "art-prose", "art-photography"].includes(activePage) && <span aria-hidden="true" className="absolute right-1 top-1 h-2 w-2 rounded-full bg-[#CF1C25] ring-2 ring-[#171717]" />}
             </summary>
             <div className="absolute right-0 top-full z-50 mt-3 min-w-48 border border-white/10 bg-[#171717] py-2 shadow-xl">
-              <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={linkStyle}>
+              <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={`${linkStyle} ${["art", "art-prose", "art-photography"].includes(activePage) ? "border-l-2 border-[#CF1C25] bg-white/10 font-bold" : "border-l-2 border-transparent"}`}>
                 <span>Original Art</span><span className="text-white/60">↗</span>
               </a>
               <a href="/feedback" aria-current={activePage === "feedback" ? "page" : undefined} className={linkStyle}>
