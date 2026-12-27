@@ -7,7 +7,7 @@ export default function SitewideBanner() {
   const isArtPage = usePathname().startsWith("/art");
 
   return (
-    <div className={`relative z-[60] flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center font-sans text-xs font-semibold sm:text-sm ${isArtPage ? "bg-[#8B3F2B] text-[#F5F1EA]" : "bg-[#DCE5E7] text-[#171717]"}`}>
+    <div className={`relative z-[60] flex flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center font-sans text-xs font-semibold sm:text-sm ${isArtPage ? "bg-[#3D2A24] text-[#F5F1EA]" : "bg-[#DCE5E7] text-[#171717]"}`}>
       <span>A little less policy. A little more art.</span>
       <Link
         href="/art"
