@@ -386,7 +386,7 @@ export default function ProsePage() {
               <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE.</h1>
             </div>
             <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed text-black/75">Stories, poems, and the occasional experiment.</p>
+              <p className="font-sans text-lg leading-relaxed text-black/75">Some are stories. Some are poems. A few are harder to explain.</p>
               
             </div>
           </div>
