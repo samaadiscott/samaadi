@@ -135,7 +135,7 @@ export default function SiteNav({ activePage }: SiteNavProps) {
               <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={`${linkStyle} ${["art", "art-prose", "art-photography"].includes(activePage) ? "border-l-2 border-[#CF1C25] bg-white/10 font-bold" : "border-l-2 border-transparent"}`}>
                 <span>Original Art</span><span className="text-white/60">↗</span>
               </a>
-              <a href="/feedback" aria-current={activePage === "feedback" ? "page" : undefined} className={linkStyle}>
+              <a href="/feedback" aria-current={activePage === "feedback" ? "page" : undefined} className={`${linkStyle} ${activePage === "feedback" ? "border-l-2 border-[#CF1C25] bg-white/10 font-bold" : "border-l-2 border-transparent"}`}>
                 <span>Feedback</span><span className="text-white/60">↗</span>
               </a>
             </div>
