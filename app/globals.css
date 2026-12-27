@@ -190,41 +190,21 @@ svg {
 
 
 
-/* Original prose art direction */
+/* Prose pages use the site's existing palette and surfaces. */
 .prose-art main {
   background: #F5F1EA;
-  color: #29243A;
+  color: #171717;
 }
 .prose-art main > section:first-of-type {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  border: 0;
-  background: #DCCFE8;
+  background: #F5F1EA;
+  color: #171717;
 }
 .prose-art main > section:first-of-type::before,
 .prose-art main > section:first-of-type::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: 30rem;
-  height: 30rem;
-  border-radius: 50%;
-  filter: blur(100px);
-  pointer-events: none;
-}
-.prose-art main > section:first-of-type::before {
-  top: -10rem;
-  right: -5rem;
-  background: rgba(233, 165, 141, 0.8);
-}
-.prose-art main > section:first-of-type::after {
-  bottom: -17rem;
-  left: 30%;
-  background: rgba(156, 140, 197, 0.75);
+  content: none;
 }
 .prose-art main > section:first-of-type a {
-  color: #514568;
+  color: #171717;
 }
 .prose-art main > section:nth-of-type(2) > div > div {
   border: 0;
@@ -232,19 +212,19 @@ svg {
 .prose-art main > section:nth-of-type(2) article {
   margin: 0.65rem;
   padding: 1.75rem;
-  border: 0 !important;
-  border-radius: 1.7rem;
-  background: #EEE4F0;
+  border: 1px solid rgba(23, 23, 23, 0.12) !important;
+  border-radius: 1.25rem;
+  background: #DCE5E7;
 }
 .prose-art main > section:nth-of-type(2) article:nth-child(even) {
-  background: #F0DED5;
+  background: #F5F1EA;
 }
 .prose-art main > section:nth-of-type(2) article summary p {
-  color: #76627F;
+  color: #CF1C25;
 }
 .prose-art main > section:nth-of-type(2) article summary h2 {
-  color: #29243A;
+  color: #171717;
 }
 .prose-art main > section:nth-of-type(2) article summary span {
-  color: #A34F52;
+  color: #CF1C25;
 }
