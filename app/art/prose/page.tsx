@@ -377,7 +377,7 @@ export default function ProsePage() {
   return (
     <>
       <SiteNav activePage="art-prose" />
-      <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
+      <main className="overflow-hidden bg-[#E8D8C4] text-[#171717]">
         <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#3D2A24] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
           <span aria-hidden="true" className="pointer-events-none absolute right-[7vw] top-[7vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
           <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
@@ -392,15 +392,15 @@ export default function ProsePage() {
           </div>
         </section>
 
-        <section className="px-[6vw] py-[8vh]">
+        <section className="bg-[#E8D8C4] px-[6vw] py-[8vh]">
           <div className="mx-auto max-w-[1180px]">
-          <div className="border-t border-black/20">
+          <div className="border-t border-[#3D2A24]/35">
             {pieces.map((piece, index) => (
-              <article key={piece.title} className="border-b border-black/20 px-2 sm:px-5">
+              <article key={piece.title} className="border-b border-[#3D2A24]/35 px-2 sm:px-5">
                 <details className="group py-7 sm:py-8">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
                     <div>
-                      <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#A94F36]">0{index + 1} / {piece.type}</p>
+                      <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#8B3F2B]">0{index + 1} / {piece.type}</p>
                       <h2 className="max-w-4xl font-display text-[clamp(2rem,4.5vw,4rem)] leading-[0.95]">{piece.title}</h2>
                     </div>
                     <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#A94F36] transition-transform group-open:rotate-45">+</span>
