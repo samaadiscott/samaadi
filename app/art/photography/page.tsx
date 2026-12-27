@@ -11,13 +11,13 @@ export default function PhotographyPage() {
         <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#A94F36] px-[7vw] pb-[10vh] pt-[9vh]">
           <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
             <span aria-hidden="true" className="pointer-events-none absolute right-0 top-[-2vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
-            <Link href="/art" className="w-fit font-sans text-sm font-semibold text-white/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
+            <Link href="/art" className="w-fit font-sans text-sm font-semibold text-[#F5F1EA]/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
             <div className="grid gap-8 md:grid-cols-[1fr_0.55fr] md:items-end">
               <div>
                 <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-[#F2C94C]">02 / IMAGES</p>
                 <h1 className="font-display text-[clamp(4.5rem,11.5vw,10.5rem)] leading-[0.94] tracking-[-0.035em]">LOOK<br />AGAIN.</h1>
               </div>
-              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-white/90 md:justify-self-end">Things I wanted to look at a little longer.</p>
+              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-[#F5F1EA]/90 md:justify-self-end">Things I wanted to look at a little longer.</p>
             </div>
           </div>
         </section>
