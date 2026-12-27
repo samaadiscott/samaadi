@@ -6,7 +6,7 @@ export default function SiteFooter() {
       <div className="relative mx-auto max-w-[1440px] px-[6vw] py-10">
         <div className="flex flex-wrap items-center justify-between gap-8 border-b border-white/15 pb-8">
           <Link href="/" aria-label="Samaadi Scott home" className="flex items-center gap-4">
-            <img src="/hero.jpg" alt="" style={{ transform: "scaleX(-1)" }} className="h-14 w-14 rounded-full border border-white/25 object-cover grayscale opacity-75 " />
+            <img src="/hero.jpg" alt="" className="h-14 w-14 rounded-full border border-white/25 object-cover grayscale opacity-75 " />
             <span>
               <span className="block font-display text-3xl leading-none">SAMAADI SCOTT</span>
               <span className="mt-1 block font-sans text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-white/50">Worker. Thinker. Builder. Civic entrepreneur!</span>
