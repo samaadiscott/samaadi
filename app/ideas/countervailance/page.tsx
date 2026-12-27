@@ -273,12 +273,12 @@ export default function CountervailancePage() {
             </div>
 
             {/* ACCOUNTABILITY MECHANISMS */}
-            <section className="mt-12 grid gap-4">
+            <section className="mt-12 grid gap-4 lg:grid-cols-2">
               <article className="rounded-2xl bg-[#171717] p-7 text-white sm:p-9">
-                <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">A proposed accountability mechanism: Executive Demerit</p>
+                <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">A proposed accountability mechanism</p>
                 <details className="group mt-4 border-t border-white/20 pt-4">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-                    <span className="font-display text-[clamp(2.7rem,5vw,4.5rem)] leading-[0.9]">Executive Demerit</span>
+                    <span className="font-display text-[clamp(2.2rem,3.4vw,4rem)] leading-[0.9]">Executive Demerit</span>
                     <span aria-hidden="true" className="shrink-0 text-2xl text-[#F2C94C] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/75">
@@ -290,18 +290,20 @@ export default function CountervailancePage() {
                   </div>
                 </details>
               </article>
-            </section>
 
-            {/* THE STANDARD */}
-            <section className="mt-5 rounded-2xl bg-[#164E63] p-7 text-white sm:p-10">
-              <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">The standard</p>
-              <h3 className="mt-4 font-display text-[clamp(2.8rem,5vw,4.8rem)] leading-[0.9]">Who has the power?<br />Who checks it?</h3>
-              <p className="mt-5 max-w-[780px] font-sans leading-[1.85] text-white/80">
-                Countervailance applies the same questions to every institution: Who holds the power? To whom are they accountable? What evidence justifies its use? Who can challenge a decision? And what happens when the institution itself fails?
-              </p>
-              <p className="mt-4 max-w-[780px] font-sans leading-[1.85] text-white/80">
-                No company should be beyond competition. No government body should be beyond oversight. No technology platform should control people's data without giving them real agency. No intelligence agency or political ally should be exempt from meaningful review.
-              </p>
+              <article className="rounded-2xl bg-[#171717] p-7 text-white sm:p-9">
+                <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">The standard</p>
+                <details className="group mt-4 border-t border-white/20 pt-4">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+                    <span className="font-display text-[clamp(2.2rem,3.4vw,4rem)] leading-[0.9]">Who has the power?<br />Who checks it?</span>
+                    <span aria-hidden="true" className="shrink-0 text-2xl text-[#F2C94C] transition-transform group-open:rotate-45">+</span>
+                  </summary>
+                  <div className="mt-5 space-y-3 font-sans text-sm leading-[1.85] text-white/75">
+                    <p>Countervailance applies the same questions to every institution: Who holds the power? To whom are they accountable? What evidence justifies its use? Who can challenge a decision? And what happens when the institution itself fails?</p>
+                    <p>No company should be beyond competition. No government body should be beyond oversight. No technology platform should control people's data without giving them real agency. No intelligence agency or political ally should be exempt from meaningful review.</p>
+                  </div>
+                </details>
+              </article>
             </section>
 
           </div>
