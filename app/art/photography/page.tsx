@@ -16,7 +16,7 @@ export default function PhotographyPage() {
                 <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.2em] text-white/65">PHOTOGRAPHY</p>
                 <h1 className="font-display text-[clamp(4.5rem,11.5vw,10.5rem)] leading-[0.72] tracking-[-0.035em]">LOOK<br />AGAIN.</h1>
               </div>
-              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-white/80 md:justify-self-end">A selection of photographs.</p>
+              <p className="max-w-sm pb-2 font-sans text-lg leading-relaxed text-white/80 md:justify-self-end">Places, people, and details that caught my eye.</p>
             </div>
           </div>
         </section>
@@ -28,8 +28,8 @@ export default function PhotographyPage() {
               </div>
             ) : (
               <div className="relative isolate flex min-h-[48vh] items-end overflow-hidden rounded-[1.5rem] bg-[#DCE5E7] p-8 sm:p-12">
-                <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 -z-10 h-[28rem] w-[28rem] rounded-full bg-[#DCCFE8] blur-[95px]" />
-                <p className="max-w-2xl font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.8] text-[#171717]">PHOTOGRAPHY.</p>
+                <div aria-hidden="true" className="pointer-events-none absolute -right-20 -top-28 -z-10 h-[28rem] w-[28rem] rounded-full bg-[#F2C94C] blur-[95px]" />
+                <div className="relative z-10 max-w-2xl"><p className="font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#164E63]">The collection</p><p className="mt-4 font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.8] text-[#171717]">A CLOSER LOOK.</p></div>
               </div>
             )}
           </div>
