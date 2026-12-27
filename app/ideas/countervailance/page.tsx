@@ -291,7 +291,7 @@ export default function CountervailancePage() {
                 </details>
               </article>
 
-              <article className="rounded-2xl bg-[#171717] p-7 text-white sm:p-9">
+              <article className="rounded-2xl bg-[#164E63] p-7 text-white sm:p-9">
                 <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">The standard</p>
                 <details className="group mt-4 border-t border-white/20 pt-4">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
