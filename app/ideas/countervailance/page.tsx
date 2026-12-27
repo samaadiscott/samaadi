@@ -171,12 +171,9 @@ export default function CountervailancePage() {
                 <p className="max-w-[700px] font-sans text-[clamp(1.1rem,2vw,1.5rem)] leading-[1.6] text-white/90">
                   Start with one question: <strong>who has the power</strong>, and who gets to check it?
                 </p>
-                <div className="mt-5 max-w-[660px]">
-                  <h2 className="font-display text-3xl text-[#F2C94C]">What does that mean?</h2>
-                  <p className="mt-3 font-sans leading-[1.8] text-white/75">
-                    Countervailance is a working policy agenda to make power answerable, change the rules that protect the powerful, and build institutions that serve the people affected by them.
-                  </p>
-                </div>
+                <p className="mt-5 max-w-[660px] font-sans leading-[1.8] text-white/75">
+                  Countervailance is a working policy agenda to make power answerable, change the rules that protect the powerful, and build institutions that serve the people affected by them.
+                </p>
               </div>
               <div className="md:justify-self-end md:max-w-[390px]">
                 <p className="font-display text-3xl leading-tight text-[#F2C94C]">Not left v right.<br />Power v accountability.</p>
@@ -202,8 +199,7 @@ export default function CountervailancePage() {
               <div className="mt-5">
                 <h3 className="font-display text-2xl">When should the Government get involved?</h3>
                 <div className="mt-3 space-y-3 font-sans text-sm leading-[1.8] text-black/65">
-                  <p>Government intervention in markets is warranted when there is <strong>public failure</strong>: significant concentration, high systemic risk, abuse of power, or a serious avoidance of responsibility.</p>
-                  <p>When government does act, it should define its objectives, disclose its costs, undergo independent review, measure outcomes, and correct course when evidence shows that it should. A public program should not be allowed to fail without explanation.</p>
+                  <p>Government intervention is warranted when there is <strong>public failure</strong>: significant concentration, systemic risk, abuse of power, or avoidance of responsibility. Any intervention should have clear objectives, disclosed costs, independent review, measurable outcomes, and a requirement to correct course when the evidence demands it.</p>
                 </div>
               </div>
             </div>
@@ -213,12 +209,7 @@ export default function CountervailancePage() {
         {/* PRINCIPLES */}
         <section className="bg-[#E9E2D6] px-[6vw] py-[clamp(4rem,8vw,7rem)]">
           <div className="mx-auto max-w-[1200px]">
-            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-[#164E63]">The mission</p>
-            <h2 className="mt-4 max-w-[900px] font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">Change the rules.<br />Keep the power checkable.</h2>
-            <p className="mt-6 max-w-[720px] font-sans text-lg leading-[1.75] text-black/70">
-              Accountability is important. So are the rules and incentives that shape behavior.
-            </p>
-
+            <h2 className="max-w-[900px] font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.84]">Change the rules.<br />Keep the power checkable.</h2>
             <h3 className="mt-10 font-display text-3xl">Four principles</h3>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               {principles.map((item) => (
@@ -275,7 +266,7 @@ export default function CountervailancePage() {
             {/* ACCOUNTABILITY MECHANISMS */}
             <section className="mt-12 grid gap-4 lg:grid-cols-2">
               <article className="rounded-2xl bg-[#171717] p-7 text-white sm:p-9">
-                <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">A proposed accountability mechanism: Executive Demerit</p>
+                <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">PROPOSED OVERSIGHT TOOL</p>
                 <details className="group mt-4 border-t border-white/20 pt-4">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
                     <span className="font-display text-[clamp(2.7rem,5vw,4.5rem)] leading-[0.9]">Executive Demerit</span>
@@ -297,12 +288,10 @@ export default function CountervailancePage() {
         <section className="relative overflow-hidden bg-[#F2C94C] px-[6vw] py-[clamp(5rem,10vw,9rem)]">
           <div aria-hidden="true" className="pointer-events-none absolute -right-[5vw] -top-[10vw] h-[30vw] w-[30vw] rounded-full bg-[#E05A60]/20 blur-[5vw]" />
           <div className="relative mx-auto max-w-[1200px]">
-            <p className="font-sans text-sm font-bold uppercase tracking-[0.1em] text-black/55">And that's the point.</p>
-            <h2 className="mt-5 max-w-[950px] font-display text-[clamp(4rem,10vw,9rem)] leading-[0.8]">Power is a<br />responsibility.</h2>
+            <h2 className="max-w-[950px] font-display text-[clamp(4rem,10vw,9rem)] leading-[0.8]">Power is a<br />responsibility.</h2>
             <p className="mt-8 max-w-[720px] font-sans text-lg leading-[1.8]">
               Government should build institutions that improve people's lives, check power, correct errors, and adapt to evidence. Democracy is strongest when power is dispersed and accountability survives political convenience.
             </p>
-            <p className="mt-6 font-display text-3xl">Power must have a counterweight.</p>
             <nav aria-label="Explore more of Samaadi.net" className="mt-8 flex flex-wrap gap-x-6 gap-y-3 font-sans text-sm font-bold">
               <a href="/ideas" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">More ideas and writing ↗</a>
               <a href="/civic" className="underline decoration-black/35 underline-offset-4 transition-colors hover:text-[#164E63]">Civic work ↗</a>
@@ -314,7 +303,7 @@ export default function CountervailancePage() {
           </div>
         </section>
         <p className="mx-auto mt-7 max-w-[800px] px-[6vw] pb-8 font-sans text-sm leading-[1.8] text-black/50">
-          This is an overview page, not the <a href="https://docs.google.com/document/d/10vc88JKkNPM6tvgCyUFty89aLTJn36lq/edit?usp=sharing&ouid=109046789529405891188&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164E63] underline underline-offset-4 transition-colors hover:text-[#A9161E]">full policy text</a>. Proposals are still open to research, legal analysis, public comment, and amendment.
+          <a href="https://docs.google.com/document/d/10vc88JKkNPM6tvgCyUFty89aLTJn36lq/edit?usp=sharing&ouid=109046789529405891188&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#164E63] underline underline-offset-4 transition-colors hover:text-[#A9161E]">Read the full policy text</a>.
         </p>
       </main>
     </>
