@@ -129,7 +129,7 @@ export default function SiteNav({ activePage }: SiteNavProps) {
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:translate-y-[7px] group-open/menu:rotate-45" />
               <span className="h-[2px] w-5 bg-current transition-opacity duration-200 group-open/menu:opacity-0" />
               <span className="h-[2px] w-5 bg-current transition-transform duration-200 group-open/menu:-translate-y-[7px] group-open/menu:-rotate-45" />
-              {["art", "art-prose", "art-photography"].includes(activePage) && <span aria-hidden="true" className="absolute right-1 top-1 h-2 w-2 rounded-full bg-[#CF1C25] ring-2 ring-[#171717]" />}
+              {["art", "art-prose", "art-photography", "feedback"].includes(activePage) && <span aria-hidden="true" className="absolute right-1 top-1 h-2 w-2 rounded-full bg-[#CF1C25] ring-2 ring-[#171717]" />}
             </summary>
             <div className="absolute right-0 top-full z-50 mt-3 min-w-48 border border-white/10 bg-[#171717] py-2 shadow-xl">
               <a href="/art" aria-current={["art", "art-prose", "art-photography"].includes(activePage) ? "page" : undefined} className={`${linkStyle} ${["art", "art-prose", "art-photography"].includes(activePage) ? "border-l-2 border-[#CF1C25] bg-white/10 font-bold" : "border-l-2 border-transparent"}`}>
