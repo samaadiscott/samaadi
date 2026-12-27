@@ -292,6 +292,18 @@ export default function CountervailancePage() {
               </article>
             </section>
 
+            {/* THE STANDARD */}
+            <section className="mt-5 rounded-2xl bg-[#164E63] p-7 text-white sm:p-10">
+              <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">The standard</p>
+              <h3 className="mt-4 font-display text-[clamp(2.8rem,5vw,4.8rem)] leading-[0.9]">Who has the power?<br />Who checks it?</h3>
+              <p className="mt-5 max-w-[780px] font-sans leading-[1.85] text-white/80">
+                Countervailance applies the same questions to every institution: Who holds the power? To whom are they accountable? What evidence justifies its use? Who can challenge a decision? And what happens when the institution itself fails?
+              </p>
+              <p className="mt-4 max-w-[780px] font-sans leading-[1.85] text-white/80">
+                No company should be beyond competition. No government body should be beyond oversight. No technology platform should control people's data without giving them real agency. No intelligence agency or political ally should be exempt from meaningful review.
+              </p>
+            </section>
+
           </div>
         </section>
 
