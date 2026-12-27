@@ -386,7 +386,7 @@ export default function ProsePage() {
               <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE.</h1>
             </div>
             <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed text-black/75">Fiction, poetry, and experiments with form.</p>
+              <p className="font-sans text-lg leading-relaxed text-black/75">Stories, poems, and the occasional experiment.</p>
               
             </div>
           </div>
@@ -394,7 +394,6 @@ export default function ProsePage() {
 
         <section className="px-[6vw] py-[8vh]">
           <div className="mx-auto max-w-[1180px]">
-            <div className="mb-7 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">THE WRITING.</h2></div>
           <div className="border-t border-black/20">
             {pieces.map((piece, index) => (
               <article key={piece.title} className="border-b border-black/20 px-2 sm:px-5">
