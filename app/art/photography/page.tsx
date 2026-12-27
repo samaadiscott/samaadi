@@ -26,7 +26,6 @@ export default function PhotographyPage() {
             </div>
           ) : (
             <div className="relative flex min-h-[38vh] items-center justify-center overflow-hidden border border-black/15 bg-[#E9E2D6] px-6 py-16 text-center">
-              <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-45"><ArtPattern /></div>
               <div className="relative">
                 <p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">Still putting it together</p>
                 <h2 className="mt-4 font-display text-4xl sm:text-6xl">The album's on its way.</h2>
