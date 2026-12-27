@@ -8,7 +8,8 @@ export default function PhotographyPage() {
     <>
       <SiteNav activePage="art-photography" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10">\n          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[9vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
+        <section className="border-b border-black/10">
+          <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[9vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
             <div>
               <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#171717] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Original Art</Link>
               <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">Through the lens</p>
@@ -22,13 +23,14 @@ export default function PhotographyPage() {
         </section>
         <section className="px-[6vw] py-[8vh]">
           <div className="mx-auto max-w-[1440px]">
-            <div className="mb-6 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">PHOTOGRAPHS.</h2></div>\n            {albumEmbedUrl ? (
-              <div className="overflow-hidden border border-black/15 bg-[#F5F1EA] p-2 shadow-[12px_12px_0_rgba(23,23,23,0.08)]">
-                <div className="flex items-center justify-between border-b border-black/10 px-4 py-3 font-sans text-xs font-bold uppercase tracking-[0.14em] text-black/55"><span>Photography / Album</span><span>02</span></div>
+            <div className="mb-6 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">PHOTOGRAPHS.</h2></div>
+            {albumEmbedUrl ? (
+              <div className="w-full overflow-hidden">
                 <iframe src={albumEmbedUrl} title="Samaadi Scott photography album" className="h-[min(82vh,1000px)] w-full" loading="lazy" allowFullScreen />
               </div>
             ) : (
-              <p className="border-t border-black/20 py-10 font-display text-4xl">The album is being put together.</p>\n            )}
+              <p className="border-t border-black/20 py-10 font-display text-4xl">The album is being put together.</p>
+            )}
           </div>
         </section>
       </main>
