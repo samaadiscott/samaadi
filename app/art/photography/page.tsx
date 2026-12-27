@@ -16,14 +16,13 @@ export default function PhotographyPage() {
               <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.78] tracking-[-0.025em]">PHOTOGRAPHY.</h1>
             </div>
             <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed text-black/75">Places, people, and details I wanted to keep.</p>
+              <p className="font-sans text-lg leading-relaxed text-black/75">Things I stopped to look at.</p>
               
             </div>
           </div>
         </section>
         <section className="px-[6vw] py-[8vh]">
           <div className="mx-auto max-w-[1440px]">
-            <div className="mb-6 border-b border-black/20 pb-5"><h2 className="font-display text-4xl leading-none sm:text-5xl">PHOTOGRAPHS.</h2></div>
             {albumEmbedUrl ? (
               <div className="w-full overflow-hidden">
                 <iframe src={albumEmbedUrl} title="Samaadi Scott photography album" className="h-[min(82vh,1000px)] w-full" loading="lazy" allowFullScreen />
