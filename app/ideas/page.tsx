@@ -116,6 +116,8 @@ export default function IdeasPage() {
         </section>
 
         <section className="relative overflow-hidden bg-[#164E63] px-[6vw] py-[10vh] text-white">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.12]" style={{ backgroundImage: "radial-gradient(#FFFFFF 1.2px, transparent 1.2px)", backgroundSize: "20px 20px" }} />
+          <div aria-hidden="true" className="pointer-events-none absolute -right-[7vw] -top-[10vw] h-[32vw] w-[32vw] rounded-full bg-[#F2C94C]/15 blur-[5vw]" />
           <div className="relative mx-auto grid max-w-[1440px] gap-10 md:grid-cols-[1fr_0.8fr] md:items-end">
             <div>
               <h2 className="font-display text-[clamp(3.5rem,8vw,7rem)] leading-[0.85]">
