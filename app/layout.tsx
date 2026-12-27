@@ -3,6 +3,7 @@ import { Bebas_Neue, Montserrat } from "next/font/google";
 import "./globals.css";
 import DiscoveryTracker from "@/components/DiscoveryTracker";
 import SitewideBanner from "@/components/SitewideBanner";
+import SiteFooter from "@/components/SiteFooter";
 import Script from "next/script";
 
 const montserrat = Montserrat({
@@ -46,6 +47,7 @@ export default function RootLayout({
         </noscript>
         <SitewideBanner />
         {children}
+        <SiteFooter />
         <DiscoveryTracker />
       </body>
     </html>
