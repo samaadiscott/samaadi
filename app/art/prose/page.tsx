@@ -34,7 +34,7 @@ const pieces = [
     title: "Relention: the Feeling of Abandoning or Mitigating a Harsh Intention or Cruel Treatment",
     type: "Poetry",
     stanzas: [
-      "You’re trying.
+      `You’re trying.
 So why does it feel like you’re prying?
 On your phone, plying with words and images
 like psychological scrimmages.
@@ -55,8 +55,8 @@ that hides them from another.
 You wish you felt smothered,
 but you’re scared to be uncovered
 have the truth discovered;
-You suffered.",
-      "At the mercy of attention,
+You suffered.`,
+      `At the mercy of attention,
 attachment,
 connection.
 Starved of affection.
@@ -65,44 +65,44 @@ A victim to your own relention.
 A victim to stubbornness, your own social detention.
 At this point, closeness would be a pitiful pension,
 only prolonging this toxic retention.
-Not to mention;",
-      "You’re lost.
+Not to mention;`,
+      `You’re lost.
 You have the space to focus, but at what cost?
 To you, the concept of focus seems lost.
 The concept of balance is a looming albatross
-that you’d hate to cross.",
-      "You love the concept of peace, but when it takes sacrifice, to you it seems cross,
-At times, you’d probably rather be put on a cross.",
-      "You’re pathetic.
+that you’d hate to cross.`,
+      `You love the concept of peace, but when it takes sacrifice, to you it seems cross,
+At times, you’d probably rather be put on a cross.`,
+      `You’re pathetic.
 Isn’t it poetic
 how you idolize the idea of being prophetic
-when that connection must be kinetic?",
-      "You’re a loser.
+when that connection must be kinetic?`,
+      `You’re a loser.
 Horrified to lose her,
 you panic when the connection feels looser;
 Is this why on the weekends, you’re bound to your lieu, sir?
 Stuck until you have to use the loo, sir?
-Neglecting work like you have nothing to lose, sir?",
-      "And you have the humor of a teenage boy.
+Neglecting work like you have nothing to lose, sir?`,
+      `And you have the humor of a teenage boy.
 What you call a “joke” is more like an immature “comedic” ploy.
-That’s why your presence isn't worth more than a C-tier toy.",
-      "You’re like a doll.
+That’s why your presence isn't worth more than a C-tier toy.`,
+      `You’re like a doll.
 Whose wish to be respected is a pitiful downfall;
 You wish you were a king, only a loser would let his crown fall;
-The type to doom empires; get ignored and order, “Drown all!”",
-      "But your feelings sound lost.
+The type to doom empires; get ignored and order, “Drown all!”`,
+      `But your feelings sound lost.
 These rhymes nothing more than a frowned scoff,
 get sad, decide to bound off
 to your notebook; you wouldn’t dare to reckon with
 the one who’s wrecking shit
 inside your life.
 
-You.",
-      "The only common thread, you can’t pretend;
+You.`,
+      `The only common thread, you can’t pretend;
 it’s you who won’t be your best friend;
 your mind toiling problems that you can’t contend;
 matter of fact, it’s you who never offers a hand to lend;
-it’s you whose connection to yourself you won’t mend."
+it’s you whose connection to yourself you won’t mend.`
     ]
   },
   {
@@ -362,7 +362,7 @@ function VisualPoem() {
 }
 
 function renderInline(text: string) {
-  return text.split(/(\\*\\*[^*]+\\*\\*|\\*[^*]+\\*)/g).map((part, index) => {
+  return text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, index) => {
     if (part.startsWith("**") && part.endsWith("**")) {
       return <strong key={index}>{part.slice(2, -2)}</strong>;
     }
