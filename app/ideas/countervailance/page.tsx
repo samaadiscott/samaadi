@@ -273,7 +273,7 @@ export default function CountervailancePage() {
             </div>
 
             {/* ACCOUNTABILITY MECHANISMS */}
-            <section className="mt-12 grid gap-4 lg:grid-cols-2">
+            <section className="mt-12 grid gap-4">
               <article className="rounded-2xl bg-[#171717] p-7 text-white sm:p-9">
                 <p className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-[#F2C94C]">A proposed accountability mechanism: Executive Demerit</p>
                 <details className="group mt-4 border-t border-white/20 pt-4">
@@ -285,6 +285,8 @@ export default function CountervailancePage() {
                     <p>Establish an Executive Demerit system, run by the Executive Office, to publicly flag serious failures in ethics and accountability, safety, transparency, or public stewardship.</p>
                     <p>A demerit may be issued only when there is demonstrable misconduct, abuse of authority, gross negligence, or a serious failure of responsibility that has caused significant public harm or seriously eroded public trust. An independent, bipartisan oversight panel should review the evidence and publicly explain its recommendation before a demerit is issued.</p>
                     <p>An Executive Demerit would be a <em>public accountability</em> measure, not a criminal or civil penalty. It could not be issued for political or ideological disagreement, lawful unpopular speech, or policy disagreement. Demerits should be exceptional; otherwise, the system itself could become another political tool.</p>
+                    <p>Each demerit should be accompanied by a public explanation of the evidence and the reasons for the decision, so the public can understand what happened and assess whether the finding is justified.</p>
+                    <p>Demerits should be the exception, not the rule. A system that issues them constantly risks becoming another political instrument rather than a meaningful accountability mechanism.</p>
                   </div>
                 </details>
               </article>
