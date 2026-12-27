@@ -1,7 +1,5 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
-import SiteFooter from "@/components/SiteFooter";
-import ArtPattern from "@/components/ArtPattern";
 
 const pieces = [
   {
@@ -321,27 +319,40 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="relative overflow-hidden border-b border-black/10 bg-[#E9E2D6] px-[6vw] py-[12vh]">
-          <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-8 h-[115%] w-[54%] opacity-80"><ArtPattern /></div>
-          <div className="relative z-10 mx-auto max-w-[1440px]">
-            <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#CF1C25] underline underline-offset-4 hover:text-black">← Original Art</Link>
-            <p className="mb-5 inline-flex items-center gap-3 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]"><span className="h-[2px] w-8 bg-[#CF1C25]" />Original Art / Prose</p>
-            <h1 className="font-display text-[clamp(4rem,10vw,9rem)] leading-[0.82] tracking-[-0.025em]">PROSE.</h1>
-            <p className="mt-8 max-w-xl font-sans text-lg leading-relaxed text-black/70">Stories, poems, and things in between.</p>
+        <section className="relative overflow-hidden border-b border-black/10">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.12]" style={{ backgroundImage: "radial-gradient(#171717 1px, transparent 1px)", backgroundSize: "18px 18px" }} />
+          <div className="relative mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
+            <div>
+              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#164E63] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Original Art</Link>
+              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">01 / Words</p>
+              <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE.</h1>
+            </div>
+            <div className="max-w-sm md:justify-self-end">
+              <p className="font-sans text-lg leading-relaxed text-black/75">Stories, poems, and things in between.</p>
+              <details className="group mt-5 border-t border-black/20 pt-4">
+                <summary className="cursor-pointer list-none font-sans text-sm font-semibold text-black/60 underline decoration-[#CF1C25] underline-offset-4">A note on the writing <span aria-hidden="true" className="ml-1 inline-block transition-transform group-open:rotate-45">+</span></summary>
+                <p className="mt-3 font-sans text-sm leading-relaxed text-black/65">Some pieces are complete. Others are still finding their shape.</p>
+              </details>
+            </div>
           </div>
         </section>
 
-        <section className="mx-auto max-w-[1100px] px-[6vw] py-12">
+        <section className="bg-[#DCE5E7] px-[6vw] py-[9vh]">
+          <div className="mx-auto max-w-[1180px]">
+            <div className="mb-8 flex flex-wrap items-end justify-between gap-5">
+              <div><p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#164E63]">The collection</p><h2 className="font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.86]">THE WRITING.</h2></div>
+              <p className="font-sans text-sm text-black/55">{pieces.length} pieces <span className="px-2 text-[#CF1C25]">·</span> Open what catches your eye.</p>
+            </div>
           <div className="border-t border-black/20">
             {pieces.map((piece, index) => (
-              <article key={piece.title} className="border-b border-black/20">
+              <article key={piece.title} className="border-b border-black/20 bg-[#F5F1EA] px-5 transition-colors hover:bg-white/70 sm:px-8">
                 <details className="group py-6">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
                     <div>
                       <p className="mb-2 font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#164E63]">0{index + 1} / {piece.type}</p>
                       <h2 className="max-w-4xl font-display text-[clamp(2rem,4.5vw,4rem)] leading-[0.95]">{piece.title}</h2>
                     </div>
-                    <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#164E63] transition-transform group-open:rotate-45">+</span>
+                    <span aria-hidden="true" className="shrink-0 font-display text-3xl text-[#CF1C25] transition-transform group-open:rotate-45">+</span>
                   </summary>
                   <div className="pb-8 pt-7">
                     {"paragraphs" in piece && (piece.title === "“Angela’s had this a long time coming.”" ? <div className="max-w-3xl font-sans text-base leading-[1.85] text-black/80"><div className="space-y-5">{piece.paragraphs?.slice(0, 4).map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div><div className="mt-14 space-y-5">{piece.paragraphs?.slice(4).map((paragraph, i) => <p key={i + 4}>{renderInline(paragraph)}</p>)}</div></div> : <div className="max-w-3xl space-y-5 font-sans text-base leading-[1.85] text-black/80">{piece.paragraphs?.map((paragraph, i) => <p key={i}>{renderInline(paragraph)}</p>)}</div>)}
@@ -354,7 +365,7 @@ export default function ProsePage() {
             ))}
           </div>
         </section>
-        <SiteFooter section="Prose / Writings" />
+        
       </main>
     </>
   );
