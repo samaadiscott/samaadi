@@ -10,6 +10,7 @@ export default function SiteNav({ activePage }: SiteNavProps) {
   const workIsActive = ["projects", "civic", "ideas", "countervailance"].includes(activePage);
   const ideasIsActive =
     activePage === "ideas" || activePage === "countervailance";
+  const isArtPage = ["art", "art-prose", "art-photography"].includes(activePage);
 
   return (
     <header className="relative z-50 border-b border-white/10 bg-[#171717]">
