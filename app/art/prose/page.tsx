@@ -331,10 +331,10 @@ const visualPoemLines = [
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
 [770,53,"You","#9B7B18"],[743,78,"are","#9B7B18"],[719,103,"light!","#9B7B18"],[567,103,"the","#9B7B18"],
-[595,128,"You’re the","#9B7B18"],[700,128,"creation!","#9B7B18"],[664,153,"You’re the joy, the love,","#9B7B18"],
-[681,178,"the fear! For without","#9B7B18"],[696,203,"you, there would be","#9B7B18"],[706,228,"no contrast! All would be so","#9B7B18"],
-[682,253,"unnotable! Only worth an","#9B7B18"],[675,278,"unimpressed “ah.”","#9B7B18"],[525,303,"All","#9B7B18"],
-[684,303,"would","#9B7B18"],[684,328,"be ah.","#9B7B18"],[667,353,"All","#9B7B18"],[689,378,"ah.","#9B7B18"],
+[595,128,"You’re the","#9B7B18"],[700,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#9B7B18"],
+[681,185,"the fear! For without","#9B7B18"],[696,210,"you, there would be","#9B7B18"],[706,235,"no contrast! All would be so","#9B7B18"],
+[682,260,"unnotable! Only worth an","#9B7B18"],[675,285,"unimpressed “ah.”","#9B7B18"],[525,310,"All","#9B7B18"],
+[684,310,"would","#9B7B18"],[684,335,"be ah.","#9B7B18"],[667,360,"All","#9B7B18"],[689,385,"ah.","#9B7B18"],
 [770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
 [673,553,"‘Cause he is"],[745,578,"life returns to its"]
 ] as const;
@@ -378,15 +378,15 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#F5F1EA] text-[#171717]">
-        <section className="border-b border-black/10">
+        <section className="border-b border-black/10 bg-[#3D2A24] text-[#F5F1EA]">
           <div className="mx-auto grid max-w-[1440px] gap-10 px-[6vw] pb-[10vh] pt-[11vh] md:grid-cols-[1.2fr_0.8fr] md:items-end">
             <div>
-              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-[#171717] underline decoration-[#CF1C25] underline-offset-4 hover:text-[#CF1C25]">← Art</Link>
-              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#CF1C25]">01 / Words</p>
-              <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE.</h1>
+              <Link href="/art" className="mb-8 inline-flex font-sans text-sm font-semibold text-white/80 underline decoration-[#F2C94C] underline-offset-4 hover:text-[#F2C94C]">← Art</Link>
+              <p className="mb-5 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#F2C94C]">01 / Words</p>
+              <h1 className="font-display text-[clamp(5rem,11vw,10rem)] leading-[0.76] tracking-[-0.025em]">PROSE<span className="text-[#F2C94C]">.</span></h1>
             </div>
             <div className="max-w-sm md:justify-self-end">
-              <p className="font-sans text-lg leading-relaxed text-black/75">Some are stories. Some are poems. A few are harder to explain.</p>
+              <p className="font-sans text-lg leading-relaxed text-white/80">Fiction, poetry, and longer pieces.</p>
               
             </div>
           </div>
