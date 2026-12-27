@@ -330,11 +330,11 @@ const visualPoemLines = [
 [300,553,"ask the Lord for guidance."],[300,578,"there when the sun sets. When"],
 [445,628,"fore He may let there be light, there must be dark."],[445,653,"So you ask Allah to speak light into your life,"],
 [445,678,"and you ask him to forgive you, because"],[445,703,"you only pray at night."],
-[770,53,"You","#F2C94C"],[743,78,"are","#F2C94C"],[719,103,"light!","#F2C94C"],[567,103,"the","#F2C94C"],
-[575,128,"You’re the","#F2C94C"],[725,128,"creation!","#F2C94C"],[664,160,"You’re the joy, the love,","#F2C94C"],
-[681,185,"the fear! For without","#F2C94C"],[696,210,"you, there would be","#F2C94C"],[706,235,"no contrast! All would be so","#F2C94C"],
-[682,260,"unnotable! Only worth an","#F2C94C"],[675,285,"unimpressed “ah.”","#F2C94C"],[525,310,"All","#F2C94C"],
-[684,310,"would","#F2C94C"],[684,335,"be ah.","#F2C94C"],[667,360,"All","#F2C94C"],[689,385,"ah.","#F2C94C"],
+[770,53,"You","#C49A2C"],[743,78,"are","#C49A2C"],[719,103,"light!","#C49A2C"],[567,103,"the","#C49A2C"],
+[575,128,"You’re the","#C49A2C"],[725,128,"creation!","#C49A2C"],[664,160,"You’re the joy, the love,","#C49A2C"],
+[681,185,"the fear! For without","#C49A2C"],[696,210,"you, there would be","#C49A2C"],[706,235,"no contrast! All would be so","#C49A2C"],
+[682,260,"unnotable! Only worth an","#C49A2C"],[675,285,"unimpressed “ah.”","#C49A2C"],[525,310,"All","#C49A2C"],
+[684,310,"would","#C49A2C"],[684,335,"be ah.","#C49A2C"],[667,360,"All","#C49A2C"],[689,385,"ah.","#C49A2C"],
 [770,403,"His"],[770,428,"you"],[746,453,"Not"],[746,478,"you"],[726,503,"knees,"],[706,528,"So, you"],
 [673,553,"‘Cause he is"],[745,578,"life returns to its"]
 ] as const;
@@ -378,7 +378,7 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#E8D8C4] text-[#171717]">
-        <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#8B3F2B] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
+        <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#3D2A24] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
           <span aria-hidden="true" className="pointer-events-none absolute right-[7vw] top-[7vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
           <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
             <Link href="/art" className="w-fit font-sans text-sm font-semibold text-[#F5F1EA]/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
