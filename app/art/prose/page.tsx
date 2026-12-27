@@ -378,7 +378,7 @@ export default function ProsePage() {
     <>
       <SiteNav activePage="art-prose" />
       <main className="overflow-hidden bg-[#E8D8C4] text-[#171717]">
-        <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#3D2A24] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
+        <section className="relative isolate min-h-[68vh] overflow-hidden bg-[#8B3F2B] px-[7vw] pb-[10vh] pt-[9vh] text-[#F5F1EA]">
           <span aria-hidden="true" className="pointer-events-none absolute right-[7vw] top-[7vh] font-display text-7xl leading-none text-[#F2C94C]">✳</span>
           <div className="relative mx-auto flex min-h-[49vh] max-w-[1440px] flex-col justify-between">
             <Link href="/art" className="w-fit font-sans text-sm font-semibold text-[#F5F1EA]/85 underline decoration-[#F2C94C] underline-offset-4 transition-colors hover:text-[#F2C94C]">← Art</Link>
