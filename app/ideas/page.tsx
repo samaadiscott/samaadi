@@ -21,6 +21,9 @@ const notes = [
   "What really interests me is the science of building a better world.",
   "In worldly things, others may be loyal to an ideology. My loyalty is to effectiveness.",
   "It's a real blessing to dream.",
+  "Everyone wants to change the world, but no one wants to change their world for it.",
+  "When I sought out to fix the world, I didn't consider how much I'd need to ruin my world.",
+  "Modern capitalism disguises soullessness as prosperity.",
 ];
 
 export default function IdeasPage() {
@@ -85,6 +88,9 @@ export default function IdeasPage() {
                 <summary className="cursor-pointer list-none font-sans text-sm font-bold underline decoration-[#CF1C25] underline-offset-4">Read the full writing <span aria-hidden="true" className="ml-2 inline-block transition-transform group-open:rotate-45">+</span></summary>
                 <p className="mt-5 max-w-3xl font-sans text-base leading-[1.9] text-black/75">{racismEssay}</p>
               </details>
+              <blockquote className="mt-10 border-l-[3px] border-[#164E63] py-2 pl-6">
+                <p className="max-w-2xl font-display text-2xl leading-tight">Imitation turns sameness into the only safe currency, and social media is printing it at light speed. That is the trap of Gen Z.</p>
+              </blockquote>
             </article>
           </div>
         </section>
