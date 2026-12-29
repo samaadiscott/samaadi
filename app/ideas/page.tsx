@@ -91,6 +91,12 @@ export default function IdeasPage() {
               <blockquote className="mt-10 border-l-[3px] border-[#164E63] py-2 pl-6">
                 <p className="max-w-2xl font-display text-2xl leading-tight">Imitation turns sameness into the only safe currency, and social media is printing it at light speed. That is the trap of Gen Z.</p>
               </blockquote>
+              <div className="mt-16 border-t border-black/15 pt-8">
+                <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.14em] text-[#164E63]">Political culture / Hypothesis</p>
+                <h3 className="mb-5 max-w-2xl font-display text-3xl leading-tight">WHEN PEOPLE STOP EXPECTING THE SYSTEM TO CHANGE.</h3>
+                <p className="max-w-3xl font-sans text-base leading-[1.9] text-black/75">I wonder whether one contributor to conservatism, in some communities, is a learned skepticism that institutions can or should change. When people repeatedly encounter resistance to systemic reform, they may come to see structural change as unrealistic and individual responsibility as the only dependable answer. Over time, that can make a politics centered on personal effort feel more sensible than one asking whether institutions are doing their job. This isn't a description of every conservative, or the only source of conservative thought. It's a hypothesis about how resistance to change can reproduce itself culturally.</p>
+                <p className="mt-5 font-display text-2xl leading-tight">“People should work” versus “the system should work.”</p>
+              </div>
             </article>
           </div>
         </section>
