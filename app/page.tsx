@@ -129,7 +129,7 @@ export default function Home() {
 
               <div className="flex flex-col justify-center gap-6 font-sans md:order-1 text-base leading-8 text-white/75 md:text-lg">
                 <p>
-                  That's what <strong>drives me</strong>. I <strong>build things</strong>, I live embedded in the world of society's systems, I <strong>make videos</strong>, I write about ideas and ask the <strong>questions people would rather you didn't</strong>.
+                  I'm allergic to injustice. That's what <strong>drives me</strong>. I <strong>build things</strong>, I live embedded in the world of society's systems, I <strong>make videos</strong>, I write about ideas and ask the <strong>questions people would rather you didn't</strong>.
                 </p>
                 <p>
                   You don't need to <strong>have it all figured out</strong> before you actually start. You learn by doing, by building, by getting it wrong and then <strong>making it better</strong>.
