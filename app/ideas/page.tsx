@@ -88,18 +88,6 @@ export default function IdeasPage() {
                 <summary className="cursor-pointer list-none font-sans text-sm font-bold underline decoration-[#CF1C25] underline-offset-4">Read the full writing <span aria-hidden="true" className="ml-2 inline-block transition-transform group-open:rotate-45">+</span></summary>
                 <p className="mt-5 max-w-3xl font-sans text-base leading-[1.9] text-black/75">{racismEssay}</p>
               </details>
-        </section>
-
-        <section className="border-b border-black/10 bg-[#F5F1EA] px-[6vw] py-[8vh]">
-          <div className="mx-auto grid max-w-[1440px] gap-6 md:grid-cols-[0.35fr_1fr]">
-            <p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">A separate thought / Conformity</p>
-            <blockquote className="max-w-3xl border-l-[3px] border-[#CF1C25] py-2 pl-6">
-              <p className="font-display text-[clamp(1.8rem,3.5vw,3rem)] leading-[1.08]">Imitation turns sameness into the only safe currency, and social media is printing it at light speed. That is the trap of Gen Z.</p>
-            </blockquote>
-          </div>
-        </section>
-
-        <section className="sr-only">
               <div className="mt-16 border-t border-black/15 pt-8">
                 <p className="mb-3 font-sans text-xs font-bold uppercase tracking-[0.14em] text-[#164E63]">Political culture / Hypothesis</p>
                 <h3 className="mb-5 max-w-2xl font-display text-3xl leading-tight">WHEN PEOPLE STOP EXPECTING THE SYSTEM TO CHANGE.</h3>
@@ -107,6 +95,15 @@ export default function IdeasPage() {
                 <p className="mt-5 font-display text-2xl leading-tight">“People should work” versus “the system should work.”</p>
               </div>
             </article>
+          </div>
+        </section>
+
+        <section className="border-b border-black/10 bg-[#F5F1EA] px-[6vw] py-[8vh]">
+          <div className="mx-auto grid max-w-[1440px] gap-6 md:grid-cols-[0.35fr_1fr]">
+            <p className="font-sans text-xs font-bold uppercase tracking-[0.16em] text-[#CF1C25]">Separate thought / Conformity</p>
+            <blockquote className="max-w-3xl border-l-[3px] border-[#CF1C25] py-2 pl-6">
+              <p className="font-display text-[clamp(1.8rem,3.5vw,3rem)] leading-[1.08]">Imitation turns sameness into the only safe currency, and social media is printing it at light speed. That is the trap of Gen Z.</p>
+            </blockquote>
           </div>
         </section>
 
